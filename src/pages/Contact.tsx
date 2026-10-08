@@ -2,7 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
-import SectionHeader from '../components/SectionHeader';
 import Card from '../components/Card';
 import ContactForm from '../components/ContactForm';
 
