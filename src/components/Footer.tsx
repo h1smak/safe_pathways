@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import BrandLogo from './BrandLogo';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -22,30 +23,10 @@ export default function Footer() {
           <div className="max-w-xl">
             <Link
               to="/"
-              className="flex items-center gap-3 text-navy no-underline mb-5 group inline-flex"
+              className="inline-block no-underline mb-5 group focus:outline-none"
               aria-label="SafePathways home"
             >
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 32 32"
-                aria-hidden="true"
-                className="shrink-0 transition-transform group-hover:scale-105"
-              >
-                <circle cx="16" cy="16" r="15" fill="#4680ad" />
-                <path
-                  d="M8 22 Q12 10, 16 14 Q20 18, 24 10"
-                  stroke="#ffdca6"
-                  strokeWidth="2.5"
-                  fill="none"
-                  strokeLinecap="round"
-                />
-                <circle cx="8" cy="22" r="2" fill="#fadcc4" />
-                <circle cx="24" cy="10" r="2" fill="#e2de80" />
-              </svg>
-              <span className="font-heading font-extrabold text-2xl tracking-tight text-navy">
-                SafePathways
-              </span>
+              <BrandLogo className="h-12 sm:h-14 md:h-16 w-auto transition-transform duration-200 group-hover:scale-105" />
             </Link>
             <p className="text-navy-light text-base leading-relaxed mb-7 max-w-lg">
               {t('footer.tagline')}

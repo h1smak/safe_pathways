@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'framer-motion';
 import { languages } from '../i18n';
+import BrandLogo from './BrandLogo';
 
 const navItems = [
   { path: '/', labelKey: 'nav.about' },
@@ -46,42 +47,25 @@ export default function Header() {
         Skip to main content
       </a>
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
-          scrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-sm'
-            : 'bg-cream'
-        }`}
+        className={`sticky top-0 z-50 transition-all duration-300 ${scrolled
+          ? 'bg-white/95 backdrop-blur-md shadow-sm'
+          : 'bg-cream'
+          }`}
         role="banner"
       >
         <nav
-          className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20"
+          className="mx-auto flex h-16 min-w-0 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:gap-4 sm:px-6 md:h-20 lg:px-8"
           aria-label="Main navigation"
         >
           {/* Logo */}
           <Link
             to="/"
-            className="flex items-center gap-2 text-navy font-heading font-bold text-xl no-underline shrink-0"
+            className="flex items-center no-underline shrink-0 group focus:outline-none py-1"
             aria-label="SafePathways home"
           >
-            <svg
-              width="32"
-              height="32"
-              viewBox="0 0 32 32"
-              aria-hidden="true"
-              className="shrink-0"
-            >
-              <circle cx="16" cy="16" r="15" fill="#4680ad" />
-              <path
-                d="M8 22 Q12 10, 16 14 Q20 18, 24 10"
-                stroke="#ffdca6"
-                strokeWidth="2.5"
-                fill="none"
-                strokeLinecap="round"
-              />
-              <circle cx="8" cy="22" r="2" fill="#fadcc4" />
-              <circle cx="24" cy="10" r="2" fill="#e2de80" />
-            </svg>
-            <span className="hidden sm:inline">SafePathways</span>
+            <BrandLogo
+              className="block h-auto w-[140px] max-w-full sm:w-[190px] md:w-[220px] transition-transform duration-200 group-hover:scale-105"
+            />
           </Link>
 
           {/* Desktop nav */}
@@ -92,10 +76,9 @@ export default function Header() {
                   to={item.path}
                   end={item.path === '/'}
                   className={({ isActive }) =>
-                    `px-3 py-2 rounded-lg text-sm font-medium transition-colors no-underline ${
-                      isActive
-                        ? 'bg-secondary text-primary font-semibold'
-                        : 'text-navy hover:bg-secondary/40 hover:text-primary'
+                    `px-3 py-2 rounded-lg text-sm font-medium transition-colors no-underline ${isActive
+                      ? 'bg-secondary text-primary font-semibold'
+                      : 'text-navy hover:bg-secondary/40 hover:text-primary'
                     }`
                   }
                 >
@@ -148,9 +131,8 @@ export default function Header() {
                             i18n.changeLanguage(lang.code);
                             setLangOpen(false);
                           }}
-                          className={`w-full px-4 py-2.5 text-left text-sm flex items-center gap-2 hover:bg-secondary-light transition-colors cursor-pointer ${
-                            i18n.language === lang.code ? 'bg-secondary font-semibold text-primary' : 'text-navy'
-                          }`}
+                          className={`w-full px-4 py-2.5 text-left text-sm flex items-center gap-2 hover:bg-secondary-light transition-colors cursor-pointer ${i18n.language === lang.code ? 'bg-secondary font-semibold text-primary' : 'text-navy'
+                            }`}
                         >
                           <span aria-hidden="true">{lang.flag}</span>
                           {lang.label}
@@ -199,10 +181,9 @@ export default function Header() {
                     to={item.path}
                     end={item.path === '/'}
                     className={({ isActive }) =>
-                      `block px-4 py-3 rounded-xl text-base font-medium transition-colors no-underline ${
-                        isActive
-                          ? 'bg-secondary text-primary font-semibold'
-                          : 'text-navy hover:bg-secondary-light'
+                      `block px-4 py-3 rounded-xl text-base font-medium transition-colors no-underline ${isActive
+                        ? 'bg-secondary text-primary font-semibold'
+                        : 'text-navy hover:bg-secondary-light'
                       }`
                     }
                   >
