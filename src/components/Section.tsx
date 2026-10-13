@@ -5,6 +5,7 @@ interface SectionProps {
   className?: string;
   bg?: 'cream' | 'white' | 'secondary' | 'primary' | 'peach';
   id?: string;
+  fullWidth?: boolean;
 }
 
 const bgClasses: Record<NonNullable<SectionProps['bg']>, string> = {
@@ -15,10 +16,16 @@ const bgClasses: Record<NonNullable<SectionProps['bg']>, string> = {
   peach: 'bg-accent-peach-light',
 };
 
-export default function Section({ children, className = '', bg = 'cream', id }: SectionProps) {
+export default function Section({
+  children,
+  className = '',
+  bg = 'cream',
+  id,
+  fullWidth = false,
+}: SectionProps) {
   return (
     <section id={id} className={`py-16 md:py-24 ${bgClasses[bg]} ${className}`}>
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div>
+      {fullWidth ? children : <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div>}
     </section>
   );
 }

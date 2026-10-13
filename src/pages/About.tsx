@@ -10,8 +10,8 @@ import Timeline from '../components/Timeline';
 import CityCard from '../components/CityCard';
 import NewsCard from '../components/NewsCard';
 import { cities } from '../content/cities';
-import { partners } from '../content/partners';
 import { newsItems } from '../content/news';
+import PartnerCarousel from '../components/PartnerCarousel';
 
 export default function About() {
   const { t } = useTranslation();
@@ -410,29 +410,15 @@ export default function About() {
         </div>
       </Section>
 
-      {/* ── Partners Strip ── */}
-      <Section bg="cream">
-        <SectionHeader
-          title={t('home.partnersTitle')}
-          subtitle={t('home.partnersSubtitle')}
-        />
-        <div className="flex flex-wrap justify-center gap-8 items-center">
-          {partners.map((partner) => (
-            <motion.a
-              key={partner.name}
-              href={partner.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ scale: 1.05 }}
-              className="w-20 h-20 rounded-2xl bg-white shadow-sm flex items-center justify-center hover:shadow-md transition-shadow"
-              aria-label={partner.name}
-            >
-              <span className="text-lg font-bold text-primary font-heading">
-                {partner.logoPlaceholder}
-              </span>
-            </motion.a>
-          ))}
+      {/* ── Partners Carousel Strip ── */}
+      <Section bg="cream" fullWidth className="overflow-hidden">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-8 sm:mb-12">
+          <SectionHeader
+            title={t('home.partnersTitle')}
+            subtitle={t('home.partnersSubtitle')}
+          />
         </div>
+        <PartnerCarousel />
       </Section>
     </>
   );
