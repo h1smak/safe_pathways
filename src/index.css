@@ -75,13 +75,15 @@ h4 { font-size: 1.25rem; }
   h3 { font-size: 1.75rem; }
 }
 
-a {
-  color: var(--color-primary);
-  text-decoration-skip-ink: auto;
-}
+@layer base {
+  a:where(:not([class*="text-"])) {
+    color: var(--color-primary);
+    text-decoration-skip-ink: auto;
+  }
 
-a:hover {
-  color: var(--color-primary-dark);
+  a:where(:not([class*="text-"])):hover {
+    color: var(--color-primary-dark);
+  }
 }
 
 /* Focus styles for accessibility */

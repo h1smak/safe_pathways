@@ -9,7 +9,7 @@ const baseClasses =
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    'bg-primary text-white hover:bg-primary-dark active:bg-primary-darker shadow-md hover:shadow-lg',
+    'bg-primary text-white hover:bg-primary-dark hover:text-white active:bg-primary-darker shadow-md hover:shadow-lg',
   secondary:
     'bg-accent-yellow text-navy hover:bg-accent-yellow-dark active:scale-[0.98] shadow-sm hover:shadow-md',
   outline:

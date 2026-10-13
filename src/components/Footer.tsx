@@ -14,23 +14,23 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-[#1a1f2e] text-white" role="contentinfo" id="brx-footer">
+    <footer className="bg-[#edf5fa] text-navy border-t border-[#d0e3f0]" role="contentinfo" id="brx-footer">
       {/* ── Main footer ── */}
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-12 lg:gap-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_auto] gap-12 lg:gap-24">
           {/* Left: Brand + tagline + CTA */}
-          <div className="max-w-lg">
+          <div className="max-w-xl">
             <Link
               to="/"
-              className="flex items-center gap-3 text-white no-underline mb-5 group"
+              className="flex items-center gap-3 text-navy no-underline mb-5 group inline-flex"
               aria-label="SafePathways home"
             >
               <svg
-                width="36"
-                height="36"
+                width="40"
+                height="40"
                 viewBox="0 0 32 32"
                 aria-hidden="true"
-                className="shrink-0"
+                className="shrink-0 transition-transform group-hover:scale-105"
               >
                 <circle cx="16" cy="16" r="15" fill="#4680ad" />
                 <path
@@ -43,19 +43,21 @@ export default function Footer() {
                 <circle cx="8" cy="22" r="2" fill="#fadcc4" />
                 <circle cx="24" cy="10" r="2" fill="#e2de80" />
               </svg>
-              <span className="font-heading font-bold text-xl tracking-tight">SafePathways</span>
+              <span className="font-heading font-extrabold text-2xl tracking-tight text-navy">
+                SafePathways
+              </span>
             </Link>
-            <p className="text-white/60 text-sm leading-relaxed mb-6">
+            <p className="text-navy-light text-base leading-relaxed mb-7 max-w-lg">
               {t('footer.tagline')}
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold no-underline transition-all duration-200 border border-white/10 hover:border-white/20"
+              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-primary hover:bg-primary-dark text-white hover:text-white text-base font-semibold no-underline shadow-sm hover:shadow transition-all duration-200"
             >
               {t('nav.contact')}
               <svg
-                width="16"
-                height="16"
+                width="18"
+                height="18"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -70,15 +72,18 @@ export default function Footer() {
           </div>
 
           {/* Right: Nav links + Contact info */}
-          <div className="flex flex-col sm:flex-row gap-12 sm:gap-16">
+          <div className="flex flex-col sm:flex-row gap-12 sm:gap-20">
             {/* Navigation */}
             <div>
-              <ul className="space-y-3">
+              <h3 className="font-heading font-bold text-lg text-navy mb-5 tracking-tight">
+                {t('footer.navigation', 'Navigation')}
+              </h3>
+              <ul className="space-y-3.5">
                 {navLinks.map((item) => (
                   <li key={item.path}>
                     <Link
                       to={item.path}
-                      className="text-white/60 hover:text-white transition-colors text-sm no-underline"
+                      className="text-navy/80 hover:text-primary transition-all duration-300 ease-out text-base font-medium no-underline inline-block hover:translate-x-1.5"
                     >
                       {item.label}
                     </Link>
@@ -87,15 +92,29 @@ export default function Footer() {
               </ul>
             </div>
 
-            {/* Contact */}
+            {/* Get in Touch */}
             <div>
-              <ul className="space-y-3 mb-6">
+              <h3 className="font-heading font-bold text-lg text-navy mb-5 tracking-tight">
+                {t('footer.getInTouch', 'Get in Touch')}
+              </h3>
+              <ul className="space-y-3.5 mb-7">
                 <li>
                   <a
                     href="mailto:info@safepathways.eu"
-                    className="text-white/60 hover:text-white transition-colors text-sm no-underline flex items-center gap-2"
+                    className="text-navy/80 hover:text-primary transition-all duration-300 ease-out text-base font-medium no-underline flex items-center gap-2.5 hover:translate-x-1"
                   >
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="shrink-0">
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      className="shrink-0 text-primary"
+                    >
                       <rect x="2" y="4" width="20" height="16" rx="2" />
                       <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                     </svg>
@@ -108,19 +127,19 @@ export default function Footer() {
               <div className="flex gap-3">
                 <a
                   href="#"
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors"
+                  className="w-10 h-10 rounded-xl bg-white border border-[#d0e3f0] text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
                   aria-label="Follow us on Facebook"
                 >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                   </svg>
                 </a>
                 <a
                   href="#"
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors"
+                  className="w-10 h-10 rounded-xl bg-white border border-[#d0e3f0] text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
                   aria-label="Follow us on LinkedIn"
                 >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
                     <rect x="2" y="9" width="4" height="12" />
                     <circle cx="4" cy="4" r="2" />
@@ -133,18 +152,20 @@ export default function Footer() {
       </div>
 
       {/* ── EU Funding bar ── */}
-      <div className="border-t border-white/10">
+      <div className="border-t border-[#d0e3f0] bg-[#e6f1f8]/60">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
-          <div className="flex flex-col sm:flex-row items-start gap-4">
-            <div className="w-16 h-11 bg-[#003399] rounded flex items-center justify-center shrink-0" aria-label="European Union emblem">
-              <svg width="32" height="22" viewBox="0 0 32 22" aria-hidden="true">
-                {/* Simplified EU flag */}
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <div
+              className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
+              aria-label="European Union emblem"
+            >
+              <svg width="34" height="24" viewBox="0 0 32 22" aria-hidden="true">
                 <rect width="32" height="22" rx="2" fill="#003399" />
                 {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => (
                   <text
                     key={angle}
-                    x={16 + 7 * Math.cos((angle - 90) * Math.PI / 180)}
-                    y={11 + 7 * Math.sin((angle - 90) * Math.PI / 180)}
+                    x={16 + 7 * Math.cos(((angle - 90) * Math.PI) / 180)}
+                    y={11 + 7 * Math.sin(((angle - 90) * Math.PI) / 180)}
                     fill="#FFCC00"
                     fontSize="4"
                     textAnchor="middle"
@@ -155,7 +176,7 @@ export default function Footer() {
                 ))}
               </svg>
             </div>
-            <p className="text-white/40 text-xs leading-relaxed">
+            <p className="text-navy-light text-sm leading-relaxed max-w-4xl">
               {t('footer.fundingText')}
             </p>
           </div>
@@ -163,15 +184,15 @@ export default function Footer() {
       </div>
 
       {/* ── Bottom bar ── */}
-      <div className="border-t border-white/10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
-            <p className="text-white/40 text-xs">
+      <div className="border-t border-[#d0e3f0] bg-[#e1edf5]/70">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-navy-light">
+            <p>
               Copyright © {year}, SafePathways
             </p>
             <Link
               to="/privacy"
-              className="text-white/40 hover:text-white/70 text-xs no-underline transition-colors"
+              className="text-navy-light hover:text-primary text-sm font-medium no-underline transition-colors"
             >
               {t('footer.privacy')}
             </Link>

@@ -139,6 +139,8 @@
   },
   "footer": {
     "tagline": "Making streets safer for children across Europe and Asia.",
+    "navigation": "Navigation",
+    "getInTouch": "Get in Touch",
     "fundingText": "This project has received funding from the European Union's Horizon Europe research and innovation programme. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.",
     "privacy": "Privacy Policy",
     "cookies": "Cookie Policy",
