@@ -52,7 +52,6 @@ export default function Footer() {
             <h3 className="font-heading font-bold text-lg mb-4">Participate</h3>
             <ul className="space-y-2">
               {[
-                { path: '/get-involved', label: t('nav.getInvolved') },
                 { path: '/partners', label: t('nav.partners') },
                 { path: '/contact', label: t('nav.contact') },
               ].map((item) => (

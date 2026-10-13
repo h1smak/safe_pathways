@@ -9,7 +9,6 @@ const navItems = [
   { path: '/about', labelKey: 'nav.about' },
   { path: '/cities', labelKey: 'nav.caseStudies' },
   { path: '/results', labelKey: 'nav.results' },
-  { path: '/get-involved', labelKey: 'nav.getInvolved' },
   { path: '/partners', labelKey: 'nav.partners' },
   { path: '/news', labelKey: 'nav.news' },
   { path: '/contact', labelKey: 'nav.contact' },

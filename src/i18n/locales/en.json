@@ -4,7 +4,6 @@
     "about": "About",
     "caseStudies": "Case Studies",
     "results": "Results",
-    "getInvolved": "Get Involved",
     "partners": "Partners",
     "news": "News & Events",
     "contact": "Contact",
@@ -135,33 +134,6 @@
     "downloadTitle": "Downloadable Resources",
     "publicationsTitle": "Publications",
     "comingSoon": "Publications and resources will be available as the project progresses. Check back soon or subscribe to our newsletter."
-  },
-  "getInvolved": {
-    "title": "Get Involved",
-    "subtitle": "SafePathways needs your voice",
-    "introText": "Whether you're a child, parent, teacher, or community leader, your experience and ideas are essential to making streets safer for everyone. Here's how you can participate.",
-    "childrenTitle": "Children & Parents",
-    "childrenText": "Join our co-mapping workshops to share your experiences of walking and cycling in your neighbourhood. Help us understand what makes your journey safe or unsafe, and design solutions together.",
-    "schoolsTitle": "Schools & Teachers",
-    "schoolsText": "Partner with SafePathways to bring active mobility education to your school. We offer workshop materials and support for school travel planning.",
-    "communityTitle": "Community Groups",
-    "communityText": "Connect with us to co-create solutions for your neighbourhood. From walking buses to play streets, we work with local groups to design interventions that fit your community's needs.",
-    "policyTitle": "Policymakers & Planners",
-    "policyText": "Access our research findings and policy recommendations. Join our stakeholder consultations to shape evidence-based policies for safe active mobility.",
-    "formTitle": "Express Your Interest",
-    "formName": "Your name",
-    "formEmail": "Email address",
-    "formCity": "Your city",
-    "formMessage": "How would you like to get involved?",
-    "formSubmit": "Send message",
-    "formSuccess": "Thank you! We'll be in touch soon.",
-    "formCityOptions": {
-      "riga": "Riga",
-      "rotterdam": "Rotterdam",
-      "barcelona": "Barcelona",
-      "taipei": "Taipei",
-      "other": "Other"
-    }
   },
   "partners": {
     "title": "Our Partners",

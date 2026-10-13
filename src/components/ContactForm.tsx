@@ -128,7 +128,7 @@ export default function ContactForm({
       {showCity && (
         <div>
           <label htmlFor="contact-city" className="block text-sm font-semibold text-navy mb-1.5">
-            {messageLabel ? t('getInvolved.formCity') : t('contact.formCity')}
+            {t('contact.formCity')}
           </label>
           <select
             id="contact-city"
