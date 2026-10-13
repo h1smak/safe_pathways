@@ -3,7 +3,6 @@
     "home": "Home",
     "about": "About",
     "caseStudies": "Case Studies",
-    "results": "Results",
     "partners": "Partners",
     "news": "News & Events",
     "contact": "Contact",
@@ -25,16 +24,6 @@
     "approachStep3Text": "We compare findings across four cities to identify cultural, urban, and societal factors that support safe active mobility.",
     "citiesTitle": "Our Cities",
     "citiesSubtitle": "Four neighbourhoods, four stories of how children move",
-    "resultsTitle": "Expected Results",
-    "resultsSubtitle": "From research to real-world impact",
-    "result1Title": "Academic Insights",
-    "result1Text": "New understanding of how urban design, culture, and trust shape children's mobility.",
-    "result2Title": "Solution Concepts",
-    "result2Text": "Physical and social solutions co-created with communities for safer streets.",
-    "result3Title": "Design Guidelines",
-    "result3Text": "Practical guidelines for architects and planners on involving children and parents.",
-    "result4Title": "Policy Recommendations",
-    "result4Text": "Evidence-based policy briefs for municipalities to support safe active mobility.",
     "newsTitle": "Latest News",
     "newsSubtitle": "Updates from the SafePathways project",
     "partnersTitle": "Our Partners",
@@ -117,8 +106,8 @@
     }
   },
   "results": {
-    "title": "Results & Resources",
-    "subtitle": "Research findings, tools, and recommendations",
+    "title": "Project Results",
+    "subtitle": "Research findings, solution concepts, guidelines, and policy recommendations",
     "tabAcademic": "Academic Insights",
     "tabSolutions": "Solution Concepts",
     "tabGuidelines": "Guidelines",
@@ -130,10 +119,7 @@
     "guidelinesTitle": "Guidelines for Practitioners",
     "guidelinesText": "Based on our research and co-creation processes, we are developing practical guidelines for planners, architects, and designers on how to meaningfully involve children and parents in urban design decisions that affect their daily mobility.",
     "policyTitle": "Policy Recommendations",
-    "policyText": "SafePathways will produce evidence-based policy recommendations for municipalities seeking to support safe active mobility for children. These recommendations will address infrastructure, community programmes, and governance.",
-    "downloadTitle": "Downloadable Resources",
-    "publicationsTitle": "Publications",
-    "comingSoon": "Publications and resources will be available as the project progresses. Check back soon or subscribe to our newsletter."
+    "policyText": "SafePathways will produce evidence-based policy recommendations for municipalities seeking to support safe active mobility for children. These recommendations will address infrastructure, community programmes, and governance."
   },
   "partners": {
     "title": "Our Partners",

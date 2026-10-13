@@ -6,7 +6,6 @@ import Home from './pages/Home';
 import About from './pages/About';
 import CaseStudies from './pages/CaseStudies';
 import CityDetail from './pages/CityDetail';
-import Results from './pages/Results';
 import Partners from './pages/Partners';
 import News from './pages/News';
 import NewsDetail from './pages/NewsDetail';
@@ -26,7 +25,6 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/cities" element={<CaseStudies />} />
           <Route path="/cities/:slug" element={<CityDetail />} />
-          <Route path="/results" element={<Results />} />
           <Route path="/partners" element={<Partners />} />
           <Route path="/news" element={<News />} />
           <Route path="/news/:id" element={<NewsDetail />} />

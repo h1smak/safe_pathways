@@ -32,7 +32,6 @@ export default function Footer() {
               {[
                 { path: '/about', label: t('nav.about') },
                 { path: '/cities', label: t('nav.caseStudies') },
-                { path: '/results', label: t('nav.results') },
                 { path: '/news', label: t('nav.news') },
               ].map((item) => (
                 <li key={item.path}>

@@ -5,6 +5,7 @@ import Section from '../components/Section';
 import SectionHeader from '../components/SectionHeader';
 import Button from '../components/Button';
 import Card from '../components/Card';
+import Tabs from '../components/Tabs';
 import CityCard from '../components/CityCard';
 import NewsCard from '../components/NewsCard';
 import { cities } from '../content/cities';
@@ -14,6 +15,116 @@ import { newsItems } from '../content/news';
 export default function Home() {
   const { t } = useTranslation();
   const latestNews = newsItems.slice(0, 3);
+
+  const tabs = [
+    {
+      id: 'academic',
+      label: t('results.tabAcademic'),
+      content: (
+        <div>
+          <Card hover={false} className="mb-6">
+            <h3 className="text-xl font-bold text-navy mb-4">{t('results.academicTitle')}</h3>
+            <p className="text-navy-light leading-relaxed">{t('results.academicText')}</p>
+          </Card>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              { title: "Children's Perception of Safety", desc: "How children's mental maps of safety differ from adult assessments across cultures." },
+              { title: 'The Role of Community Trust', desc: "Quantifying the relationship between intergenerational trust and children's independent mobility." },
+              { title: 'Intermediate Spaces', desc: "The overlooked role of courtyards, alleys, and semi-public spaces in children's mobility networks." },
+              { title: 'Cultural Factors in Active Mobility', desc: "How cultural norms and parenting styles shape children's freedom to move." },
+            ].map((insight, i) => (
+              <Card key={insight.title} delay={i * 0.08}>
+                <h4 className="font-bold text-navy">{insight.title}</h4>
+                <p className="text-sm text-navy-light mt-2">{insight.desc}</p>
+              </Card>
+            ))}
+          </div>
+        </div>
+      ),
+    },
+    {
+      id: 'solutions',
+      label: t('results.tabSolutions'),
+      content: (
+        <div>
+          <Card hover={false} className="mb-6">
+            <h3 className="text-xl font-bold text-navy mb-4">{t('results.solutionsTitle')}</h3>
+            <p className="text-navy-light leading-relaxed">{t('results.solutionsText')}</p>
+          </Card>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              { icon: '🛤️', title: 'Courtyard Connectors', desc: 'Safe, marked paths linking residential courtyards to schools through quiet routes.' },
+              { icon: '🚸', title: 'Play Streets', desc: 'Temporary street closures during school hours to create safe spaces for walking and cycling.' },
+              { icon: '🏪', title: 'Safe Haven Network', desc: 'Local shops and businesses marked as trusted places where children can seek help.' },
+              { icon: '🚶', title: 'Walking Bus', desc: 'Organised group walking routes to school supervised by parent volunteers.' },
+              { icon: '🎨', title: 'Child-Designed Wayfinding', desc: 'Colourful route markers designed by children to connect key neighbourhood destinations.' },
+              { icon: '🤝', title: 'Social Safety Net Model', desc: "Community agreements inspired by Taiwan's approach to collective child safety." },
+            ].map((solution, i) => (
+              <Card key={solution.title} delay={i * 0.08}>
+                <span className="text-2xl" aria-hidden="true">{solution.icon}</span>
+                <h4 className="font-bold text-navy mt-2">{solution.title}</h4>
+                <p className="text-sm text-navy-light mt-2">{solution.desc}</p>
+              </Card>
+            ))}
+          </div>
+        </div>
+      ),
+    },
+    {
+      id: 'guidelines',
+      label: t('results.tabGuidelines'),
+      content: (
+        <div>
+          <Card hover={false} className="mb-6">
+            <h3 className="text-xl font-bold text-navy mb-4">{t('results.guidelinesTitle')}</h3>
+            <p className="text-navy-light leading-relaxed">{t('results.guidelinesText')}</p>
+          </Card>
+          <div className="bg-accent-peach-light rounded-2xl p-8">
+            <h4 className="font-bold text-navy mb-4">Key Guideline Topics</h4>
+            <ul className="space-y-3">
+              {[
+                'How to conduct co-mapping workshops with children aged 7–18',
+                'Age-appropriate research methods for participatory urban design',
+                'Ethical considerations when involving children in research',
+                "Translating children's input into actionable design proposals",
+                'Building trust with diverse communities for genuine co-creation',
+              ].map((guideline) => (
+                <li key={guideline} className="flex items-start gap-3">
+                  <span className="mt-1 w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                  <span className="text-navy-light text-sm">{guideline}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ),
+    },
+    {
+      id: 'policy',
+      label: t('results.tabPolicy'),
+      content: (
+        <div>
+          <Card hover={false} className="mb-6">
+            <h3 className="text-xl font-bold text-navy mb-4">{t('results.policyTitle')}</h3>
+            <p className="text-navy-light leading-relaxed">{t('results.policyText')}</p>
+          </Card>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {[
+              { title: 'Safe Routes to School', desc: 'Infrastructure and programme recommendations for safer school journeys.' },
+              { title: 'Community Safety Governance', desc: 'Policy frameworks for formalising community-based child safety networks.' },
+              { title: 'Child-Centred Urban Planning', desc: "Integrating children's perspectives into statutory planning processes." },
+              { title: 'Cross-Sector Collaboration', desc: "Coordinating education, transport, and social policy for children's mobility." },
+            ].map((policy, i) => (
+              <Card key={policy.title} delay={i * 0.08} className="border-l-4 border-primary">
+                <h4 className="font-bold text-navy">{policy.title}</h4>
+                <p className="text-sm text-navy-light mt-2">{policy.desc}</p>
+              </Card>
+            ))}
+          </div>
+        </div>
+      ),
+    },
+  ];
 
   return (
     <>
@@ -187,30 +298,13 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* ── Expected Results ── */}
-      <Section bg="secondary">
+      {/* ── Results ── */}
+      <Section bg="secondary" id="results">
         <SectionHeader
-          title={t('home.resultsTitle')}
-          subtitle={t('home.resultsSubtitle')}
+          title={t('results.title')}
+          subtitle={t('results.subtitle')}
         />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
-            { key: '1', icon: '📊' },
-            { key: '2', icon: '💡' },
-            { key: '3', icon: '📐' },
-            { key: '4', icon: '📋' },
-          ].map((item, i) => (
-            <Card key={item.key} delay={i * 0.1}>
-              <span className="text-3xl" aria-hidden="true">{item.icon}</span>
-              <h3 className="text-lg font-bold text-navy mt-3">
-                {t(`home.result${item.key}Title`)}
-              </h3>
-              <p className="mt-2 text-navy-light text-sm">
-                {t(`home.result${item.key}Text`)}
-              </p>
-            </Card>
-          ))}
-        </div>
+        <Tabs tabs={tabs} />
       </Section>
 
       {/* ── Latest News ── */}
