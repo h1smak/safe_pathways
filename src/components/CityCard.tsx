@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import CityImage from './CityImage';
 import type { CityData } from '../content/cities';
 
 interface CityCardProps {
@@ -14,23 +15,37 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.5, delay }}
+      className="h-full"
     >
       <Link
         to={`/cities/${city.slug}`}
-        className="group block rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl transition-all duration-300 no-underline"
-        aria-label={`Explore ${city.name}, ${city.country}`}
+        className="group flex flex-col h-full rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl transition-all duration-300 no-underline border border-secondary/20"
+        aria-label={`Explore ${city.name}, ${city.country} case study`}
       >
-        {/* Color banner with city icon */}
+        {/* Banner with high-res city image or fallback */}
         <div
-          className="relative h-40 flex items-center justify-center overflow-hidden"
+          className="relative h-48 sm:h-52 w-full overflow-hidden flex items-center justify-center shrink-0"
           style={{ backgroundColor: city.color }}
         >
-          <span className="text-6xl transition-transform duration-300 group-hover:scale-110" role="img" aria-hidden="true">
-            {city.icon}
+          <CityImage
+            city={city}
+            className="w-full h-full"
+            imgClassName="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+
+          {/* Floating country tag badge */}
+          <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/70 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider z-10 shadow-xs">
+            {city.country}
           </span>
-          {/* Decorative path SVG */}
+
+          {/* Floating emoji icon badge */}
+          <div className="absolute top-3 right-3 w-10 h-10 rounded-full bg-white/90 backdrop-blur-md shadow-xs flex items-center justify-center text-xl transition-transform duration-300 group-hover:scale-110 z-10">
+            <span role="img" aria-hidden="true">{city.icon}</span>
+          </div>
+
+          {/* Decorative wave path transition into white card body */}
           <svg
-            className="absolute bottom-0 left-0 w-full h-8 text-white"
+            className="absolute bottom-0 left-0 w-full h-6 text-white pointer-events-none z-10"
             viewBox="0 0 400 30"
             preserveAspectRatio="none"
             aria-hidden="true"
@@ -41,14 +56,17 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
             />
           </svg>
         </div>
-        <div className="p-5">
+
+        {/* Card Content */}
+        <div className="p-5 flex flex-col flex-1">
           <h3 className="text-xl font-bold text-navy group-hover:text-primary transition-colors">
             {city.name}
           </h3>
-          <p className="text-sm text-navy-light mt-1">{city.neighbourhood}</p>
-          <p className="text-xs text-primary font-semibold mt-2 uppercase tracking-wide">
-            {city.country}
-          </p>
+          <p className="text-sm text-navy-light mt-1 flex-1">{city.neighbourhood}</p>
+          <div className="mt-4 pt-3 border-t border-secondary/20 flex items-center justify-between text-xs font-semibold text-primary">
+            <span className="group-hover:underline">Explore case study</span>
+            <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+          </div>
         </div>
       </Link>
     </motion.div>

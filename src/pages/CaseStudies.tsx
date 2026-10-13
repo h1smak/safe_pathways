@@ -7,6 +7,7 @@ import SEO from '../components/SEO';
 import Section from '../components/Section';
 import SectionHeader from '../components/SectionHeader';
 import CityCard from '../components/CityCard';
+import CityImage from '../components/CityImage';
 import { cities } from '../content/cities';
 
 // Fix Leaflet default icon issue
@@ -77,16 +78,24 @@ export default function CaseStudies() {
                 icon={defaultIcon}
               >
                 <Popup>
-                  <div className="text-center p-1">
-                    <strong className="text-navy font-heading">{city.name}</strong>
+                  <div className="text-center p-1 min-w-[150px]">
+                    <div className="w-full h-20 rounded-lg overflow-hidden mb-2 shadow-xs border border-secondary/30">
+                      <CityImage
+                        city={city}
+                        className="w-full h-full"
+                        imgClassName="w-full h-full object-cover"
+                      />
+                    </div>
+                    <strong className="text-navy font-heading text-sm sm:text-base">{city.name}</strong>
                     <br />
-                    <span className="text-sm text-navy-light">{city.neighbourhood}</span>
+                    <span className="text-xs text-navy-light">{city.neighbourhood}</span>
                     <br />
                     <a
-                      href={`/cities/${city.slug}`}
-                      className="text-primary text-sm font-semibold mt-1 inline-block"
+                      href={`#/cities/${city.slug}`}
+                      className="text-primary text-xs font-bold mt-2 inline-flex items-center gap-1 hover:underline"
                     >
-                      Explore →
+                      <span>Explore case study</span>
+                      <span aria-hidden="true">→</span>
                     </a>
                   </div>
                 </Popup>

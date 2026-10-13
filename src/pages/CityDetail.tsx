@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
 import Card from '../components/Card';
+import CityImage from '../components/CityImage';
 import { cities } from '../content/cities';
 
 export default function CityDetail() {
@@ -46,22 +47,43 @@ export default function CityDetail() {
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             to="/cities"
-            className="inline-flex items-center gap-1 text-white/80 hover:text-white text-sm font-medium mb-6 no-underline transition-colors"
+            className="inline-flex items-center gap-1.5 text-white/90 hover:text-white text-sm font-semibold mb-8 no-underline transition-colors bg-black/15 hover:bg-black/25 px-4 py-1.5 rounded-full backdrop-blur-xs w-fit"
           >
-            {t('cities.backToAll')}
+            <span aria-hidden="true">←</span>
+            <span>{t('cities.backToAll')}</span>
           </Link>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-          >
-            <span className="text-6xl mb-4 block" aria-hidden="true">{city.icon}</span>
-            <h1 className="text-4xl md:text-5xl font-extrabold text-white">
-              {t(`${prefix}.name`)}
-            </h1>
-            <p className="text-xl text-white/90 mt-2 font-heading font-semibold">
-              {t(`${prefix}.neighbourhood`)}, {t(`${prefix}.country`)}
-            </p>
-          </motion.div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="lg:col-span-7"
+            >
+              <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-sm font-bold text-navy mb-4 shadow-xs">
+                <span className="text-xl" aria-hidden="true">{city.icon}</span>
+                <span>{city.country}</span>
+              </div>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight">
+                {t(`${prefix}.name`)}
+              </h1>
+              <p className="text-xl text-white/90 mt-3 font-heading font-semibold">
+                {t(`${prefix}.neighbourhood`)}, {t(`${prefix}.country`)}
+              </p>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.15 }}
+              className="lg:col-span-5"
+            >
+              <div className="aspect-square max-w-xs sm:max-w-sm md:max-w-md mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 border-white/90 bg-white">
+                <CityImage
+                  city={city}
+                  className="w-full h-full"
+                  imgClassName="w-full h-full object-cover"
+                />
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 
@@ -134,18 +156,27 @@ export default function CityDetail() {
         </div>
       </Section>
 
-      {/* Gallery placeholder */}
+      {/* Gallery */}
       <Section bg="white">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-bold text-navy mb-6">{t('cities.gallery')}</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-            {/* TODO: Replace with actual photos */}
-            {[1, 2, 3, 4, 5, 6].map((n) => (
+            <div className="aspect-[4/3] rounded-xl overflow-hidden shadow-sm border border-secondary/30 relative group">
+              <CityImage
+                city={city}
+                className="w-full h-full"
+                imgClassName="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-md bg-navy/75 text-white text-[11px] font-bold uppercase tracking-wider backdrop-blur-xs">
+                {city.name} Overview
+              </span>
+            </div>
+            {[2, 3, 4, 5, 6].map((n) => (
               <div
                 key={n}
-                className="aspect-[4/3] rounded-xl bg-secondary-light flex items-center justify-center"
+                className="aspect-[4/3] rounded-xl bg-secondary-light/60 border border-dashed border-secondary/50 flex items-center justify-center text-center p-3"
               >
-                <span className="text-navy-light text-sm">Photo {n}</span>
+                <span className="text-navy-light text-xs font-medium">Workshop Photo {n}</span>
               </div>
             ))}
           </div>

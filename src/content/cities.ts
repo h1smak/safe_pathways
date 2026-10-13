@@ -7,6 +7,7 @@ export interface CityData {
   lng: number;
   color: string;
   icon: string;
+  image?: string;
 }
 
 export const cities: CityData[] = [
@@ -19,6 +20,7 @@ export const cities: CityData[] = [
     lng: 24.1052,
     color: '#4680ad',
     icon: '🏛️',
+    image: '/images/cities/riga.png',
   },
   {
     slug: 'rotterdam',
@@ -29,6 +31,7 @@ export const cities: CityData[] = [
     lng: 4.4987,
     color: '#e2de80',
     icon: '🚲',
+    image: '/images/cities/rotterdam.png',
   },
   {
     slug: 'barcelona',
@@ -39,6 +42,7 @@ export const cities: CityData[] = [
     lng: 2.1702,
     color: '#fadcc4',
     icon: '🌇',
+    image: '/images/cities/barcelona.png',
   },
   {
     slug: 'taipei',
@@ -49,5 +53,7 @@ export const cities: CityData[] = [
     lng: 121.5433,
     color: '#ffdca6',
     icon: '🏮',
+    image: '/images/cities/taipei.png',
   },
 ];
+
