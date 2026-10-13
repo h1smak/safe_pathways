@@ -2,7 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
-import SectionHeader from '../components/SectionHeader';
 import PartnerCard from '../components/PartnerCard';
 import { partners } from '../content/partners';
 
@@ -48,19 +47,6 @@ export default function Partners() {
           {partners.map((partner, i) => (
             <PartnerCard key={partner.name} partner={partner} delay={i * 0.08} />
           ))}
-        </div>
-      </Section>
-
-      {/* EU acknowledgement */}
-      <Section bg="white">
-        <SectionHeader title="Funding" />
-        <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-4 p-6 rounded-2xl bg-secondary-light">
-            <span className="text-5xl" aria-hidden="true">🇪🇺</span>
-            <p className="text-sm text-navy-light text-left">
-              {t('footer.fundingText')}
-            </p>
-          </div>
         </div>
       </Section>
     </>
