@@ -1,8 +1,7 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import CookieBanner from './components/CookieBanner';
-import Home from './pages/Home';
 import About from './pages/About';
 import CaseStudies from './pages/CaseStudies';
 import CityDetail from './pages/CityDetail';
@@ -21,8 +20,8 @@ function App() {
       <Header />
       <main id="main-content" className="flex-1 focus:outline-none" tabIndex={-1}>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
+          <Route path="/" element={<About />} />
+          <Route path="/about" element={<Navigate to="/" replace />} />
           <Route path="/cities" element={<CaseStudies />} />
           <Route path="/cities/:slug" element={<CityDetail />} />
           <Route path="/partners" element={<Partners />} />

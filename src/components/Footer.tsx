@@ -30,7 +30,7 @@ export default function Footer() {
             <h3 className="font-heading font-bold text-lg mb-4">Explore</h3>
             <ul className="space-y-2">
               {[
-                { path: '/about', label: t('nav.about') },
+                { path: '/', label: t('nav.about') },
                 { path: '/cities', label: t('nav.caseStudies') },
                 { path: '/news', label: t('nav.news') },
               ].map((item) => (

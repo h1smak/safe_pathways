@@ -1,6 +1,5 @@
 {
   "nav": {
-    "home": "Home",
     "about": "About",
     "caseStudies": "Case Studies",
     "partners": "Partners",
@@ -13,15 +12,6 @@
     "heroSubtitle": "Researching how children move through their neighbourhoods to create safer, healthier, more joyful streets across Europe and Asia.",
     "heroCta": "Explore our cities",
     "heroCtaSecondary": "Learn more",
-    "challengeTitle": "The Challenge",
-    "challengeText": "Physical activity among children is declining across Europe. Parents increasingly drive children to school, which increases congestion, CO₂ emissions, and reduces street safety. In Taiwan, stronger community bonds and trust between families, schools, and local residents create a natural safety net that enables children to walk and cycle freely. SafePathways bridges these insights to help European cities create safer streets for children.",
-    "approachTitle": "Our Approach",
-    "approachStep1Title": "Co-Map",
-    "approachStep1Text": "We map neighbourhoods together with children and parents, capturing safe and hazardous spaces, routes, values, and social connections.",
-    "approachStep2Title": "Co-Create",
-    "approachStep2Text": "We bring together children, parents, teachers, and community stakeholders to design physical and social solutions.",
-    "approachStep3Title": "Compare",
-    "approachStep3Text": "We compare findings across four cities to identify cultural, urban, and societal factors that support safe active mobility.",
     "citiesTitle": "Our Cities",
     "citiesSubtitle": "Four neighbourhoods, four stories of how children move",
     "newsTitle": "Latest News",

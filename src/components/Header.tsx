@@ -5,8 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { languages } from '../i18n';
 
 const navItems = [
-  { path: '/', labelKey: 'nav.home' },
-  { path: '/about', labelKey: 'nav.about' },
+  { path: '/', labelKey: 'nav.about' },
   { path: '/cities', labelKey: 'nav.caseStudies' },
   { path: '/partners', labelKey: 'nav.partners' },
   { path: '/news', labelKey: 'nav.news' },
