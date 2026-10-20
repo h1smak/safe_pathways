@@ -520,14 +520,16 @@ export default function CaseStudiesMap() {
                 }`}
               >
                 <span
-                  className="w-2.5 h-2.5 rounded-full border border-white shadow-2xs"
+                  className="w-2.5 h-2.5 rounded-full border border-white shadow-2xs shrink-0"
                   style={{ backgroundColor: pinColor }}
                 />
+                <img
+                  src={city.flag}
+                  alt=""
+                  className="w-3.5 h-3.5 rounded-full object-cover shrink-0 shadow-2xs"
+                  aria-hidden="true"
+                />
                 <span>{city.name}</span>
-                <span className="text-[10px] text-navy/50 font-normal inline-flex items-center gap-1">
-                  <img src={city.flag} alt="" className="w-2.5 h-2.5 rounded-full object-cover shrink-0" aria-hidden="true" />
-                  ({city.country})
-                </span>
               </button>
             );
           })}
@@ -577,6 +579,7 @@ function CityTooltip({
             city={tip.city}
             className="w-full h-full"
             imgClassName="w-full h-full object-cover"
+            showFallbackIcon={false}
           />
           <div
             className="absolute inset-0"
@@ -584,16 +587,15 @@ function CityTooltip({
               background: `linear-gradient(to top, ${tip.pinColor}99, transparent)`,
             }}
           />
-          <span
-            className="absolute bottom-1.5 left-2.5 text-lg drop-shadow-sm"
-            aria-hidden="true"
-          >
-            {tip.city.icon}
-          </span>
-          <span className="absolute top-1.5 right-2 px-1.5 py-0.5 rounded-full bg-navy/70 backdrop-blur-xs text-white text-[9px] font-bold uppercase tracking-wider inline-flex items-center gap-1">
-            <img src={tip.city.flag} alt="" className="w-2.5 h-2.5 rounded-full object-cover shrink-0" aria-hidden="true" />
-            <span>{tip.city.country}</span>
-          </span>
+          {/* Floating flag badge in top left corner */}
+          <div className="absolute top-1.5 left-1.5 w-6 h-6 rounded-full bg-white/90 backdrop-blur-md shadow-xs border border-white/80 p-0.5 flex items-center justify-center z-10">
+            <img
+              src={tip.city.flag}
+              alt=""
+              className="w-full h-full rounded-full object-cover shadow-2xs shrink-0"
+              aria-hidden="true"
+            />
+          </div>
         </div>
 
         {/* Card info */}

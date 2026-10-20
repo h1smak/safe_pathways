@@ -31,17 +31,17 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
             city={city}
             className="w-full h-full"
             imgClassName="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            showFallbackIcon={false}
           />
 
-          {/* Floating country tag badge */}
-          <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/70 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider z-10 shadow-xs flex items-center gap-1.5">
-            <img src={city.flag} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
-            <span>{city.country}</span>
-          </span>
-
-          {/* Floating emoji icon badge */}
-          <div className="absolute top-3 right-3 w-10 h-10 rounded-full bg-white/90 backdrop-blur-md shadow-xs flex items-center justify-center text-xl transition-transform duration-300 group-hover:scale-110 z-10">
-            <span role="img" aria-hidden="true">{city.icon}</span>
+          {/* Floating flag badge in top left corner */}
+          <div className="absolute top-3 left-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-md shadow-md border border-white/80 p-1 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 z-10">
+            <img
+              src={city.flag}
+              alt=""
+              className="w-full h-full rounded-full object-cover shadow-2xs shrink-0"
+              aria-hidden="true"
+            />
           </div>
 
           {/* Decorative wave path transition into white card body */}
