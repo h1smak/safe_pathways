@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import BrandLogo from './BrandLogo';
+import { CONTACT_CONFIG } from '../config/contact';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -81,7 +82,7 @@ export default function Footer() {
               <ul className="space-y-3.5 mb-7">
                 <li>
                   <a
-                    href="mailto:info@safepathways.eu"
+                    href={`mailto:${CONTACT_CONFIG.projectLeaderEmail}`}
                     className="text-navy/80 hover:text-primary transition-all duration-300 ease-out text-base font-medium no-underline flex items-center gap-2.5 hover:translate-x-1"
                   >
                     <svg
@@ -99,7 +100,7 @@ export default function Footer() {
                       <rect x="2" y="4" width="20" height="16" rx="2" />
                       <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                     </svg>
-                    info@safepathways.eu
+                    {CONTACT_CONFIG.projectLeaderEmail}
                   </a>
                 </li>
               </ul>

@@ -132,9 +132,16 @@
     "formCity": "Related city (optional)",
     "formMessage": "Your message",
     "formSubmit": "Send message",
-    "formSuccess": "Thank you for your message! We'll respond within 5 working days.",
+    "formSubmitting": "Sending message...",
+    "formSuccess": "Thank you for your message! It has been successfully delivered to the SafePathways project leaders.",
+    "formSendAnother": "Send another message",
+    "formError": "We couldn't deliver your message automatically. You can try again or send it directly via your email client.",
+    "formSendDirect": "Send via Email App",
+    "formTryAgain": "Try Again",
+    "copyEmail": "Copy email",
+    "emailCopied": "Copied to clipboard!",
     "infoTitle": "Other Ways to Reach Us",
-    "emailLabel": "Email",
+    "emailLabel": "Project Leaders Email",
     "socialLabel": "Follow us"
   },
   "footer": {

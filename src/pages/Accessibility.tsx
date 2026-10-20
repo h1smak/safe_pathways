@@ -1,5 +1,6 @@
 import SEO from '../components/SEO';
 import Section from '../components/Section';
+import { CONTACT_CONFIG } from '../config/contact';
 
 export default function Accessibility() {
   return (
@@ -35,7 +36,9 @@ export default function Accessibility() {
           <h2 className="text-xl font-bold text-navy mt-8">Feedback</h2>
           <p className="text-navy-light">
             If you encounter any accessibility barriers on this website, please let us know at{' '}
-            <a href="mailto:info@safepathways.eu" className="text-primary">info@safepathways.eu</a>.
+            <a href={`mailto:${CONTACT_CONFIG.projectLeaderEmail}`} className="text-primary hover:underline">
+              {CONTACT_CONFIG.projectLeaderEmail}
+            </a>.
             We will do our best to address the issue promptly.
           </p>
         </div>

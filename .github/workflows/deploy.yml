@@ -28,6 +28,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build
+        env:
+          VITE_WEB3FORMS_KEY: ${{ secrets.VITE_WEB3FORMS_KEY || vars.VITE_WEB3FORMS_KEY }}
+          VITE_CONTACT_EMAIL: ${{ vars.VITE_CONTACT_EMAIL || 'maksym.ihnatiev_1@rtu.lv' }}
+          VITE_DPO_EMAIL: ${{ vars.VITE_DPO_EMAIL || 'info@safepathways.eu' }}
         run: npm run build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

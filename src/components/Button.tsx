@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, AnchorHTMLAttributes } from 'react';
+import type { ButtonHTMLAttributes, AnchorHTMLAttributes, ReactNode } from 'react';
 import { Link, type LinkProps } from 'react-router-dom';
 
 type Variant = 'primary' | 'secondary' | 'outline' | 'ghost';
@@ -27,10 +27,12 @@ const sizeClasses: Record<Size, string> = {
 type ButtonBaseProps = {
   variant?: Variant;
   size?: Size;
+  className?: string;
+  children?: ReactNode;
 };
 
 type AsButton = ButtonBaseProps &
-  ButtonHTMLAttributes<HTMLButtonElement> & {
+  Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className'> & {
     as?: 'button';
     to?: never;
     href?: never;
@@ -43,7 +45,7 @@ type AsLink = ButtonBaseProps &
   };
 
 type AsAnchor = ButtonBaseProps &
-  AnchorHTMLAttributes<HTMLAnchorElement> & {
+  Omit<AnchorHTMLAttributes<HTMLAnchorElement>, 'className'> & {
     as: 'a';
     to?: never;
   };
@@ -51,30 +53,47 @@ type AsAnchor = ButtonBaseProps &
 type ButtonProps = AsButton | AsLink | AsAnchor;
 
 export default function Button(props: ButtonProps) {
-  const { variant = 'primary', size = 'md', as = 'button', ...rest } = props;
-  const className = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]}`;
+  const {
+    variant = 'primary',
+    size = 'md',
+    as = 'button',
+    className = '',
+    children,
+    ...rest
+  } = props;
+
+  const combinedClassName = `${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${className}`.trim();
 
   if (as === 'link') {
-    const { to, children, ...linkRest } = rest as Omit<AsLink, 'as' | 'variant' | 'size'>;
+    const { to, ...linkRest } = rest as Omit<
+      AsLink,
+      'as' | 'variant' | 'size' | 'className' | 'children'
+    >;
     return (
-      <Link to={to!} className={className} {...linkRest}>
+      <Link to={to!} className={combinedClassName} {...linkRest}>
         {children}
       </Link>
     );
   }
 
   if (as === 'a') {
-    const { children, ...anchorRest } = rest as Omit<AsAnchor, 'as' | 'variant' | 'size'>;
+    const anchorRest = rest as Omit<
+      AsAnchor,
+      'as' | 'variant' | 'size' | 'className' | 'children'
+    >;
     return (
-      <a className={className} {...anchorRest}>
+      <a className={combinedClassName} {...anchorRest}>
         {children}
       </a>
     );
   }
 
-  const { children, ...btnRest } = rest as Omit<AsButton, 'as' | 'variant' | 'size'>;
+  const btnRest = rest as Omit<
+    AsButton,
+    'as' | 'variant' | 'size' | 'className' | 'children'
+  >;
   return (
-    <button className={className} {...btnRest}>
+    <button className={combinedClassName} {...btnRest}>
       {children}
     </button>
   );

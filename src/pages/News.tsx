@@ -88,17 +88,33 @@ export default function News() {
           {/* City filter */}
           <div>
             <label htmlFor="city-filter" className="block text-sm font-semibold text-navy mb-2">Filter by city</label>
-            <select
-              id="city-filter"
-              value={cityFilter}
-              onChange={(e) => setCityFilter(e.target.value)}
-              className="px-4 py-2 rounded-xl border-2 border-secondary bg-white text-navy text-sm focus:border-primary outline-none"
-            >
-              <option value="all">All cities</option>
-              {cities.map((city) => (
-                <option key={city.slug} value={city.slug}>{city.name}</option>
-              ))}
-            </select>
+            <div className="relative inline-block">
+              <select
+                id="city-filter"
+                value={cityFilter}
+                onChange={(e) => setCityFilter(e.target.value)}
+                className="appearance-none pr-9 px-4 py-2 rounded-xl border-2 border-secondary bg-white text-navy text-sm focus:border-primary outline-none cursor-pointer"
+              >
+                <option value="all">All cities</option>
+                {cities.map((city) => (
+                  <option key={city.slug} value={city.slug}>{city.name}</option>
+                ))}
+              </select>
+              <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-navy/60">
+                <svg
+                  className="w-4 h-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </div>
+            </div>
           </div>
         </div>
 

@@ -1,5 +1,6 @@
 import SEO from '../components/SEO';
 import Section from '../components/Section';
+import { CONTACT_CONFIG } from '../config/contact';
 
 export default function Privacy() {
   return (
@@ -16,7 +17,6 @@ export default function Privacy() {
       <Section bg="cream">
         <div className="max-w-3xl mx-auto prose">
           <p className="text-navy-light">
-            {/* TODO: Replace with actual privacy policy content */}
             SafePathways is committed to protecting the privacy of all website visitors and project participants, with particular attention to the privacy and safety of children.
           </p>
           <h2 className="text-xl font-bold text-navy mt-8">Data We Collect</h2>
@@ -29,11 +29,17 @@ export default function Privacy() {
           </p>
           <h2 className="text-xl font-bold text-navy mt-8">Your Rights</h2>
           <p className="text-navy-light">
-            Under the General Data Protection Regulation (GDPR), you have the right to access, correct, or delete any personal data we hold about you. To exercise these rights, please contact us at <a href="mailto:info@safepathways.eu" className="text-primary">info@safepathways.eu</a>.
+            Under the General Data Protection Regulation (GDPR), you have the right to access, correct, or delete any personal data we hold about you. To exercise these rights, please contact us at{' '}
+            <a href={`mailto:${CONTACT_CONFIG.projectLeaderEmail}`} className="text-primary hover:underline">
+              {CONTACT_CONFIG.projectLeaderEmail}
+            </a>.
           </p>
           <h2 className="text-xl font-bold text-navy mt-8">Contact</h2>
           <p className="text-navy-light">
-            For questions about this privacy policy, please contact the SafePathways Data Protection Officer at <a href="mailto:dpo@safepathways.eu" className="text-primary">dpo@safepathways.eu</a>.
+            For questions about this privacy policy, please contact the SafePathways Data Protection Officer at{' '}
+            <a href={`mailto:${CONTACT_CONFIG.dpoEmail}`} className="text-primary hover:underline">
+              {CONTACT_CONFIG.dpoEmail}
+            </a>.
           </p>
         </div>
       </Section>
