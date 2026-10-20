@@ -34,8 +34,9 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
           />
 
           {/* Floating country tag badge */}
-          <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/70 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider z-10 shadow-xs">
-            {city.country}
+          <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-navy/70 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider z-10 shadow-xs flex items-center gap-1.5">
+            <img src={city.flag} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
+            <span>{city.country}</span>
           </span>
 
           {/* Floating emoji icon badge */}

@@ -15,19 +15,7 @@ const sizeClasses = {
   xl: 'w-36 h-36 sm:w-40 sm:h-40 md:w-48 md:h-48 text-3xl p-4 sm:p-6',
 };
 
-/**
- * Ensures path is prefixed with Vite's BASE_URL (e.g. '/safe_pathways/')
- */
-function resolveAssetUrl(path: string): string {
-  if (!path) return '';
-  if (path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
-    return path;
-  }
-  const cleanPath = path.startsWith('/') ? path.slice(1) : path;
-  const baseUrl = import.meta.env.BASE_URL || '/';
-  const prefix = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
-  return `${prefix}${cleanPath}`;
-}
+import { resolveAssetUrl } from '../utils/assets';
 
 export default function PartnerLogo({
   partner,

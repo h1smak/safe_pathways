@@ -12,6 +12,7 @@ import NewsCard from '../components/NewsCard';
 import { cities } from '../content/cities';
 import { newsItems } from '../content/news';
 import PartnerCarousel from '../components/PartnerCarousel';
+import { resolveAssetUrl } from '../utils/assets';
 
 export default function About() {
   const { t } = useTranslation();
@@ -298,12 +299,16 @@ export default function About() {
           <Card hover={false} className="bg-secondary-light p-8">
             <div className="grid grid-cols-2 gap-6 text-center">
               <div>
-                <div className="text-4xl mb-2" aria-hidden="true">🇪🇺</div>
+                <div className="flex justify-center mb-3" aria-hidden="true">
+                  <img src={resolveAssetUrl('flags/eu.svg')} alt="Europe" className="w-12 h-12 rounded-full object-cover shadow-xs" />
+                </div>
                 <h4 className="font-bold text-navy">Europe</h4>
                 <p className="text-sm text-navy-light mt-1">Infrastructure-focused approaches</p>
               </div>
               <div>
-                <div className="text-4xl mb-2" aria-hidden="true">🇹🇼</div>
+                <div className="flex justify-center mb-3" aria-hidden="true">
+                  <img src={resolveAssetUrl('flags/tw.png')} alt="Taiwan" className="w-12 h-12 rounded-full object-cover shadow-xs" />
+                </div>
                 <h4 className="font-bold text-navy">Taiwan</h4>
                 <p className="text-sm text-navy-light mt-1">Community trust-based approaches</p>
               </div>

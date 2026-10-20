@@ -59,7 +59,7 @@ export default function CityDetail() {
               className="lg:col-span-7"
             >
               <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-sm font-bold text-navy mb-4 shadow-xs">
-                <span className="text-xl" aria-hidden="true">{city.icon}</span>
+                <img src={city.flag} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-2xs" aria-hidden="true" />
                 <span>{city.country}</span>
               </div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight">

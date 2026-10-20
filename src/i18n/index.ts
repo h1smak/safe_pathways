@@ -2,6 +2,7 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 import en from './locales/en.json';
+import { resolveAssetUrl } from '../utils/assets';
 
 // TODO: Add translations for other languages
 // import lv from './locales/lv.json';
@@ -36,9 +37,9 @@ i18n
 export default i18n;
 
 export const languages = [
-  { code: 'en', label: 'English', flag: '🇬🇧' },
-  { code: 'lv', label: 'Latviešu', flag: '🇱🇻' },
-  { code: 'nl', label: 'Nederlands', flag: '🇳🇱' },
-  { code: 'es', label: 'Español', flag: '🇪🇸' },
-  { code: 'zh', label: '中文', flag: '🇹🇼' },
+  { code: 'en', label: 'English', flag: resolveAssetUrl('flags/en.png') },
+  { code: 'lv', label: 'Latviešu', flag: resolveAssetUrl('flags/lv.png') },
+  { code: 'nl', label: 'Nederlands', flag: resolveAssetUrl('flags/nl.png') },
+  { code: 'es', label: 'Español', flag: resolveAssetUrl('flags/es.png') },
+  { code: 'zh', label: '中文', flag: resolveAssetUrl('flags/tw.png') },
 ];

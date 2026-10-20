@@ -7,6 +7,10 @@ import type { GeometryCollection } from 'topojson-specification';
 import worldTopo from 'world-atlas/countries-110m.json';
 import { cities, type CityData } from '../content/cities';
 import CityImage from './CityImage';
+import { resolveAssetUrl } from '../utils/assets';
+
+const FLAG_EU = resolveAssetUrl('flags/eu.svg');
+const FLAG_TW = resolveAssetUrl('flags/tw.png');
 
 /* ════════════════════════════════════════════════════════════
    SafePathways Design System Tokens
@@ -265,7 +269,7 @@ export default function CaseStudiesMap() {
               />
             )}
             <span className="relative z-10 flex items-center gap-1.5">
-              <span>🇪🇺</span>
+              <img src={FLAG_EU} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
               <span>Europe (3)</span>
             </span>
           </button>
@@ -290,7 +294,7 @@ export default function CaseStudiesMap() {
               />
             )}
             <span className="relative z-10 flex items-center gap-1.5">
-              <span>🇹🇼</span>
+              <img src={FLAG_TW} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
               <span>East Asia (1)</span>
             </span>
           </button>
@@ -308,7 +312,7 @@ export default function CaseStudiesMap() {
                 {/* Europe Card Header */}
                 <div className="flex items-center justify-between px-3.5 sm:px-4 py-3 bg-gradient-to-r from-primary/10 via-primary/5 to-white border-b border-primary/20">
                   <div className="flex items-center gap-2.5">
-                    <span className="text-xl shrink-0" aria-hidden="true">🇪🇺</span>
+                    <img src={FLAG_EU} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
                         <span>Europe Hub</span>
@@ -354,7 +358,7 @@ export default function CaseStudiesMap() {
                 {/* East Asia Card Header */}
                 <div className="flex items-center justify-between px-3.5 sm:px-4 py-3 bg-gradient-to-r from-[#d6453d]/10 via-[#d6453d]/5 to-white border-b border-[#d6453d]/20">
                   <div className="flex items-center gap-2.5">
-                    <span className="text-xl shrink-0" aria-hidden="true">🇹🇼</span>
+                    <img src={FLAG_TW} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
                         <span>East Asia Hub</span>
@@ -404,7 +408,7 @@ export default function CaseStudiesMap() {
             <div className="bg-white rounded-2xl border-2 border-primary/30 shadow-sm flex flex-col overflow-hidden">
               <div className="flex items-center justify-between px-4 sm:px-5 py-3 bg-gradient-to-r from-primary/10 via-primary/5 to-white border-b border-primary/20">
                 <div className="flex items-center gap-2.5">
-                  <span className="text-2xl" aria-hidden="true">🇪🇺</span>
+                  <img src={FLAG_EU} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
                       Europe Hub — All 3 Neighbourhood Locations
@@ -451,7 +455,7 @@ export default function CaseStudiesMap() {
             <div className="bg-white rounded-2xl border-2 border-[#d6453d]/30 shadow-sm flex flex-col overflow-hidden">
               <div className="flex items-center justify-between px-4 sm:px-5 py-3 bg-gradient-to-r from-[#d6453d]/10 via-[#d6453d]/5 to-white border-b border-[#d6453d]/20">
                 <div className="flex items-center gap-2.5">
-                  <span className="text-2xl" aria-hidden="true">🇹🇼</span>
+                  <img src={FLAG_TW} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
                       East Asia Hub — Taipei, Taiwan
@@ -520,7 +524,8 @@ export default function CaseStudiesMap() {
                   style={{ backgroundColor: pinColor }}
                 />
                 <span>{city.name}</span>
-                <span className="text-[10px] text-navy/50 font-normal">
+                <span className="text-[10px] text-navy/50 font-normal inline-flex items-center gap-1">
+                  <img src={city.flag} alt="" className="w-2.5 h-2.5 rounded-full object-cover shrink-0" aria-hidden="true" />
                   ({city.country})
                 </span>
               </button>
@@ -585,8 +590,9 @@ function CityTooltip({
           >
             {tip.city.icon}
           </span>
-          <span className="absolute top-1.5 right-2 px-1.5 py-0.5 rounded-full bg-navy/70 backdrop-blur-xs text-white text-[9px] font-bold uppercase tracking-wider">
-            {tip.city.country}
+          <span className="absolute top-1.5 right-2 px-1.5 py-0.5 rounded-full bg-navy/70 backdrop-blur-xs text-white text-[9px] font-bold uppercase tracking-wider inline-flex items-center gap-1">
+            <img src={tip.city.flag} alt="" className="w-2.5 h-2.5 rounded-full object-cover shrink-0" aria-hidden="true" />
+            <span>{tip.city.country}</span>
           </span>
         </div>
 
