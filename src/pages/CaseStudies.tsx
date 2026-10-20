@@ -1,25 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
-import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
-import { Icon } from 'leaflet';
-import 'leaflet/dist/leaflet.css';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
 import SectionHeader from '../components/SectionHeader';
 import CityCard from '../components/CityCard';
-import CityImage from '../components/CityImage';
+import CaseStudiesMap from '../components/CaseStudiesMap';
 import { cities } from '../content/cities';
-
-// Fix Leaflet default icon issue
-const defaultIcon = new Icon({
-  iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
-  iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
-  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
-  iconSize: [25, 41],
-  iconAnchor: [12, 41],
-  popupAnchor: [1, -34],
-  shadowSize: [41, 41],
-});
 
 export default function CaseStudies() {
   const { t } = useTranslation();
@@ -60,49 +46,15 @@ export default function CaseStudies() {
       {/* Map */}
       <Section bg="white">
         <SectionHeader title={t('cities.mapPrompt')} />
-        <div className="rounded-2xl overflow-hidden shadow-lg border-2 border-secondary" style={{ height: '450px' }}>
-          <MapContainer
-            center={[40, 40]}
-            zoom={3}
-            scrollWheelZoom={false}
-            style={{ height: '100%', width: '100%' }}
-          >
-            <TileLayer
-              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            />
-            {cities.map((city) => (
-              <Marker
-                key={city.slug}
-                position={[city.lat, city.lng]}
-                icon={defaultIcon}
-              >
-                <Popup>
-                  <div className="text-center p-1 min-w-[150px]">
-                    <div className="w-full h-20 rounded-lg overflow-hidden mb-2 shadow-xs border border-secondary/30">
-                      <CityImage
-                        city={city}
-                        className="w-full h-full"
-                        imgClassName="w-full h-full object-cover"
-                      />
-                    </div>
-                    <strong className="text-navy font-heading text-sm sm:text-base">{city.name}</strong>
-                    <br />
-                    <span className="text-xs text-navy-light">{city.neighbourhood}</span>
-                    <br />
-                    <a
-                      href={`#/cities/${city.slug}`}
-                      className="text-primary text-xs font-bold mt-2 inline-flex items-center gap-1 hover:underline"
-                    >
-                      <span>Explore case study</span>
-                      <span aria-hidden="true">→</span>
-                    </a>
-                  </div>
-                </Popup>
-              </Marker>
-            ))}
-          </MapContainer>
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="rounded-2xl overflow-hidden shadow-lg border-2 border-secondary"
+        >
+          <CaseStudiesMap />
+        </motion.div>
       </Section>
 
       {/* City cards */}
