@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { geoMercator, geoPath, geoGraticule10 } from 'd3-geo';
@@ -157,8 +157,12 @@ type ViewMode = 'all' | 'europe' | 'taipei';
 interface TooltipState {
   city: CityData;
   pinColor: string;
-  leftPercent: number;
-  topPercent: number;
+  x: number;
+  y: number;
+  containerW: number;
+  containerH: number;
+  parentW: number;
+  parentH: number;
   cardId: string;
 }
 
@@ -170,6 +174,15 @@ export default function CaseStudiesMap() {
   const [viewMode, setViewMode] = useState<ViewMode>('all');
   const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
   const [tip, setTip] = useState<TooltipState | null>(null);
+  const leaveTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (leaveTimerRef.current) {
+        clearTimeout(leaveTimerRef.current);
+      }
+    };
+  }, []);
 
   const onCityHover = useCallback(
     (
@@ -180,13 +193,26 @@ export default function CaseStudiesMap() {
       containerW: number,
       containerH: number,
       cardId: string,
+      domContainer?: HTMLDivElement | null,
     ) => {
+      if (leaveTimerRef.current) {
+        clearTimeout(leaveTimerRef.current);
+        leaveTimerRef.current = null;
+      }
+
+      const parentW = domContainer?.clientWidth || containerW;
+      const parentH = domContainer?.clientHeight || containerH;
+
       setHoveredSlug(city.slug);
       setTip({
         city,
         pinColor,
-        leftPercent: (x / containerW) * 100,
-        topPercent: (y / containerH) * 100,
+        x,
+        y,
+        containerW,
+        containerH,
+        parentW,
+        parentH,
         cardId,
       });
     },
@@ -194,9 +220,26 @@ export default function CaseStudiesMap() {
   );
 
   const onCityLeave = useCallback(() => {
-    setHoveredSlug(null);
-    setTip(null);
+    if (leaveTimerRef.current) {
+      clearTimeout(leaveTimerRef.current);
+    }
+    leaveTimerRef.current = window.setTimeout(() => {
+      setHoveredSlug(null);
+      setTip(null);
+      leaveTimerRef.current = null;
+    }, 150);
   }, []);
+
+  const onTooltipEnter = useCallback(() => {
+    if (leaveTimerRef.current) {
+      clearTimeout(leaveTimerRef.current);
+      leaveTimerRef.current = null;
+    }
+  }, []);
+
+  const onTooltipLeave = useCallback(() => {
+    onCityLeave();
+  }, [onCityLeave]);
 
   const onCityClick = useCallback(
     (city: CityData) => {
@@ -328,7 +371,10 @@ export default function CaseStudiesMap() {
                 </div>
 
                 {/* Map SVG container */}
-                <div className="relative w-full overflow-hidden bg-secondary-light/30">
+                <div
+                  data-map-container="true"
+                  className="relative w-full overflow-hidden bg-secondary-light/30"
+                >
                   <RegionSvg
                     viewBox={`0 0 ${EU_DUAL_W} ${EU_DUAL_H}`}
                     aspectRatio={`${EU_DUAL_W} / ${EU_DUAL_H}`}
@@ -337,8 +383,8 @@ export default function CaseStudiesMap() {
                     containerW={EU_DUAL_W}
                     containerH={EU_DUAL_H}
                     hoveredSlug={hoveredSlug}
-                    onCityHover={(city, pinColor, x, y, cw, ch) =>
-                      onCityHover(city, pinColor, x, y, cw, ch, 'europe-dual')
+                    onCityHover={(city, pinColor, x, y, cw, ch, domContainer) =>
+                      onCityHover(city, pinColor, x, y, cw, ch, 'europe-dual', domContainer)
                     }
                     onCityLeave={onCityLeave}
                     onCityClick={onCityClick}
@@ -347,7 +393,12 @@ export default function CaseStudiesMap() {
                   {/* Tooltip scoped inside Europe card */}
                   <AnimatePresence>
                     {tip && tip.cardId === 'europe-dual' && (
-                      <CityTooltip tip={tip} onCityClick={onCityClick} />
+                      <CityTooltip
+                        tip={tip}
+                        onCityClick={onCityClick}
+                        onMouseEnter={onTooltipEnter}
+                        onMouseLeave={onTooltipLeave}
+                      />
                     )}
                   </AnimatePresence>
                 </div>
@@ -374,7 +425,10 @@ export default function CaseStudiesMap() {
                 </div>
 
                 {/* Map SVG container */}
-                <div className="relative w-full overflow-hidden bg-secondary-light/30">
+                <div
+                  data-map-container="true"
+                  className="relative w-full overflow-hidden bg-secondary-light/30"
+                >
                   <RegionSvg
                     viewBox={`0 0 ${TW_DUAL_W} ${TW_DUAL_H}`}
                     aspectRatio={`${TW_DUAL_W} / ${TW_DUAL_H}`}
@@ -383,8 +437,8 @@ export default function CaseStudiesMap() {
                     containerW={TW_DUAL_W}
                     containerH={TW_DUAL_H}
                     hoveredSlug={hoveredSlug}
-                    onCityHover={(city, pinColor, x, y, cw, ch) =>
-                      onCityHover(city, pinColor, x, y, cw, ch, 'asia-dual')
+                    onCityHover={(city, pinColor, x, y, cw, ch, domContainer) =>
+                      onCityHover(city, pinColor, x, y, cw, ch, 'asia-dual', domContainer)
                     }
                     onCityLeave={onCityLeave}
                     onCityClick={onCityClick}
@@ -393,7 +447,12 @@ export default function CaseStudiesMap() {
                   {/* Tooltip scoped inside East Asia card */}
                   <AnimatePresence>
                     {tip && tip.cardId === 'asia-dual' && (
-                      <CityTooltip tip={tip} onCityClick={onCityClick} />
+                      <CityTooltip
+                        tip={tip}
+                        onCityClick={onCityClick}
+                        onMouseEnter={onTooltipEnter}
+                        onMouseLeave={onTooltipLeave}
+                      />
                     )}
                   </AnimatePresence>
                 </div>
@@ -423,7 +482,10 @@ export default function CaseStudiesMap() {
                 </span>
               </div>
 
-              <div className="relative w-full overflow-hidden bg-secondary-light/30">
+              <div
+                data-map-container="true"
+                className="relative w-full overflow-hidden bg-secondary-light/30"
+              >
                 <RegionSvg
                   viewBox={`0 0 ${FULL_W} ${FULL_H}`}
                   aspectRatio={`${FULL_W} / ${FULL_H}`}
@@ -432,8 +494,8 @@ export default function CaseStudiesMap() {
                   containerW={FULL_W}
                   containerH={FULL_H}
                   hoveredSlug={hoveredSlug}
-                  onCityHover={(city, pinColor, x, y, cw, ch) =>
-                    onCityHover(city, pinColor, x, y, cw, ch, 'europe-full')
+                  onCityHover={(city, pinColor, x, y, cw, ch, domContainer) =>
+                    onCityHover(city, pinColor, x, y, cw, ch, 'europe-full', domContainer)
                   }
                   onCityLeave={onCityLeave}
                   onCityClick={onCityClick}
@@ -441,7 +503,12 @@ export default function CaseStudiesMap() {
 
                 <AnimatePresence>
                   {tip && tip.cardId === 'europe-full' && (
-                    <CityTooltip tip={tip} onCityClick={onCityClick} />
+                    <CityTooltip
+                      tip={tip}
+                      onCityClick={onCityClick}
+                      onMouseEnter={onTooltipEnter}
+                      onMouseLeave={onTooltipLeave}
+                    />
                   )}
                 </AnimatePresence>
               </div>
@@ -470,7 +537,10 @@ export default function CaseStudiesMap() {
                 </span>
               </div>
 
-              <div className="relative w-full overflow-hidden bg-secondary-light/30">
+              <div
+                data-map-container="true"
+                className="relative w-full overflow-hidden bg-secondary-light/30"
+              >
                 <RegionSvg
                   viewBox={`0 0 ${FULL_W} ${FULL_H}`}
                   aspectRatio={`${FULL_W} / ${FULL_H}`}
@@ -479,8 +549,8 @@ export default function CaseStudiesMap() {
                   containerW={FULL_W}
                   containerH={FULL_H}
                   hoveredSlug={hoveredSlug}
-                  onCityHover={(city, pinColor, x, y, cw, ch) =>
-                    onCityHover(city, pinColor, x, y, cw, ch, 'asia-full')
+                  onCityHover={(city, pinColor, x, y, cw, ch, domContainer) =>
+                    onCityHover(city, pinColor, x, y, cw, ch, 'asia-full', domContainer)
                   }
                   onCityLeave={onCityLeave}
                   onCityClick={onCityClick}
@@ -488,7 +558,12 @@ export default function CaseStudiesMap() {
 
                 <AnimatePresence>
                   {tip && tip.cardId === 'asia-full' && (
-                    <CityTooltip tip={tip} onCityClick={onCityClick} />
+                    <CityTooltip
+                      tip={tip}
+                      onCityClick={onCityClick}
+                      onMouseEnter={onTooltipEnter}
+                      onMouseLeave={onTooltipLeave}
+                    />
                   )}
                 </AnimatePresence>
               </div>
@@ -549,27 +624,127 @@ export default function CaseStudiesMap() {
 function CityTooltip({
   tip,
   onCityClick,
+  onMouseEnter,
+  onMouseLeave,
 }: {
   tip: TooltipState;
   onCityClick: (city: CityData) => void;
+  onMouseEnter?: () => void;
+  onMouseLeave?: () => void;
 }) {
+  const tooltipRef = useRef<HTMLDivElement>(null);
+  const [containerSize, setContainerSize] = useState<{
+    w: number;
+    h: number;
+  }>({
+    w: tip.parentW,
+    h: tip.parentH,
+  });
+
+  useEffect(() => {
+    setContainerSize({ w: tip.parentW, h: tip.parentH });
+  }, [tip.parentW, tip.parentH]);
+
+  useEffect(() => {
+    const handleResize = () => {
+      const parent = tooltipRef.current?.parentElement;
+      if (parent) {
+        setContainerSize({
+          w: parent.clientWidth,
+          h: parent.clientHeight,
+        });
+      }
+    };
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  const CARD_WIDTH = 215;
+  const CARD_HEIGHT = 155;
+  const PIN_RADIUS = 9;
+  const ARROW_HEIGHT = 7;
+  const ARROW_GAP = 2;
+  const TOTAL_OFFSET = PIN_RADIUS + ARROW_GAP + ARROW_HEIGHT; // 18px
+  const MARGIN_X = 12;
+  const MARGIN_Y = 10;
+
+  // Exact coordinates of pin in container pixels
+  const parentW = containerSize.w || tip.containerW;
+  const parentH = containerSize.h || tip.containerH;
+  const pinX = (tip.x / tip.containerW) * parentW;
+  const pinY = (tip.y / tip.containerH) * parentH;
+
+  // Determine whether to place card above or below the pin
+  const spaceAbove = pinY - TOTAL_OFFSET - CARD_HEIGHT;
+  const spaceBelow = parentH - (pinY + TOTAL_OFFSET + CARD_HEIGHT);
+  const isBelow = spaceAbove < MARGIN_Y && spaceBelow >= spaceAbove;
+
+  // Clamped top position so it never overflows map top/bottom
+  const rawTop = isBelow
+    ? pinY + TOTAL_OFFSET
+    : pinY - TOTAL_OFFSET - CARD_HEIGHT;
+  const cardTop = Math.max(
+    MARGIN_Y,
+    Math.min(rawTop, parentH - CARD_HEIGHT - MARGIN_Y),
+  );
+
+  // Clamped left position so it never overflows map left/right
+  const idealLeft = pinX - CARD_WIDTH / 2;
+  const minLeft = MARGIN_X;
+  const maxLeft = Math.max(MARGIN_X, parentW - CARD_WIDTH - MARGIN_X);
+  const cardLeft = Math.max(minLeft, Math.min(idealLeft, maxLeft));
+
+  // Pointer position relative to card, clamped inside card's rounded corners
+  const relativePinX = pinX - cardLeft;
+  const clampedPointerX = Math.max(22, Math.min(relativePinX, CARD_WIDTH - 22));
+
   return (
     <motion.div
+      ref={tooltipRef}
       key={tip.city.slug}
-      initial={{ opacity: 0, y: 6, scale: 0.94 }}
+      initial={{ opacity: 0, y: isBelow ? -6 : 6, scale: 0.95 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
-      exit={{ opacity: 0, y: 4, scale: 0.94 }}
-      transition={{ duration: 0.15 }}
+      exit={{ opacity: 0, y: isBelow ? -4 : 4, scale: 0.95 }}
+      transition={{ duration: 0.15, ease: 'easeOut' }}
       className="absolute z-40 cursor-pointer pointer-events-auto"
       style={{
-        left: `${tip.leftPercent}%`,
-        top: `${tip.topPercent}%`,
-        transform: 'translate(-50%, calc(-100% - 15px))',
+        left: `${cardLeft}px`,
+        top: `${cardTop}px`,
+        width: `${CARD_WIDTH}px`,
       }}
       onClick={() => onCityClick(tip.city)}
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
       role="tooltip"
     >
-      <div className="bg-white rounded-xl shadow-2xl border-2 border-secondary/40 overflow-hidden w-[215px] hover:border-primary/60 transition-colors">
+      {/* Sharp pointer pointing UP at the city pin */}
+      {isBelow && (
+        <div
+          className="absolute -top-[7px] pointer-events-none z-30"
+          style={{
+            left: `${clampedPointerX}px`,
+            transform: 'translateX(-50%)',
+          }}
+        >
+          <svg
+            width="16"
+            height="8"
+            viewBox="0 0 16 8"
+            className="block overflow-visible drop-shadow-[0_-2px_3px_rgba(31,58,82,0.12)]"
+          >
+            <path
+              d="M 0 8 L 8 0 L 16 8"
+              fill="#ffffff"
+              stroke="#b8d5e8"
+              strokeWidth="1.5"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </div>
+      )}
+
+      {/* Card body */}
+      <div className="bg-white rounded-xl shadow-2xl border-2 border-secondary/40 overflow-hidden w-full hover:border-primary/60 transition-colors">
         {/* City banner */}
         <div
           className="h-[68px] w-full relative overflow-hidden flex items-center justify-center"
@@ -599,11 +774,11 @@ function CityTooltip({
         </div>
 
         {/* Card info */}
-        <div className="px-3 py-2.5">
+        <div className="px-3 py-2.5 bg-white">
           <h4 className="font-bold text-navy text-sm leading-tight font-heading">
             {tip.city.name}
           </h4>
-          <p className="text-[11px] text-navy-light mt-0.5 font-medium">
+          <p className="text-[11px] text-navy-light mt-0.5 font-medium truncate">
             {tip.city.neighbourhood}
           </p>
           <div className="mt-2 pt-1.5 border-t border-secondary/20 flex items-center justify-between text-primary">
@@ -617,13 +792,31 @@ function CityTooltip({
         </div>
       </div>
 
-      {/* Tooltip pointing arrow */}
-      <div className="flex justify-center">
+      {/* Sharp pointer pointing DOWN at the city pin */}
+      {!isBelow && (
         <div
-          className="w-2.5 h-2.5 rotate-45 bg-white border-r-2 border-b-2 border-secondary/40"
-          style={{ marginTop: '-6px' }}
-        />
-      </div>
+          className="absolute -bottom-[7px] pointer-events-none z-30"
+          style={{
+            left: `${clampedPointerX}px`,
+            transform: 'translateX(-50%)',
+          }}
+        >
+          <svg
+            width="16"
+            height="8"
+            viewBox="0 0 16 8"
+            className="block overflow-visible drop-shadow-[0_2px_3px_rgba(31,58,82,0.12)]"
+          >
+            <path
+              d="M 0 0 L 8 8 L 16 0"
+              fill="#ffffff"
+              stroke="#b8d5e8"
+              strokeWidth="1.5"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </div>
+      )}
     </motion.div>
   );
 }
@@ -651,6 +844,7 @@ interface RegionSvgProps {
     y: number,
     containerW: number,
     containerH: number,
+    domContainer?: HTMLDivElement | null,
   ) => void;
   onCityLeave: () => void;
   onCityClick: (city: CityData) => void;
@@ -776,13 +970,19 @@ function RegionSvg({
             key={city.slug}
             className="cursor-pointer"
             onClick={() => onCityClick(city)}
-            onMouseEnter={() =>
-              onCityHover(city, pinColor, x, y, containerW, containerH)
-            }
+            onMouseEnter={(e) => {
+              const domContainer = (e.currentTarget as SVGElement).closest<HTMLDivElement>(
+                '[data-map-container="true"]',
+              );
+              onCityHover(city, pinColor, x, y, containerW, containerH, domContainer);
+            }}
             onMouseLeave={onCityLeave}
-            onFocus={() =>
-              onCityHover(city, pinColor, x, y, containerW, containerH)
-            }
+            onFocus={(e) => {
+              const domContainer = (e.currentTarget as SVGElement).closest<HTMLDivElement>(
+                '[data-map-container="true"]',
+              );
+              onCityHover(city, pinColor, x, y, containerW, containerH, domContainer);
+            }}
             onBlur={onCityLeave}
             role="button"
             tabIndex={0}
