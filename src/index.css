@@ -17,7 +17,7 @@
   --color-navy: #1f3a52;
   --color-navy-light: #2c506e;
 
-  --font-heading: "Nunito", ui-rounded, system-ui, sans-serif;
+  --font-heading: "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
 
   --radius-sm: 0.5rem;

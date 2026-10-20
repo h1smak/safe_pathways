@@ -824,7 +824,7 @@ function RegionSvg({
               fill={PALETTE.navy}
               fontSize={11.5}
               fontWeight={800}
-              fontFamily="'Nunito', system-ui, sans-serif"
+              fontFamily="'Inter', system-ui, sans-serif"
               style={{
                 paintOrder: 'stroke fill',
                 stroke: PALETTE.white,
