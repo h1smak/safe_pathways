@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
 import Card from '../components/Card';
 import ContactForm from '../components/ContactForm';
+import HeroBanner from '../components/HeroBanner';
+import { resolveAssetUrl } from '../utils/assets';
 import { CONTACT_CONFIG } from '../config/contact';
 
 export default function Contact() {
@@ -37,30 +38,11 @@ export default function Contact() {
       />
 
       {/* Hero */}
-      <section className="bg-primary py-16 md:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="absolute left-0 bottom-0 w-80 h-80" viewBox="0 0 400 400">
-            <circle cx="50" cy="350" r="200" fill="white" />
-          </svg>
-        </div>
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-extrabold text-white"
-          >
-            {t('contact.title')}
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="mt-4 text-xl text-white/80 max-w-2xl"
-          >
-            {t('contact.subtitle')}
-          </motion.p>
-        </div>
-      </section>
+      <HeroBanner
+        title={t('contact.title')}
+        subtitle={t('contact.subtitle')}
+        bannerSrc={resolveAssetUrl('banners/contact.png')}
+      />
 
       <Section bg="cream">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">

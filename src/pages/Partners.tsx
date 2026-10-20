@@ -1,8 +1,9 @@
 import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
 import PartnerCard from '../components/PartnerCard';
+import HeroBanner from '../components/HeroBanner';
+import { resolveAssetUrl } from '../utils/assets';
 import { partners } from '../content/partners';
 
 export default function Partners() {
@@ -16,30 +17,11 @@ export default function Partners() {
       />
 
       {/* Hero */}
-      <section className="bg-primary py-16 md:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="absolute right-0 top-0 w-80 h-80" viewBox="0 0 400 400">
-            <circle cx="350" cy="50" r="200" fill="white" />
-          </svg>
-        </div>
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-extrabold text-white"
-          >
-            {t('partners.title')}
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="mt-4 text-xl text-white/80 max-w-2xl"
-          >
-            {t('partners.subtitle')}
-          </motion.p>
-        </div>
-      </section>
+      <HeroBanner
+        title={t('partners.title')}
+        subtitle={t('partners.subtitle')}
+        bannerSrc={resolveAssetUrl('banners/partners.png')}
+      />
 
       {/* Partner cards */}
       <Section bg="cream">

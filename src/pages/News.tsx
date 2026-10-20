@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
-import SectionHeader from '../components/SectionHeader';
 import NewsCard from '../components/NewsCard';
+import HeroBanner from '../components/HeroBanner';
+import { resolveAssetUrl } from '../utils/assets';
 import { newsItems } from '../content/news';
 import { cities } from '../content/cities';
 
@@ -36,34 +36,14 @@ export default function News() {
       />
 
       {/* Hero */}
-      <section className="bg-primary py-16 md:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="absolute left-0 top-0 w-80 h-80" viewBox="0 0 400 400">
-            <circle cx="50" cy="50" r="200" fill="white" />
-          </svg>
-        </div>
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-extrabold text-white"
-          >
-            {t('news.title')}
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="mt-4 text-xl text-white/80 max-w-2xl"
-          >
-            {t('news.subtitle')}
-          </motion.p>
-        </div>
-      </section>
+      <HeroBanner
+        title={t('news.title')}
+        subtitle={t('news.subtitle')}
+        bannerSrc={resolveAssetUrl('banners/news.png')}
+      />
 
       {/* Filters */}
       <Section bg="cream">
-        <SectionHeader title="" />
         <div className="flex flex-wrap gap-6 items-start mb-10">
           {/* Type filter */}
           <div>

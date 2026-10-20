@@ -5,6 +5,8 @@ import Section from '../components/Section';
 import SectionHeader from '../components/SectionHeader';
 import CityCard from '../components/CityCard';
 import CaseStudiesMap from '../components/CaseStudiesMap';
+import HeroBanner from '../components/HeroBanner';
+import { resolveAssetUrl } from '../utils/assets';
 import { cities } from '../content/cities';
 
 export default function CaseStudies() {
@@ -18,30 +20,11 @@ export default function CaseStudies() {
       />
 
       {/* Hero */}
-      <section className="bg-primary py-16 md:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="absolute left-0 bottom-0 w-96 h-96" viewBox="0 0 400 400">
-            <circle cx="50" cy="350" r="200" fill="white" />
-          </svg>
-        </div>
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-extrabold text-white"
-          >
-            {t('cities.title')}
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="mt-4 text-xl text-white/80 max-w-2xl"
-          >
-            {t('cities.subtitle')}
-          </motion.p>
-        </div>
-      </section>
+      <HeroBanner
+        title={t('cities.title')}
+        subtitle={t('cities.subtitle')}
+        bannerSrc={resolveAssetUrl('banners/case_studies.png')}
+      />
 
       {/* Map */}
       <Section bg="white">
