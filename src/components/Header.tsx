@@ -47,9 +47,7 @@ export default function Header() {
         Skip to main content
       </a>
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${scrolled
-          ? 'bg-white/95 backdrop-blur-md shadow-sm'
-          : 'bg-cream'
+        className={`sticky top-0 z-50 bg-white border-b border-gray-100 transition-shadow duration-300 ${scrolled ? 'shadow-sm' : ''
           }`}
         role="banner"
       >
