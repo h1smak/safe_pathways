@@ -32,3 +32,4 @@ export default function PartnerCard({ partner, delay = 0 }: PartnerCardProps) {
   );
 }
 
+

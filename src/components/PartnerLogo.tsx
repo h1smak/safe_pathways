@@ -41,20 +41,23 @@ export default function PartnerLogo({
       add(partner.logo);
     }
 
-    // 2. Fallbacks based on ID
+    // 2. Fallbacks based on ID (.png, .svg, .webp, .jpg)
     if (partner.id) {
       add(`images/partners/${partner.id}.png`);
-      add(`images/partners/${partner.id}.jpg`);
+      add(`images/partners/${partner.id}.svg`);
       add(`images/partners/${partner.id}.webp`);
+      add(`images/partners/${partner.id}.jpg`);
     }
 
     // 3. Fallbacks based on initials or name
     if (partner.logoPlaceholder) {
       add(`images/partners/${partner.logoPlaceholder.toLowerCase()}.png`);
+      add(`images/partners/${partner.logoPlaceholder.toLowerCase()}.svg`);
     }
 
     if (partner.name) {
       add(`images/partners/${partner.name}.png`);
+      add(`images/partners/${partner.name}.svg`);
     }
 
     return urls;
@@ -87,10 +90,10 @@ export default function PartnerLogo({
   if (hasError || !currentSrc) {
     return (
       <div
-        className={`rounded-2xl bg-secondary-light flex items-center justify-center font-bold text-primary font-heading shadow-xs select-none ${containerSizeClass} ${className}`}
+        className={`rounded-2xl bg-gradient-to-br from-secondary-light/70 via-secondary-light/40 to-cream border border-primary/15 flex flex-col items-center justify-center font-bold text-primary font-heading shadow-xs select-none ${containerSizeClass} ${className}`}
         aria-hidden="true"
       >
-        <span>{partner.logoPlaceholder}</span>
+        <span className="tracking-wide">{partner.logoPlaceholder}</span>
       </div>
     );
   }
