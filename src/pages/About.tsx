@@ -12,6 +12,7 @@ import NewsCard from '../components/NewsCard';
 import { cities } from '../content/cities';
 import { newsItems } from '../content/news';
 import PartnerCarousel from '../components/PartnerCarousel';
+import HeroBanner from '../components/HeroBanner';
 import { resolveAssetUrl } from '../utils/assets';
 
 export default function About() {
@@ -181,95 +182,22 @@ export default function About() {
       />
 
       {/* ── Hero ── */}
-      <section className="relative overflow-hidden bg-secondary-light">
-        {/* Decorative background elements */}
-        <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-          <svg className="absolute -top-20 -right-20 w-96 h-96 opacity-10" viewBox="0 0 400 400">
-            <circle cx="200" cy="200" r="180" fill="#4680ad" />
-          </svg>
-          <svg className="absolute -bottom-10 -left-10 w-64 h-64 opacity-10" viewBox="0 0 300 300">
-            <circle cx="150" cy="150" r="130" fill="#ffdca6" />
-          </svg>
-          <svg className="absolute top-1/4 left-0 w-full h-32 opacity-[0.07]" viewBox="0 0 1200 100" preserveAspectRatio="none">
-            <path d="M0 80 Q200 20, 400 50 Q600 80, 800 30 Q1000 -10, 1200 60" stroke="#4680ad" strokeWidth="3" fill="none" />
-            <path d="M0 40 Q300 90, 600 40 Q900 -10, 1200 70" stroke="#ffdca6" strokeWidth="2" fill="none" />
-          </svg>
-        </div>
-
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 md:py-32 lg:py-40">
-          <div className="max-w-3xl">
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-navy leading-tight"
-            >
-              {t('home.heroTitle')}
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.15 }}
-              className="mt-6 text-lg md:text-xl text-navy-light max-w-2xl leading-relaxed"
-            >
-              {t('home.heroSubtitle')}
-            </motion.p>
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="mt-8 flex flex-wrap gap-4"
-            >
-              <Button as="link" to="/cities" size="lg">
-                {t('home.heroCta')}
-              </Button>
-              <Button as="a" href="#challenge" variant="outline" size="lg">
-                {t('home.heroCtaSecondary')}
-              </Button>
-            </motion.div>
-          </div>
-
-          {/* Floating illustration */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="hidden lg:block absolute right-8 top-1/2 -translate-y-1/2"
-            aria-hidden="true"
-          >
-            <div className="relative w-80 h-80">
-              <svg viewBox="0 0 320 320" className="w-full h-full">
-                <rect x="40" y="140" width="40" height="100" rx="8" fill="#4680ad" opacity="0.2" />
-                <rect x="90" y="120" width="35" height="120" rx="8" fill="#4680ad" opacity="0.15" />
-                <rect x="200" y="100" width="45" height="140" rx="8" fill="#4680ad" opacity="0.2" />
-                <rect x="255" y="130" width="35" height="110" rx="8" fill="#4680ad" opacity="0.15" />
-                <path
-                  d="M20 280 Q80 220, 140 250 Q200 280, 260 200 Q290 160, 300 140"
-                  stroke="#ffdca6"
-                  strokeWidth="4"
-                  fill="none"
-                  strokeLinecap="round"
-                  strokeDasharray="8 6"
-                />
-                <circle cx="60" cy="260" r="5" fill="#fadcc4" />
-                <circle cx="110" cy="252" r="5" fill="#fadcc4" />
-                <circle cx="170" cy="265" r="5" fill="#fadcc4" />
-                <circle cx="220" cy="240" r="5" fill="#fadcc4" />
-                <circle cx="270" cy="195" r="5" fill="#fadcc4" />
-                <circle cx="160" cy="160" r="25" fill="#e2de80" opacity="0.4" />
-                <rect x="157" y="175" width="6" height="20" rx="3" fill="#e2de80" opacity="0.6" />
-                <circle cx="290" cy="145" r="12" fill="none" stroke="#4680ad" strokeWidth="2" opacity="0.3" />
-                <circle cx="265" cy="145" r="12" fill="none" stroke="#4680ad" strokeWidth="2" opacity="0.3" />
-              </svg>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Wave divider */}
-        <svg className="absolute bottom-0 left-0 w-full h-12 md:h-16" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 60 Q360 0, 720 30 Q1080 60, 1440 20 L1440 60 Z" fill="#f8f2e0" />
-        </svg>
-      </section>
+      <HeroBanner
+        title={t('home.heroTitle')}
+        subtitle={t('home.heroSubtitle')}
+        bannerSrc={resolveAssetUrl('banners/main.png')}
+        bannerAlt="Safe Pathways for Every Child"
+        className="min-h-[340px] sm:min-h-[420px] md:min-h-[480px]"
+        contentClassName="max-w-2xl"
+        showWave={true}
+      >
+        <Button as="link" to="/cities" size="lg">
+          {t('home.heroCta')}
+        </Button>
+        <Button as="a" href="#challenge" variant="outline" size="lg">
+          {t('home.heroCtaSecondary')}
+        </Button>
+      </HeroBanner>
 
       {/* ── The Challenge ── */}
       <Section bg="cream" id="challenge">
