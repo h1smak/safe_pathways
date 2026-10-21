@@ -93,10 +93,12 @@ h4 { font-size: 1.25rem; }
   border-radius: var(--radius-sm);
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
+@layer base {
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
 }
 
 /* ── Skip to main content ── */

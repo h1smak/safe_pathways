@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import BrandLogo from './BrandLogo';
 import { CONTACT_CONFIG } from '../config/contact';
+import { resolveAssetUrl } from '../utils/assets';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -136,27 +137,34 @@ export default function Footer() {
       {/* ── EU Funding bar ── */}
       <div className="border-t border-[#d0e3f0] bg-[#e6f1f8]/60">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-            <div
-              className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
-              aria-label="European Union emblem"
-            >
-              <svg width="34" height="24" viewBox="0 0 32 22" aria-hidden="true">
-                <rect width="32" height="22" rx="2" fill="#003399" />
-                {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => (
-                  <text
-                    key={angle}
-                    x={16 + 7 * Math.cos(((angle - 90) * Math.PI) / 180)}
-                    y={11 + 7 * Math.sin(((angle - 90) * Math.PI) / 180)}
-                    fill="#FFCC00"
-                    fontSize="4"
-                    textAnchor="middle"
-                    dominantBaseline="central"
-                  >
-                    ★
-                  </text>
-                ))}
-              </svg>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
+            <div className="flex items-center gap-3 sm:gap-4 shrink-0">
+              <img
+                src={resolveAssetUrl('dut_logo.svg')}
+                alt="Driving Urban Transitions"
+                className="h-11 w-auto shrink-0 rounded-md shadow-xs object-contain bg-white px-2 py-1"
+              />
+              <div
+                className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
+                aria-label="European Union emblem"
+              >
+                <svg width="34" height="24" viewBox="0 0 32 22" aria-hidden="true">
+                  <rect width="32" height="22" rx="2" fill="#003399" />
+                  {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => (
+                    <text
+                      key={angle}
+                      x={16 + 7 * Math.cos(((angle - 90) * Math.PI) / 180)}
+                      y={11 + 7 * Math.sin(((angle - 90) * Math.PI) / 180)}
+                      fill="#FFCC00"
+                      fontSize="4"
+                      textAnchor="middle"
+                      dominantBaseline="central"
+                    >
+                      ★
+                    </text>
+                  ))}
+                </svg>
+              </div>
             </div>
             <p className="text-navy-light text-sm leading-relaxed max-w-4xl">
               {t('footer.fundingText')}
