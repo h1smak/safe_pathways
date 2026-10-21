@@ -194,7 +194,14 @@ export default function About() {
         <Button as="link" to="/cities" size="lg">
           {t('home.heroCta')}
         </Button>
-        <Button as="a" href="#challenge" variant="outline" size="lg">
+        <Button
+          as="a"
+          href="https://dutpartnership.eu/projects/safepathways"
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="outline"
+          size="lg"
+        >
           {t('home.heroCtaSecondary')}
         </Button>
       </HeroBanner>
