@@ -98,7 +98,12 @@ const twFullPathGen = geoPath(twFullProj);
 function buildPathData(pathGen: ReturnType<typeof geoPath>) {
   return {
     countries: countriesFC.features
-      .map((f) => ({ id: String(f.id ?? ''), d: pathGen(f) ?? '' }))
+      // Some Natural Earth features have no country ID. Use their original
+      // dataset index so keys remain unique and stable across projections.
+      .map((f, index) => ({
+        id: f.id != null ? `country-${f.id}` : `feature-${index}`,
+        d: pathGen(f) ?? '',
+      }))
       .filter((p) => p.d.length > 0),
     borders: pathGen(bordersMesh) ?? '',
     graticule: pathGen(graticule) ?? '',
