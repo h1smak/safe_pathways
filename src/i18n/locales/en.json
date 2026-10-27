@@ -9,7 +9,7 @@
   },
   "home": {
     "heroTitle": "Safe Pathways for Every Child",
-    "heroSubtitle": "Researching how children move through their neighbourhoods to create safer, healthier, more joyful streets across Europe and Asia.",
+    "heroSubtitle": "Supporting children’s everyday walking, cycling, and independent mobility through research with families, communities, and cities across Europe and Asia.",
     "heroCta": "Explore our cities",
     "heroCtaSecondary": "Learn more",
     "citiesTitle": "Our Cities",
@@ -22,23 +22,23 @@
   "about": {
     "title": "About SafePathways",
     "subtitle": "Understanding how children navigate their world",
-    "challengeTitle": "The Challenge",
-    "challengeText": "Across Europe, fewer children walk or cycle to school than a generation ago. Parents cite traffic safety, stranger danger, and poor infrastructure as reasons for driving. Yet this creates a vicious cycle: more cars mean less safe streets, which means even fewer children walking. Meanwhile, in Taiwan, children enjoy greater freedom to move through their neighbourhoods, supported by strong community trust and intergenerational relationships.",
+    "challengeTitle": "Our Mission",
+    "challengeText": "SafePathways addresses car dependency, urban pollution, and sedentary lifestyles by supporting safer, healthier, and more child-friendly cities. We promote active and independent mobility in children’s everyday lives, supporting their health, wellbeing, and autonomy.",
     "contextTitle": "Europe vs. Taiwan",
     "contextText": "In Taiwanese neighbourhoods, everyday informal relationships between children, parents, schools, local businesses, and residents create a natural safety net. Children walk to school past familiar shopkeepers; neighbours watch out for each other's children. This interpersonal and intergenerational trust is a key ingredient in making public space safe. SafePathways studies these dynamics to understand what European cities can learn.",
     "aimsTitle": "Project Aims",
     "aim1": "Understand how children aged 7–18 perceive and navigate their neighbourhoods",
-    "aim2": "Identify the physical, social, and cultural factors that support or hinder safe active mobility",
-    "aim3": "Co-create solutions with communities that make streets safer and more inviting for children",
+    "aim2": "Identify the socio-cultural and physical barriers to safe active and independent mobility",
+    "aim3": "Co-create approaches with children, families, and neighbourhood communities",
     "aim4": "Compare findings across European and Taiwanese cities to extract transferable insights",
-    "aim5": "Produce practical guidelines and policy recommendations for planners, architects, and municipalities",
+    "aim5": "Develop transferable frameworks and practical tools with municipal policymakers",
     "methodologyTitle": "Methodology",
     "method1Title": "Co-Mapping",
-    "method1Text": "Working directly with children and parents to map places of interest, safe and hazardous spaces, affordances and hindrances, individual user journeys, values, social connections, and perceptions of their neighbourhood.",
+    "method1Text": "Combining spatial analysis with children’s mental maps and collaborative mapping by families and neighbourhood communities to understand local mobility conditions and experiences.",
     "method2Title": "Co-Creation",
-    "method2Text": "Facilitating workshops and design sessions with children, parents, teachers, community groups, and policy stakeholders to design both physical interventions (infrastructure, street design) and social solutions (community programmes, safety networks).",
+    "method2Text": "Using exploratory walks and participatory workshops to involve children, families, and local communities in diagnosing, designing, and evaluating their environments.",
     "method3Title": "Cross-City Comparison",
-    "method3Text": "Analysing findings across Riga, Rotterdam, Barcelona, and Taipei to identify cultural, urban, and societal factors that shape children's mobility and extract lessons that can travel between contexts.",
+    "method3Text": "Comparing socio-cultural and spatial factors across the case studies to understand both objective safety and how children and families perceive it.",
     "timelineTitle": "Project Timeline",
     "wp1": "Mapping & Analysis",
     "wp1Desc": "Co-mapping with children and parents in all four cities",
@@ -47,7 +47,12 @@
     "wp3": "Cross-City Comparison",
     "wp3Desc": "Analysing patterns across cities",
     "wp4": "Dissemination",
-    "wp4Desc": "Sharing results with practitioners and policymakers"
+    "wp4Desc": "Sharing results with practitioners and policymakers",
+    "europeTitle": "Europe",
+    "europeText": "Infrastructure-focused approaches",
+    "taiwanTitle": "Taiwan",
+    "taiwanText": "Community trust-based approaches",
+    "contextSummary": "SafePathways bridges both perspectives"
   },
   "cities": {
     "title": "Case Studies",
@@ -103,20 +108,49 @@
     }
   },
   "results": {
-    "title": "Project Results",
-    "subtitle": "Research findings, solution concepts, guidelines, and policy recommendations",
-    "tabAcademic": "Academic Insights",
-    "tabSolutions": "Solution Concepts",
-    "tabGuidelines": "Guidelines",
-    "tabPolicy": "Policy Recommendations",
-    "academicTitle": "Academic Insights",
-    "academicText": "SafePathways is generating new knowledge about the relationship between urban design, community trust, and children's active mobility. Our cross-cultural approach reveals how different societal contexts shape the way children experience and navigate their neighbourhoods.",
-    "solutionsTitle": "Solution Concepts",
-    "solutionsText": "Through co-creation workshops with communities in all four cities, we are developing physical and social solutions that can make streets safer and more inviting for children. These concepts are grounded in children's own perspectives and local expertise.",
-    "guidelinesTitle": "Guidelines for Practitioners",
-    "guidelinesText": "Based on our research and co-creation processes, we are developing practical guidelines for planners, architects, and designers on how to meaningfully involve children and parents in urban design decisions that affect their daily mobility.",
-    "policyTitle": "Policy Recommendations",
-    "policyText": "SafePathways will produce evidence-based policy recommendations for municipalities seeking to support safe active mobility for children. These recommendations will address infrastructure, community programmes, and governance."
+    "title": "Expected Project Outputs",
+    "subtitle": "Planned research, community activities, and practical resources for safer active mobility.",
+    "academic": {
+      "label": "Research",
+      "title": "Research and Comparative Evidence",
+      "text": "Community-based research will build an evidence base on the socio-cultural and spatial factors affecting children’s mobility, objective safety, and perceptions of safety.",
+      "items": [
+        "Baseline data and exploratory case study reports reflecting each city’s context.",
+        "Mental maps and collaborative maps made with children, families, and neighbourhood communities.",
+        "A systematic literature review, a finalised co-creation methodology, and a framework for comparative cultural analysis of child safety.",
+        "Six planned scientific journal articles and presentations at national and international conferences."
+      ]
+    },
+    "community": {
+      "label": "Community Engagement",
+      "title": "Connecting Communities and Decision-Makers",
+      "text": "Community engagement is central to the project. Planned activities will connect parents, schools, neighbourhood communities, and municipal bodies.",
+      "items": [
+        "Local exhibitions sharing research with communities.",
+        "Community events bringing local experiences into the conversation.",
+        "Stakeholder roundtables linking residents, educational actors, and municipal bodies."
+      ]
+    },
+    "guidelines": {
+      "label": "Toolkits and Guidance",
+      "title": "Practical Resources to Apply and Reuse",
+      "text": "The project will translate its learning into tools for local authorities, planners, schools, and mobility advocates.",
+      "items": [
+        "Urban design guidelines for safer, more child-friendly environments.",
+        "A good-practice repository and educational packages for classes, workshops, and community campaigns.",
+        "Toolkits and policy documents are planned in Dutch, Latvian, Chinese, Catalan, Spanish, and English."
+      ]
+    },
+    "policy": {
+      "label": "Policy",
+      "title": "Supporting Municipal Mobility Planning",
+      "text": "Transferable frameworks and policy tools will help municipalities incorporate children’s agency and experiences into urban and mobility planning.",
+      "items": [
+        "Policy guidance informed by community-based research.",
+        "Methods for involving children, families, and neighbourhood communities in street redesigns and school-zone interventions.",
+        "Planning approaches that consider physical safety alongside children’s and families’ perceptions of safety."
+      ]
+    }
   },
   "partners": {
     "title": "Our Partners",
@@ -134,7 +168,11 @@
     "allNews": "All news & events",
     "readTime_one": "{{count}} min read",
     "readTime_other": "{{count}} min read",
-    "type": { "news": "News", "event": "Event", "publication": "Publication" },
+    "type": {
+      "news": "News",
+      "event": "Event",
+      "publication": "Publication"
+    },
     "downloads": "Files & publications",
     "downloadsHint": "Supporting documents and resources for this article.",
     "downloadFile": "Download file",
@@ -170,7 +208,7 @@
     "tagline": "Making streets safer for children across Europe and Asia.",
     "navigation": "Navigation",
     "getInTouch": "Get in Touch",
-    "fundingText": "This project has received funding from the European Union's Horizon Europe research and innovation programme. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.",
+    "fundingText": "SafePathways is funded by the Driving Urban Transitions programme, co-funded by the European Commission under grant agreement F-DUT-2024-0052, and by the partner countries’ respective research funding agencies. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.",
     "privacy": "Privacy Policy",
     "cookies": "Cookie Policy",
     "accessibility": "Accessibility",
@@ -185,5 +223,25 @@
     "loading": "Loading…",
     "error": "Something went wrong. Please try again.",
     "backToTop": "Back to top"
+  },
+  "audiences": {
+    "title": "Who the Project Is For",
+    "subtitle": "Resources for the people shaping children’s everyday mobility.",
+    "education": {
+      "title": "Schools and Communities",
+      "text": "Teachers, parent associations, and mobility advocates will be able to use educational materials and local-language resources in classes, workshops, and campaigns for safer school streets."
+    },
+    "research": {
+      "title": "Researchers",
+      "text": "Public health researchers, urban scholars, and geographers can build on the findings in comparative research and university teaching about child-friendly environments."
+    },
+    "practice": {
+      "title": "Planners and Designers",
+      "text": "Urban planners, architects, and traffic engineers will have methods to bring children’s and families’ perspectives into street redesigns and school-zone interventions."
+    },
+    "municipalities": {
+      "title": "Municipal Governments",
+      "text": "Policy officers and transport planners will be able to use the project’s frameworks to include children’s agency and safety in mobility planning and street revisions."
+    }
   }
 }

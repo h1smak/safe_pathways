@@ -33,7 +33,7 @@ export default function Tabs({ tabs, defaultTab }: TabsProps) {
             className={`px-5 py-2.5 rounded-xl font-heading font-semibold text-sm transition-all duration-200 cursor-pointer ${
               activeId === tab.id
                 ? 'bg-primary text-white shadow-md'
-                : 'bg-white text-navy hover:bg-secondary-light'
+                : 'bg-white text-navy hover:bg-secondary'
             }`}
           >
             {tab.label}
