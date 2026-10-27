@@ -292,11 +292,6 @@ export default function About() {
               <p className="mt-3 text-navy-light text-sm leading-relaxed">
                 {t(`about.method${step.key}Text`)}
               </p>
-              {i < 2 && (
-                <div className="hidden md:block absolute -right-4 top-1/2 -translate-y-1/2 z-10 text-primary text-2xl" aria-hidden="true">
-                  →
-                </div>
-              )}
             </Card>
           ))}
         </div>
