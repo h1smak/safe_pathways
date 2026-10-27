@@ -70,7 +70,7 @@ export default function HeroBanner({
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-navy tracking-tight leading-tight"
+            className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-navy tracking-tight leading-tight whitespace-pre-line"
           >
             {title}
           </Title>
