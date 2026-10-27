@@ -201,20 +201,20 @@ h4 { font-size: 1.25rem; }
 .city-neighbourhood { font-size: 1.25rem; font-weight: 600; }
 .city-intro { margin-top: 1.25rem; max-width: 65ch; color: var(--color-navy-light); font-size: 1rem; line-height: 1.75; }
 .city-collage { position: relative; width: 100%; max-width: 540px; aspect-ratio: 1.1; margin: 1.25rem auto; }
-.city-collage-paper { position: absolute; inset: 0 -5% -2% -4%; background: var(--city-color); clip-path: polygon(4% 12%, 89% 0, 100% 79%, 77% 100%, 0 88%); transform: translate(2%, -1%) rotate(9deg); }
+.city-collage-paper { position: absolute; inset: 0 -5% -2% -4%; background: var(--city-color); border-radius: 28% 20% 24% 18% / 22% 28% 20% 26%; transform: translate(2%, -1%) rotate(9deg); }
 .city-detail[data-city="riga"] .city-collage-paper { background: var(--color-accent-yellow); }
-.city-collage-frame { position: absolute; padding: .5rem .5rem 1.5rem; background: white; box-shadow: 0 12px 25px #1f3a5226; }
+.city-collage-frame { position: absolute; padding: .5rem .5rem 1.5rem; background: white; border-radius: .75rem; box-shadow: 0 12px 25px #1f3a5226; }
 .city-collage-frame-1 { width: 63%; top: 14%; left: 0; transform: rotate(-6deg); }
 .city-collage-frame-2 { width: 46%; right: 0; top: 0; transform: rotate(7deg); }
 .city-collage-frame-3 { width: 49%; right: 1%; bottom: 0; transform: rotate(-4deg); }
-.city-collage-frame .city-photo { height: auto; aspect-ratio: 1; }
+.city-collage-frame .city-photo { height: auto; aspect-ratio: 1; border-radius: .375rem; }
 .city-collage-frame .city-photo > div { position: absolute; inset: 0; }
 .city-collage-frame .city-photo { position: relative; }
 .city-collage-frame .city-photo > img { position: absolute; inset: 0; }
 .city-photo { height: 100%; overflow: hidden; background: var(--city-color); }
 .city-photo-image { width: 100%; height: 100%; object-fit: cover; }
 .city-collage-frame .city-photo-image { object-fit: contain; object-position: center; }
-.city-collage-caption { position: absolute; left: 0; bottom: 0; max-width: 46%; background: var(--color-cream); padding: .4rem .7rem; font-size: .75rem; font-weight: 600; transform: rotate(-6deg); box-shadow: 0 3px 8px #1f3a5212; }
+.city-collage-caption { position: absolute; left: 0; bottom: 0; max-width: 46%; background: var(--color-cream); padding: .4rem .7rem; border-radius: .5rem; font-size: .75rem; font-weight: 600; transform: rotate(-6deg); box-shadow: 0 3px 8px #1f3a5212; }
 .city-section-nav { background: white; border-bottom: 1px solid #1f3a521a; }
 .city-section-links { display: flex; gap: 2rem; flex-wrap: wrap; padding-block: .9rem; }
 .city-section-links button { background: none; border: 0; padding: .25rem 0; cursor: pointer; color: var(--color-navy); text-decoration: none; font-size: .875rem; font-weight: 600; }
