@@ -129,7 +129,22 @@
     "filterNews": "News",
     "filterEvents": "Events",
     "filterPublications": "Publications",
-    "readMore": "Read more →"
+    "readMore": "Read more →",
+    "backToNews": "Back to news",
+    "allNews": "All news & events",
+    "readTime_one": "{{count}} min read",
+    "readTime_other": "{{count}} min read",
+    "type": { "news": "News", "event": "Event", "publication": "Publication" },
+    "downloads": "Files & publications",
+    "downloadsHint": "Supporting documents and resources for this article.",
+    "downloadFile": "Download file",
+    "openFile": "Open file in a new tab",
+    "openImage": "Open image in a new tab: {{description}}",
+    "imageUnavailable": "Image unavailable",
+    "moreUpdates": "More from SafePathways",
+    "exploreCity": "Explore {{city}}",
+    "notFound": "Article not found",
+    "notFoundText": "This article may have moved. Browse our latest news, events, and publications."
   },
   "contact": {
     "title": "Contact Us",

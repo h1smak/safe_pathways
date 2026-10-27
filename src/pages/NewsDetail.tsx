@@ -1,107 +1,94 @@
 import { useParams, Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
-import Section from '../components/Section';
+import NewsHero from '../components/NewsHero';
+import ArrowIcon from '../components/ArrowIcon';
+import NewsCard from '../components/NewsCard';
+import { ArticleFile, ArticleImage } from '../components/ArticleMedia';
 import { newsItems } from '../content/news';
+import type { NewsContentBlock } from '../content/news';
+import { cities } from '../content/cities';
 
 export default function NewsDetail() {
   const { id } = useParams<{ id: string }>();
+  const { t } = useTranslation();
   const article = newsItems.find((item) => item.id === id);
 
   if (!article) {
     return (
-      <Section bg="cream">
-        <div className="text-center py-20">
-          <h1 className="text-3xl font-bold text-navy">Article not found</h1>
-          <Link to="/news" className="mt-4 inline-block text-primary font-semibold">
-            ← Back to news
-          </Link>
-        </div>
-      </Section>
+      <>
+        <SEO title={t('news.notFound')} description={t('news.notFoundText')} />
+        <NewsHero article />
+        <section className="news-detail-container news-not-found">
+          <h1>{t('news.notFound')}</h1>
+          <p>{t('news.notFoundText')}</p>
+          <Link to="/news" className="news-back"><ArrowIcon direction="left" />{t('news.backToNews')}</Link>
+        </section>
+      </>
     );
   }
 
-  const formattedDate = new Date(article.date).toLocaleDateString('en-GB', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-  });
+  const blocks: NewsContentBlock[] = typeof article.content === 'string'
+    ? article.content.split(/\n\s*\n/).filter((paragraph) => paragraph.trim()).map((text) => ({ type: 'paragraph', text }))
+    : article.content;
+  const words = blocks.flatMap((block) => block.type === 'paragraph' || block.type === 'heading' ? [block.text] : []).join(' ').trim().split(/\s+/).length;
+  const minutes = Math.max(1, Math.ceil(words / 200));
+  const city = cities.find((item) => item.slug === article.city);
+  const formattedDate = new Date(`${article.date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const typeLabel = t(`news.type.${article.type}`);
+  const related = newsItems.filter((item) => item.id !== article.id)
+    .sort((a, b) => Number(b.type === article.type) - Number(a.type === article.type) || b.date.localeCompare(a.date)).slice(0, 2);
+  const hasAttachments = Boolean(article.attachments?.length);
 
   return (
     <>
-      <SEO
-        title={article.title}
-        description={article.excerpt}
-        type="article"
-      />
-
-      {/* Article header */}
-      <section className="bg-primary py-16 md:py-24 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10" aria-hidden="true">
-          <svg className="absolute right-0 bottom-0 w-96 h-96" viewBox="0 0 400 400">
-            <circle cx="350" cy="350" r="200" fill="white" />
-          </svg>
-        </div>
-        <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <Link
-            to="/news"
-            className="inline-flex items-center gap-1 text-white/80 hover:text-white text-sm font-medium mb-6 no-underline transition-colors"
-          >
-            ← Back to news
-          </Link>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-          >
-            <div className="flex items-center gap-3 mb-4">
-              <span className="px-3 py-1 rounded-full bg-white/20 text-white text-xs font-semibold capitalize">
-                {article.type}
-              </span>
-              {article.city && (
-                <span className="px-3 py-1 rounded-full bg-accent-yellow/30 text-white text-xs font-semibold capitalize">
-                  {article.city}
-                </span>
-              )}
+      <SEO title={article.title} description={article.excerpt} type="article" />
+      <NewsHero article />
+      <div className="news-detail-container news-detail">
+        <Link to="/news" className="news-back"><ArrowIcon direction="left" />{t('news.backToNews')}</Link>
+        <article aria-labelledby="article-title">
+          <header className="news-article-header">
+            <div className="news-article-meta">
+              <span className={`news-type news-type-${article.type}`}>{typeLabel}</span>
+              <time dateTime={article.date}>{formattedDate}</time>
+              <span>{t('news.readTime', { count: minutes })}</span>
+              {city && <Link to={`/cities/${city.slug}`}>{city.name}</Link>}
             </div>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-white leading-tight">
-              {article.title}
-            </h1>
-            <time dateTime={article.date} className="block mt-4 text-white/70">
-              {formattedDate}
-            </time>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Article body */}
-      <Section bg="cream">
-        <article className="max-w-3xl mx-auto">
-          <div className="prose prose-lg max-w-none">
-            {article.content.split('\n\n').map((paragraph, i) => (
-              <motion.p
-                key={i}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.05 }}
-                className="text-navy-light leading-relaxed mb-6"
-              >
-                {paragraph}
-              </motion.p>
-            ))}
-          </div>
-
-          {/* Share / navigate */}
-          <div className="mt-12 pt-8 border-t border-secondary flex items-center justify-between">
-            <Link
-              to="/news"
-              className="text-primary font-semibold hover:text-primary-dark transition-colors"
-            >
-              ← All news
-            </Link>
+            <h1 id="article-title">{article.title}</h1>
+            <p className="news-article-lead">{article.excerpt}</p>
+          </header>
+          <div className={`news-article-layout${hasAttachments ? ' news-with-files' : ''}`}>
+            <div className="news-article-body">
+              {article.image && <ArticleImage key={`${article.id}-cover`} src={article.image} alt={article.imageAlt || article.title} caption={article.imageCaption} eager />}
+              {blocks.map((block, index) => {
+                switch (block.type) {
+                  case 'heading': return <h2 key={index}>{block.text}</h2>;
+                  case 'paragraph': return <p key={index}>{block.text}</p>;
+                  case 'image': return <ArticleImage key={`${article.id}-${index}`} src={block.src} alt={block.alt} caption={block.caption} />;
+                  case 'file': return <ArticleFile key={index} file={block.file} />;
+                }
+              })}
+            </div>
+            {hasAttachments && (
+              <aside className="news-downloads" aria-labelledby="article-downloads-heading">
+                <h2 id="article-downloads-heading">{t('news.downloads')}</h2>
+                <p>{t('news.downloadsHint')}</p>
+                {article.attachments?.map((file) => <ArticleFile key={file.src} file={file} />)}
+              </aside>
+            )}
           </div>
         </article>
-      </Section>
+        <footer className="news-article-footer">
+          <Link to="/news" className="news-back"><ArrowIcon direction="left" />{t('news.allNews')}</Link>
+          {city && <Link to={`/cities/${city.slug}`} className="news-back">{t('news.exploreCity', { city: city.name })}<ArrowIcon /></Link>}
+        </footer>
+        {related.length > 0 && (
+          <section className="news-related" aria-labelledby="related-news-heading">
+            <h2 id="related-news-heading">{t('news.moreUpdates')}</h2>
+            <div className="news-related-grid">{related.map((item) => <NewsCard key={item.id} item={item} />)}</div>
+          </section>
+        )}
+      </div>
     </>
   );
 }

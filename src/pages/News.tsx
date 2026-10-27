@@ -3,8 +3,7 @@ import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
 import NewsCard from '../components/NewsCard';
-import HeroBanner from '../components/HeroBanner';
-import { resolveAssetUrl } from '../utils/assets';
+import NewsHero from '../components/NewsHero';
 import { newsItems } from '../content/news';
 import { cities } from '../content/cities';
 
@@ -36,11 +35,7 @@ export default function News() {
       />
 
       {/* Hero */}
-      <HeroBanner
-        title={t('news.title')}
-        subtitle={t('news.subtitle')}
-        bannerSrc={resolveAssetUrl('banners/news.png')}
-      />
+      <NewsHero />
 
       {/* Filters */}
       <Section bg="cream">

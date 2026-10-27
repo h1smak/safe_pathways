@@ -52,3 +52,5 @@ This Vite project can be easily deployed to Vercel, Netlify, or GitHub Pages.
 
 ### GitHub Pages
 Follow Vite's [GitHub Pages deployment guide](https://vitejs.dev/guide/static-deploy.html#github-pages), remembering to set the `base` in `vite.config.ts` if not deploying to a custom domain root.
+
+News articles also support captioned images, inline media blocks, and downloadable attachments. See [the news asset guide](public/news/README.md) for fields, examples, and image dimensions.

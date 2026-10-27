@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 
 interface HeroBannerProps {
   title: string;
+  titleAs?: 'h1' | 'p';
   subtitle?: string;
   bannerSrc: string;
   mobileBannerSrc?: string;
@@ -16,6 +17,7 @@ interface HeroBannerProps {
 
 export default function HeroBanner({
   title,
+  titleAs = 'h1',
   subtitle,
   bannerSrc,
   mobileBannerSrc,
@@ -27,6 +29,7 @@ export default function HeroBanner({
   showWave = false,
   waveFill = '#f8f2e0',
 }: HeroBannerProps) {
+  const Title = titleAs === 'h1' ? motion.h1 : motion.p;
   return (
     <section
       className={`relative w-full overflow-hidden min-h-[280px] sm:min-h-[320px] md:min-h-[400px] flex items-center bg-cream ${
@@ -60,14 +63,14 @@ export default function HeroBanner({
         }`}
       >
         <div className={contentClassName}>
-          <motion.h1
+          <Title
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-navy tracking-tight leading-tight"
           >
             {title}
-          </motion.h1>
+          </Title>
           {subtitle && (
             <motion.p
               initial={{ opacity: 0, y: 16 }}

@@ -1,3 +1,18 @@
+export interface NewsAttachment {
+  title: string;
+  src: string;
+  /** Optional display metadata, e.g. PDF and 2.4 MB. */
+  format?: string;
+  size?: string;
+  description?: string;
+}
+
+export type NewsContentBlock =
+  | { type: 'paragraph'; text: string }
+  | { type: 'heading'; text: string }
+  | { type: 'image'; src: string; alt: string; caption?: string }
+  | { type: 'file'; file: NewsAttachment };
+
 export interface NewsItem {
   id: string;
   title: string;
@@ -5,8 +20,11 @@ export interface NewsItem {
   type: 'news' | 'event' | 'publication';
   city?: string;
   excerpt: string;
-  content: string;
+  content: string | NewsContentBlock[];
   image?: string;
+  imageAlt?: string;
+  imageCaption?: string;
+  attachments?: NewsAttachment[];
 }
 
 // TODO: Replace with actual news items as the project progresses
