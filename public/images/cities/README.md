@@ -15,15 +15,15 @@ All sizes are width × height. These are the recommended export dimensions; the 
 
 | Collection / filename (any supported extension) | Position | Export size | Aspect ratio | SVG viewBox |
 | --- | --- | --- | --- | --- |
-| `collage/1.{png,jpg,svg,webp}` | Large left hero picture | 1200 × 1200 px | 1:1 | `0 0 1200 1200` |
-| `collage/2.{png,jpg,svg,webp}` | Upper-right hero picture | 1200 × 900 px | 4:3 | `0 0 1200 900` |
-| `collage/3.{png,jpg,svg,webp}` | Lower-right hero picture | 1200 × 900 px | 4:3 | `0 0 1200 900` |
+| `collage/1.{png,jpg,svg,webp}` | Large left hero picture | 2000 × 2000 px | 1:1 | `0 0 2000 2000` |
+| `collage/2.{png,jpg,svg,webp}` | Upper-right hero picture | 2000 × 2000 px | 1:1 | `0 0 2000 2000` |
+| `collage/3.{png,jpg,svg,webp}` | Lower-right hero picture | 2000 × 2000 px | 1:1 | `0 0 2000 2000` |
 | `gallery/1.{png,jpg,svg,webp}` | First gallery picture | 1600 × 1200 px | 4:3 | `0 0 1600 1200` |
 | `gallery/2.{png,jpg,svg,webp}` | Second gallery picture | 1600 × 1200 px | 4:3 | `0 0 1600 1200` |
 | `gallery/3.{png,jpg,svg,webp}` | Third gallery picture | 1600 × 1200 px | 4:3 | `0 0 1600 1200` |
 | `gallery/4`–`10` + supported extension | Fourth through tenth gallery pictures | 1600 × 1200 px each | 4:3 | `0 0 1600 1200` |
 
-Use sRGB for PNG, JPG, and WebP exports. For SVG, include a viewBox with the proportions above and keep referenced resources inside the SVG. Off-ratio files are centre-cropped to fit; the hero's large left image uses a 25% horizontal focal point, and the upper-right image uses an 80% horizontal / 20% vertical focal point. Matching the specified ratio avoids cropping. Gallery images use a centred focal point. Hero frames intentionally overlap, so keep essential subjects away from their edges.
+Use sRGB for PNG, JPG, and WebP exports. For SVG, include a viewBox with the proportions above and keep referenced resources inside the SVG. All three collage frames are square and display the full image with no cropping or stretching. Upload your original 2000 × 2000 px files; they are displayed directly at full source quality and scale down responsively. Other aspect ratios are contained inside the square frame. Gallery images use a centred crop to 4:3. Hero frames intentionally overlap, so keep essential subjects away from their edges.
 
 For example, Riga's hero reads `public/images/cities/riga/collage/1.png`, while its gallery reads `public/images/cities/riga/gallery/1.png`. The two collections never share a custom image source. Rebuild and deploy after adding files.
 

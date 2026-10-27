@@ -22,6 +22,8 @@ export function CityPhoto({ city, slot, collection, className = '', alt = '', ea
         <img
           src={resolveAssetUrl(`images/cities/${city.slug}/${collection}/${slot}.${extensions[candidate]}`)}
           alt={alt}
+          width={collection === 'collage' ? 2000 : undefined}
+          height={collection === 'collage' ? 2000 : undefined}
           className="city-photo-image"
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
