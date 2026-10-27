@@ -4,7 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/prepare-city-gallery.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/prepare-city-gallery.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
@@ -18,6 +20,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "eslint": "^10.12.0",
     "prettier": "^3.9.9",
+    "sharp": "^0.35.5",
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.2",
     "vite": "^8.3.0"

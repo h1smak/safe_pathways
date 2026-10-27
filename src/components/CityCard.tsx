@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import CityImage from './CityImage';
+import ArrowIcon from './ArrowIcon';
 import type { CityData } from '../content/cities';
 
 interface CityCardProps {
@@ -66,7 +67,7 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
           <p className="text-sm text-navy-light mt-1 flex-1">{city.neighbourhood}</p>
           <div className="mt-4 pt-3 border-t border-secondary/20 flex items-center justify-between text-xs font-semibold text-primary">
             <span className="group-hover:underline">Explore case study</span>
-            <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
+            <ArrowIcon className="transition-transform duration-300 group-hover:translate-x-1" />
           </div>
         </div>
       </Link>

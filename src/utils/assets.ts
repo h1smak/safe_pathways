@@ -1,6 +1,8 @@
 /**
  * Ensures any asset path is properly prefixed with Vite's BASE_URL (e.g. '/safe_pathways/')
  */
+export const CITY_PHOTO_EXTENSIONS = ['png', 'jpg', 'svg', 'webp'] as const;
+
 export function resolveAssetUrl(path: string): string {
   if (!path) return '';
   if (path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
