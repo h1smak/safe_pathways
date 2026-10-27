@@ -1,57 +1,49 @@
-import SEO from '../components/SEO';
-import Section from '../components/Section';
+import PolicyPage from '../components/PolicyPage';
 
 export default function Cookies() {
   return (
-    <>
-      <SEO
-        title="Cookie Policy"
-        description="SafePathways Cookie Policy – We use only essential cookies. No tracking or advertising cookies."
-      />
-      <section className="bg-primary py-16 md:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-extrabold text-white">Cookie Policy</h1>
-        </div>
-      </section>
-      <Section bg="cream">
-        <div className="max-w-3xl mx-auto prose">
-          <p className="text-navy-light">
-            This website uses only essential cookies that are strictly necessary for the website to function properly.
-          </p>
-          <h2 className="text-xl font-bold text-navy mt-8">What Are Cookies?</h2>
-          <p className="text-navy-light">
-            Cookies are small text files stored on your device when you visit a website. They help the website remember your preferences and provide basic functionality.
-          </p>
-          <h2 className="text-xl font-bold text-navy mt-8">Cookies We Use</h2>
-          <div className="rounded-xl overflow-hidden border border-secondary mt-4">
-            <table className="w-full text-sm">
-              <thead className="bg-secondary-light">
-                <tr>
-                  <th className="px-4 py-3 text-left text-navy font-semibold">Cookie</th>
-                  <th className="px-4 py-3 text-left text-navy font-semibold">Purpose</th>
-                  <th className="px-4 py-3 text-left text-navy font-semibold">Duration</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-t border-secondary">
-                  <td className="px-4 py-3 text-navy font-mono text-xs">safepathways_cookies_accepted</td>
-                  <td className="px-4 py-3 text-navy-light">Remembers your cookie consent preference</td>
-                  <td className="px-4 py-3 text-navy-light">Persistent</td>
-                </tr>
-                <tr className="border-t border-secondary">
-                  <td className="px-4 py-3 text-navy font-mono text-xs">i18nextLng</td>
-                  <td className="px-4 py-3 text-navy-light">Remembers your language preference</td>
-                  <td className="px-4 py-3 text-navy-light">Persistent</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <h2 className="text-xl font-bold text-navy mt-8">No Tracking</h2>
-          <p className="text-navy-light">
-            We do not use any analytics, tracking, or advertising cookies. Your browsing behaviour is not monitored or shared with third parties.
-          </p>
-        </div>
-      </Section>
-    </>
+    <PolicyPage
+      title="Cookie Policy"
+      description="SafePathways Cookie Policy – We use only essential cookies. No tracking or advertising cookies."
+      introduction="This website uses only essential cookies that are strictly necessary for the website to function properly."
+      sections={[
+        {
+          id: 'cookies-about',
+          title: 'What Are Cookies?',
+          content: <p>Cookies are small text files stored on your device when you visit a website. They help the website remember your preferences and provide basic functionality.</p>,
+        },
+        {
+          id: 'cookies-used',
+          title: 'Cookies We Use',
+          content: (
+            <div className="policy-cookie-table">
+              <table>
+                <caption className="sr-only">Cookies used by this website, their purpose, and duration</caption>
+                <colgroup><col className="policy-cookie-name" /><col className="policy-cookie-purpose" /><col className="policy-cookie-duration" /></colgroup>
+                <thead><tr><th scope="col">Cookie</th><th scope="col">Purpose</th><th scope="col">Duration</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><code>safepathways_cookies_accepted</code></th>
+                    <td>Remembers your cookie consent preference</td>
+                    <td>Persistent</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><code>i18nextLng</code></th>
+                    <td>Remembers your language preference</td>
+                    <td>Persistent</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          ),
+        },
+        {
+          id: 'cookies-tracking',
+          title: 'No Tracking',
+          content: <p>We do not use any analytics, tracking, or advertising cookies. Your browsing behaviour is not monitored or shared with third parties.</p>,
+        },
+      ]}
+      related={[{ to: '/privacy', label: 'Privacy Policy' }, { to: '/accessibility', label: 'Accessibility' }]}
+    />
   );
 }
