@@ -35,26 +35,29 @@ export default function HeroBanner({
       className={`relative w-full overflow-hidden min-h-[280px] sm:min-h-[320px] md:min-h-[400px] flex items-center bg-cream ${
         showWave ? '' : 'border-b border-secondary/40'
       } ${className}`}
+      style={showWave ? { backgroundColor: waveFill } : undefined}
     >
-      {/* Banner image: spans 100% full width of the screen */}
-      <picture className="absolute inset-0 w-full h-full">
-        {mobileBannerSrc && (
-          <source media="(max-width: 639px)" srcSet={mobileBannerSrc} />
-        )}
-        <img
-          src={bannerSrc}
-          alt={bannerAlt}
-          className={`w-full h-full object-cover select-none ${imageClassName}`}
-          loading="eager"
-          fetchPriority="high"
-        />
-      </picture>
+      <div className={`absolute inset-0 ${showWave ? 'hero-banner-wave-mask' : ''}`}>
+        {/* Banner image: spans 100% full width of the screen */}
+        <picture className="absolute inset-0 w-full h-full">
+          {mobileBannerSrc && (
+            <source media="(max-width: 639px)" srcSet={mobileBannerSrc} />
+          )}
+          <img
+            src={bannerSrc}
+            alt={bannerAlt}
+            className={`w-full h-full object-cover select-none ${imageClassName}`}
+            loading="eager"
+            fetchPriority="high"
+          />
+        </picture>
 
-      {/* Soft gradient overlay on the text area for contrast & readability */}
-      <div
-        className="absolute inset-0 bg-gradient-to-b from-white/95 via-white/85 to-white/90 sm:bg-gradient-to-r sm:from-white/95 sm:via-white/60 sm:to-transparent pointer-events-none"
-        aria-hidden="true"
-      />
+        {/* Soft gradient overlay on the text area for contrast & readability */}
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-white/95 via-white/85 to-white/90 sm:bg-gradient-to-r sm:from-white/95 sm:via-white/60 sm:to-transparent pointer-events-none"
+          aria-hidden="true"
+        />
+      </div>
 
       {/* Text content aligned with main max-w-7xl page grid */}
       <div
@@ -94,17 +97,6 @@ export default function HeroBanner({
         </div>
       </div>
 
-      {/* Wave divider */}
-      {showWave && (
-        <svg
-          className="absolute bottom-0 left-0 w-full h-10 sm:h-12 md:h-16 pointer-events-none z-10"
-          viewBox="0 0 1440 60"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 60 Q360 0, 720 30 Q1080 60, 1440 20 L1440 60 Z" fill={waveFill} />
-        </svg>
-      )}
     </section>
   );
 }
