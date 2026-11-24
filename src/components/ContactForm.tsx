@@ -194,7 +194,7 @@ export default function ContactForm({
   }
 
   const inputClasses =
-    'w-full px-4 py-3 rounded-xl border-2 border-secondary bg-white text-navy placeholder-navy-light/50 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors disabled:bg-gray-100 disabled:opacity-70 disabled:cursor-not-allowed';
+    'w-full px-4 py-3 rounded-xl border-2 border-secondary bg-white text-navy placeholder-navy-light/80 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors disabled:bg-gray-100 disabled:opacity-70 disabled:cursor-not-allowed';
   const errorClasses = 'text-sm text-red-600 mt-1';
 
   return (

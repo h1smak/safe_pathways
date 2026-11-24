@@ -17,7 +17,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-[#edf5fa] text-navy border-t border-[#d0e3f0]" role="contentinfo" id="brx-footer">
+    <footer className="bg-secondary-light text-navy border-t border-secondary" role="contentinfo" id="brx-footer">
       {/* ── Main footer ── */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_auto] gap-12 lg:gap-24">
@@ -25,7 +25,7 @@ export default function Footer() {
           <div className="max-w-xl">
             <Link
               to="/"
-              className="inline-block no-underline mb-5 group focus:outline-none"
+              className="inline-block no-underline mb-5 group"
               aria-label="SafePathways home"
             >
               <BrandLogo className="h-12 sm:h-14 md:h-16 w-auto transition-transform duration-200 group-hover:scale-105" />
@@ -110,7 +110,7 @@ export default function Footer() {
               <div className="flex gap-3">
                 <a
                   href="#"
-                  className="w-10 h-10 rounded-xl bg-white border border-[#d0e3f0] text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
+                  className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
                   aria-label="Follow us on Facebook"
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -119,7 +119,7 @@ export default function Footer() {
                 </a>
                 <a
                   href="#"
-                  className="w-10 h-10 rounded-xl bg-white border border-[#d0e3f0] text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
+                  className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
                   aria-label="Follow us on LinkedIn"
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -135,7 +135,7 @@ export default function Footer() {
       </div>
 
       {/* ── EU Funding bar ── */}
-      <div className="border-t border-[#d0e3f0] bg-[#e6f1f8]/60">
+      <div className="border-t border-secondary bg-secondary/20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
             <div className="flex items-center gap-3 sm:gap-4 shrink-0">
@@ -174,7 +174,7 @@ export default function Footer() {
       </div>
 
       {/* ── Bottom bar ── */}
-      <div className="border-t border-[#d0e3f0] bg-[#e1edf5]/70">
+      <div className="border-t border-secondary bg-secondary/35">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-navy-light">
             <p>

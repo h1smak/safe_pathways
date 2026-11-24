@@ -15,9 +15,9 @@ export default function Card({ children, className = '', hover = true, delay = 0
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.45, delay }}
-      className={`rounded-2xl bg-white p-6 shadow-sm ${
+      className={`surface-card rounded-2xl p-6 shadow-sm ${
         hover
-          ? 'transition-shadow duration-300 hover:shadow-lg hover:-translate-y-0.5'
+          ? 'transition-shadow duration-300 hover:shadow-md hover:-translate-y-0.5'
           : ''
       } ${className}`}
     >

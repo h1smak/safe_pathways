@@ -32,7 +32,7 @@ export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
         className="group block rounded-2xl bg-white overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 h-full no-underline"
       >
         {/* Colored top bar */}
-        <div className="h-2 bg-primary group-hover:bg-accent-yellow transition-colors duration-300" />
+        <div className="h-2 bg-primary group-hover:bg-primary-dark transition-colors duration-300" />
         <div className="p-6">
           <div className="flex items-center gap-3 mb-3">
             <span

@@ -58,7 +58,7 @@ export default function Header() {
           {/* Logo */}
           <Link
             to="/"
-            className="flex items-center no-underline shrink-0 group focus:outline-none py-1"
+            className="flex items-center no-underline shrink-0 group py-1"
             aria-label="SafePathways home"
           >
             <BrandLogo

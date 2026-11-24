@@ -27,7 +27,7 @@ export default function HeroBanner({
   imageClassName = 'object-[75%_center] md:object-center',
   children,
   showWave = false,
-  waveFill = '#f8f2e0',
+  waveFill = 'var(--color-cream)',
 }: HeroBannerProps) {
   const Title = titleAs === 'h1' ? motion.h1 : motion.p;
   return (
@@ -79,7 +79,7 @@ export default function HeroBanner({
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="mt-3 sm:mt-4 text-sm sm:text-base md:text-xl text-navy-light/90 font-medium max-w-xl md:max-w-2xl leading-relaxed"
+              className="mt-3 sm:mt-4 text-sm sm:text-base md:text-xl text-navy-light font-medium max-w-xl md:max-w-2xl leading-relaxed"
             >
               {subtitle}
             </motion.p>

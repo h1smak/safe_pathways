@@ -2,18 +2,18 @@
 
 /* ── SafePathways Design Tokens ── */
 @theme {
-  --color-cream: #f8f2e0;
-  --color-primary: #4680ad;
-  --color-primary-dark: #3a6d96;
-  --color-primary-darker: #2d5a7d;
-  --color-secondary: #c2e2f6;
-  --color-secondary-light: #ddf0fb;
-  --color-accent-yellow: #ffdca6;
-  --color-accent-yellow-dark: #f0c87a;
-  --color-accent-peach: #fadcc4;
-  --color-accent-peach-light: #fce9d8;
-  --color-accent-green: #e2de80;
-  --color-accent-green-dark: #c9c560;
+  --color-cream: #faf6eb;
+  --color-primary: #35688e;
+  --color-primary-dark: #2e5d80;
+  --color-primary-darker: #274f6d;
+  --color-secondary: #d0e4ef;
+  --color-secondary-light: #eaf3f8;
+  --color-accent-yellow: #f5dbad;
+  --color-accent-yellow-dark: #eac88b;
+  --color-accent-peach: #f1dcc9;
+  --color-accent-peach-light: #fbefe4;
+  --color-accent-green: #dedb9a;
+  --color-accent-green-dark: #bbb866;
   --color-navy: #1f3a52;
   --color-navy-light: #2c506e;
 
@@ -25,6 +25,10 @@
   --radius-lg: 1rem;
   --radius-xl: 1.5rem;
   --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 8px rgb(31 58 82 / 0.08), 0 1px 2px rgb(31 58 82 / 0.04);
+  --shadow-md: 0 4px 12px rgb(31 58 82 / 0.10), 0 1px 3px rgb(31 58 82 / 0.04);
+  --shadow-lg: 0 8px 24px rgb(31 58 82 / 0.12), 0 2px 6px rgb(31 58 82 / 0.04);
 }
 
 /* ── Base Styles ── */
@@ -65,6 +69,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 { font-size: 2.5rem; }
+h1, h2 { letter-spacing: -0.025em; }
+h3, h4 { line-height: 1.3; }
 h2 { font-size: 2rem; }
 h3 { font-size: 1.5rem; }
 h4 { font-size: 1.25rem; }
@@ -85,6 +91,17 @@ h4 { font-size: 1.25rem; }
     color: var(--color-primary-dark);
   }
 }
+
+@layer components {
+  .surface-card { background-color: white; }
+}
+
+::selection {
+  background: var(--color-secondary);
+  color: var(--color-navy);
+}
+
+input, textarea, select { caret-color: var(--color-primary); }
 
 /* Focus styles for accessibility */
 :focus-visible {

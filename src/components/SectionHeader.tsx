@@ -19,7 +19,7 @@ export default function SectionHeader({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-50px' }}
       transition={{ duration: 0.5 }}
-      className={`mb-12 ${centered ? 'text-center' : ''}`}
+      className={`mb-10 md:mb-12 ${centered ? 'text-center' : ''}`}
     >
       <h2
         className={`text-3xl md:text-4xl font-bold ${light ? 'text-white' : 'text-navy'}`}

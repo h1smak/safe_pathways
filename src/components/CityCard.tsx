@@ -20,7 +20,7 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
     >
       <Link
         to={`/cities/${city.slug}`}
-        className="group flex flex-col h-full rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl transition-all duration-300 no-underline border border-secondary/20"
+        className="group flex flex-col h-full rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-all duration-300 no-underline border border-secondary/20"
         aria-label={`Explore ${city.name}, ${city.country} case study`}
       >
         {/* Banner with high-res city image or fallback */}
