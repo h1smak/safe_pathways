@@ -21,27 +21,27 @@ export default function About() {
 
   const timelineItems = [
     {
-      title: `WP1: ${t('about.wp1')}`,
+      title: `WP3: ${t('about.wp1')}`,
       description: t('about.wp1Desc'),
-      period: 'Jan – Jun 2026',
+      period: '2026-2027 school year',
       status: 'completed' as const,
     },
     {
-      title: `WP2: ${t('about.wp2')}`,
+      title: `WP4: ${t('about.wp2')}`,
       description: t('about.wp2Desc'),
-      period: 'Jul – Dec 2026',
+      period: 'Planned from Dec 2026',
       status: 'active' as const,
     },
     {
-      title: `WP3: ${t('about.wp3')}`,
+      title: `WP5: ${t('about.wp3')}`,
       description: t('about.wp3Desc'),
-      period: 'Jan – Jun 2027',
+      period: '2026-2028 project plan',
       status: 'upcoming' as const,
     },
     {
-      title: `WP4: ${t('about.wp4')}`,
+      title: `WP6: ${t('about.wp4')}`,
       description: t('about.wp4Desc'),
-      period: 'Jul – Dec 2027',
+      period: '2026-2028 project plan',
       status: 'upcoming' as const,
     },
   ];

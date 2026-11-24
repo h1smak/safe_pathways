@@ -25,7 +25,7 @@
     "challengeTitle": "Our Mission",
     "challengeText": "SafePathways addresses car dependency, urban pollution, and sedentary lifestyles by supporting safer, healthier, and more child-friendly cities. We promote active and independent mobility in children’s everyday lives, supporting their health, wellbeing, and autonomy.",
     "contextTitle": "Europe vs. Taiwan",
-    "contextText": "In Taiwanese neighbourhoods, everyday informal relationships between children, parents, schools, local businesses, and residents create a natural safety net. Children walk to school past familiar shopkeepers; neighbours watch out for each other's children. This interpersonal and intergenerational trust is a key ingredient in making public space safe. SafePathways studies these dynamics to understand what European cities can learn.",
+    "contextText": "SafePathways explores how interpersonal and intergenerational trust, informal relationships, and the built environment may support children's active and independent mobility. The project compares children’s and parents’ experiences in Riga, Rotterdam, Barcelona, and Taipei to understand how local social and cultural contexts shape perceptions of safety and mobility choices.",
     "aimsTitle": "Project Aims",
     "aim1": "Understand how children aged 7–18 perceive and navigate their neighbourhoods",
     "aim2": "Identify the socio-cultural and physical barriers to safe active and independent mobility",
@@ -34,25 +34,25 @@
     "aim5": "Develop transferable frameworks and practical tools with municipal policymakers",
     "methodologyTitle": "Methodology",
     "method1Title": "Co-Mapping",
-    "method1Text": "Combining spatial analysis with children’s mental maps and collaborative mapping by families and neighbourhood communities to understand local mobility conditions and experiences.",
+    "method1Text": "Children map everyday routes and places, take photographs, and document their experiences in mobility booklets. The co-mapping method includes discussing and prioritising these experiences together with children.",
     "method2Title": "Co-Creation",
     "method2Text": "Using exploratory walks and participatory workshops to involve children, families, and local communities in diagnosing, designing, and evaluating their environments.",
     "method3Title": "Cross-City Comparison",
     "method3Text": "Comparing socio-cultural and spatial factors across the case studies to understand both objective safety and how children and families perceive it.",
     "timelineTitle": "Project Timeline",
-    "wp1": "Mapping & Analysis",
-    "wp1Desc": "Co-mapping with children and parents in all four cities",
-    "wp2": "Co-Creation",
-    "wp2Desc": "Designing solutions with communities",
-    "wp3": "Cross-City Comparison",
-    "wp3Desc": "Analysing patterns across cities",
-    "wp4": "Dissemination",
-    "wp4Desc": "Sharing results with practitioners and policymakers",
+    "wp1": "Co-Mapping Everyday Mobility of Children",
+    "wp1Desc": "TU Delft leads co-mapping with children and parents. The workshop guide plans activities for the 2026-2027 school year.",
+    "wp2": "Co-Creating Mobility Concepts",
+    "wp2Desc": "TU Delft and Universitat Ramon Llull co-lead planned workshops to propose solutions, assess feasibility, and prioritise proposals.",
+    "wp3": "Cross-Cultural Analysis and Insights",
+    "wp3Desc": "National Taiwan University leads the development of a comparative methodology across four sites; the September 2026 framework is work in progress.",
+    "wp4": "Formulating and Disseminating Concepts and Recommendations",
+    "wp4Desc": "Riga Technical University leads knowledge transfer, publications, design guidelines, and policy recommendations in the 2026-2028 project plan.",
     "europeTitle": "Europe",
-    "europeText": "Infrastructure-focused approaches",
+    "europeText": "Three European case studies of physical and social mobility conditions",
     "taiwanTitle": "Taiwan",
-    "taiwanText": "Community trust-based approaches",
-    "contextSummary": "SafePathways bridges both perspectives"
+    "taiwanText": "A Taipei case study of everyday mobility and its cultural context",
+    "contextSummary": "SafePathways compares physical and social environments across four cities"
   },
   "cities": {
     "title": "Case Studies",
@@ -74,37 +74,37 @@
       "name": "Riga",
       "neighbourhood": "Centra apkaime",
       "country": "Latvia",
-      "description": "Riga's central neighbourhood, Centra apkaime, is a dense urban area where Soviet-era blocks meet Art Nouveau architecture. Children navigate a mix of wide boulevards, courtyards, and tram routes. The area has seen rapid gentrification, changing the community fabric and raising questions about who the streets are designed for.",
-      "context": "Latvia has one of Europe's highest rates of car dependency for school travel. Long winters and limited cycling infrastructure create additional barriers. Yet the neighbourhood's courtyard culture and school proximity offer untapped potential for safe active mobility.",
-      "findingsText": "Children identified quiet courtyards as favourite play spaces but described main roads as frightening. Parents expressed concerns about traffic speed and lack of crossings near schools. Both groups valued the neighbourhood's walkability but wished for more green spaces and traffic-calming measures.",
-      "outputsText": "Community workshops proposed 'courtyard connectors' – safe, marked paths linking residential courtyards to schools. A 'walking bus' programme was co-designed with parents and teachers. Children created visual guides for their ideal safe route to school."
+      "description": "Centra apkaime is Riga’s historical central district, laid out on a rectangular street grid. Educational institutions, offices, shops, cultural sites, parks, and historical residential buildings share the area with major public transport hubs and intensive pedestrian, cycling, and motorised traffic.",
+      "context": "The Riga local strategic outlook describes mobility planning as largely automobile-centred and identifies gaps in reliable data on walking, cycling, and children’s travel. The June 2026 consortium assessment noted dense public transport coverage and greenery, alongside peak-hour traffic, limited bicycle parking, and journeys to schools from outside the neighbourhood.",
+      "findingsText": "At the 2 October 2026 workshop at V. Zālītis primary school, children drew mental maps of their journeys to school and worked in groups to mark liked and disliked places around the school. The workshop record notes that most children lived outside the Centre neighbourhood, with some travelling from outside Riga; some places they marked also lay beyond the mapped 800-metre area.",
+      "outputsText": "Planned co-creation outputs include proposals from children and parents, a feasibility assessment with professionals, and jointly prioritised proposals. These are the next steps set out in the October 2026 WP4 workplan."
     },
     "rotterdam": {
       "name": "Rotterdam",
       "neighbourhood": "Lombardijen",
       "country": "Netherlands",
-      "description": "Lombardijen is a post-war garden suburb in Rotterdam South, characterised by wide streets, ample green space, and a diverse, multicultural community. Despite Rotterdam's cycling culture, children in Lombardijen face challenges including high-speed traffic on collector roads, social fragmentation, and perceived safety concerns.",
-      "context": "The Netherlands leads Europe in cycling infrastructure, yet suburban areas like Lombardijen lag behind city centres. The neighbourhood's car-oriented layout and social diversity create unique challenges for fostering communal trust and shared use of public space.",
-      "findingsText": "Children love cycling but avoid several key intersections they described as 'scary'. The mapping revealed strong use of parks and playgrounds but limited walking beyond immediate home-school routes. Parents from different cultural backgrounds expressed varying perceptions of neighbourhood safety.",
-      "outputsText": "Co-creation sessions produced designs for 'play streets' during school hours, a neighbourhood cycling skills programme for parents and children, and proposals for colourful wayfinding markers designed by children to connect key destinations."
+      "description": "Lombardijen is a post-war garden-city neighbourhood in Rotterdam South, built in the 1960s. It combines low-rise terraced housing and flats with green space, wide streets, schools, shops, and amenities around Spinozapark. Distances are relatively short, while the street infrastructure is focused on the car.",
+      "context": "The Rotterdam case study builds on collaboration between TU Delft, the Municipality of Rotterdam, and primary school De Catamaran. The school is in Homerusbuurt, next to Molièrebuurt, two areas prioritised in the neighbourhood’s 2040 vision. The October 2026 city assessment identifies road-safety concerns along major traffic corridors, particularly Pascalweg and Spinozaweg.",
+      "findingsText": "In preparation for co-mapping, the June 2026 consortium SWOT assessment identified short distances, green space, and cycling infrastructure as strengths. It also noted the continued importance of the car, limited resources, and concerns about safety and perceived safety. These are consortium assessments of local conditions, rather than findings reported by children.",
+      "outputsText": "The planned co-creation process will build on co-mapping to develop mobility proposals with children, parents, and teachers. Professionals will assess feasibility before proposals are jointly prioritised. TU Delft and Universitat Ramon Llull co-lead this work."
     },
     "barcelona": {
       "name": "Barcelona",
       "neighbourhood": "La Dreta de l'Eixample",
       "country": "Spain",
-      "description": "La Dreta de l'Eixample is one of Barcelona's most iconic neighbourhoods, built on Cerdà's famous grid plan with chamfered corners. Despite its walkability, intense tourism, dense traffic, and narrow pavements make it challenging for children to move freely.",
-      "context": "Barcelona has pioneered 'superblocks' (superilles) to reclaim streets from cars, but implementation in the Eixample has been controversial. The neighbourhood's density and mixed-use character offer opportunities for '15-minute neighbourhood' concepts centred on children's needs.",
-      "findingsText": "Children mapped tourist-heavy streets as uncomfortable but enjoyed the superblock spaces and inner courtyards. The chamfered corners were identified as potential 'pocket plazas' for play. Parents highlighted noise pollution and scooter traffic as emerging concerns.",
-      "outputsText": "Building on Barcelona's superblock model, co-creation workshops proposed 'children's superblock' adaptations with dedicated play corners, sensory paths connecting schools to parks, and a local shop 'safe haven' network where children can seek help."
+      "description": "La Dreta de l’Eixample is a densely populated central neighbourhood with a gridded street layout, octagonal blocks, and truncated corners. Its compact, mixed-use environment supports walking and public transport, while traffic-related pollution and tourism pressures affect liveability. Cycling uptake among minors remains limited.",
+      "context": "The Barcelona benchmark analysis identifies traffic volume, air and noise pollution, dangerous crossings, and fragmented cycling facilities as barriers to active travel. The local strategic outlook describes Protegim les Escoles as a 2020-2023 programme to improve school surroundings through traffic calming, accessibility, and environmental improvements.",
+      "findingsText": "The June 2026 consortium SWOT assessment identified a dense, multifunctional neighbourhood and proximity-based school allocation as strengths. It highlighted traffic density, noise, pollution, and a shortage of green spaces and playgrounds as weaknesses. The Barcelona co-mapping adaptation plan proposes group maps of neighbourhoods and individual routes, with places students like or dislike marked on the maps.",
+      "outputsText": "The October 2026 WP4 workplan sets out planned workshops to develop proposals with children and parents, assess feasibility with professionals, and prioritise proposals together. The workplan focuses on developing and prioritising mobility concepts."
     },
     "taipei": {
       "name": "Taipei",
       "neighbourhood": "Ruian Subdistrict",
       "country": "Taiwan",
-      "description": "Ruian subdistrict in Taipei's Da'an district is a dense, mixed-use neighbourhood where narrow lanes (xiàng) create an intimate, village-like atmosphere within the metropolis. Children walk to school through a network of alleys watched over by familiar shopkeepers, neighbours, and community elders.",
-      "context": "Taiwan's strong interpersonal trust and intergenerational relationships create a natural 'eyes on the street' effect. Local businesses, temples, and community centres serve as informal safe spaces. This social infrastructure is as important as physical infrastructure for children's mobility.",
-      "findingsText": "Children described feeling safe walking in lanes where they know the shopkeepers. The mapping revealed extensive social networks: children greeted an average of 5 familiar adults on their walk to school. However, scooter traffic in narrow lanes was identified as a key hazard.",
-      "outputsText": "The Taipei case study informed a 'social safety net' model that was shared with European partners. Local workshops produced community agreements for scooter speed reduction in school zones and a 'friendly faces' map marking trusted adults along school routes."
+      "description": "Ruian subdistrict in Taipei’s Da’an district combines residential, commercial, and recreational spaces, with high-rise and traditional low-rise buildings. Its amenities include a library, municipal hospital, traditional market, and elementary, junior high, and senior high schools. Increasing development density and traffic congestion create challenges for liveability and air quality.",
+      "context": "The Taipei local strategic outlook describes neighbourhood traffic-environment programmes and school commuter lanes intended to improve pedestrian space and reduce conflicts with vehicles. The NTU team studies everyday mobility in Ruian with Taipei Municipal Da’an Junior High School, examining how cultural context, institutions, and everyday practices shape children’s mobility.",
+      "findingsText": "The June 2026 consortium SWOT assessment identified the educational and institutional base, urban density, and shared bicycle system as strengths. It also noted car-oriented conditions and family protection or intervention as challenges. This assessment informed co-mapping preparation and does not establish results from children’s route mapping.",
+      "outputsText": "Planned co-creation will use findings from the earlier research stages to develop mobility proposals with children, parents, and teachers. The October 2026 workplan includes professional feasibility assessment and joint prioritisation of proposals; cross-cultural analysis will compare insights across the four case studies."
     }
   },
   "results": {
@@ -118,7 +118,7 @@
         "Baseline data and exploratory case study reports reflecting each city’s context.",
         "Mental maps and collaborative maps made with children, families, and neighbourhood communities.",
         "A systematic literature review, a finalised co-creation methodology, and a framework for comparative cultural analysis of child safety.",
-        "Six planned scientific journal articles and presentations at national and international conferences."
+        "At least six planned scientific journal submissions and presentations at national and international conferences."
       ]
     },
     "community": {
