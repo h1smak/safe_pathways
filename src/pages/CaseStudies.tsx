@@ -15,8 +15,8 @@ export default function CaseStudies() {
   return (
     <>
       <SEO
-        title="Case Studies"
-        description="Explore four neighbourhoods across Europe and Asia where SafePathways studies children's active mobility: Riga, Rotterdam, Barcelona, and Taipei."
+        title={t('cities.title')}
+        description={t('seo.cities')}
       />
 
       {/* Hero */}

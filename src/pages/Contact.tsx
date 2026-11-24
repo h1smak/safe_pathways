@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
 import Section from '../components/Section';
@@ -33,8 +34,8 @@ export default function Contact() {
   return (
     <>
       <SEO
-        title="Contact"
-        description="Get in touch with the SafePathways team. We'd love to hear from you about children's safe active mobility research."
+        title={t('contact.title')}
+        description={t('seo.contact')}
       />
 
       {/* Hero */}
@@ -65,7 +66,7 @@ export default function Contact() {
                     <a
                       href={`mailto:${CONTACT_CONFIG.projectLeaderEmail}`}
                       className="text-primary hover:text-primary-dark font-medium text-sm break-all flex items-center gap-1.5 transition-colors"
-                      title="Send email"
+                      title={t('ui.sendEmail')}
                     >
                       <svg
                         width="16"
@@ -89,7 +90,7 @@ export default function Contact() {
                       type="button"
                       onClick={handleCopyEmail}
                       className="self-start sm:self-auto text-xs px-2.5 py-1 rounded-lg bg-secondary/50 text-navy-light hover:bg-primary hover:text-white transition-colors cursor-pointer flex items-center gap-1"
-                      aria-label="Copy email address"
+                      aria-label={t('contact.copyEmail')}
                     >
                       {copied ? (
                         <>
@@ -116,7 +117,7 @@ export default function Contact() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-10 h-10 rounded-xl bg-secondary hover:bg-primary hover:text-white flex items-center justify-center text-primary font-bold text-sm transition-all duration-200 hover:-translate-y-0.5"
-                        aria-label={`Follow us on ${social.name}`}
+                        aria-label={t('ui.follow', { platform: social.name })}
                       >
                         {social.icon}
                       </a>
@@ -127,13 +128,12 @@ export default function Contact() {
             </Card>
 
             <Card hover={false} className="bg-secondary-light p-6">
-              <h3 className="text-lg font-bold text-navy mb-2">🔒 Privacy First</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">🔒 {t('ui.privacyFirst')}</h3>
               <p className="text-sm text-navy-light">
-                We take privacy seriously, especially when it comes to children. No personal data of children is published on this website. See our{' '}
-                <a href="/safe_pathways/privacy" className="text-primary font-semibold hover:underline">
-                  Privacy Policy
-                </a>{' '}
-                for details.
+                {t('ui.privacyNote')}{' '}
+                <Link to="/privacy" className="text-primary font-semibold hover:underline">
+                  {t('footer.privacy')}
+                </Link>
               </p>
             </Card>
           </div>

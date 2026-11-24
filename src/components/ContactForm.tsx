@@ -39,24 +39,24 @@ export default function ContactForm({
   const [errorMessage, setErrorMessage] = useState<string>('');
 
   const defaultCityOptions = [
-    { value: 'riga', label: 'Riga' },
-    { value: 'rotterdam', label: 'Rotterdam' },
-    { value: 'barcelona', label: 'Barcelona' },
-    { value: 'taipei', label: 'Taipei' },
-    { value: 'other', label: 'Other' },
+    { value: 'riga', label: t('cities.riga.name') },
+    { value: 'rotterdam', label: t('cities.rotterdam.name') },
+    { value: 'barcelona', label: t('cities.barcelona.name') },
+    { value: 'taipei', label: t('cities.taipei.name') },
+    { value: 'other', label: t('ui.other') },
   ];
 
   const options = cityOptions || defaultCityOptions;
 
   const validate = (): boolean => {
     const newErrors: Partial<Record<keyof FormData, string>> = {};
-    if (!formData.name.trim()) newErrors.name = 'Please enter your name';
+    if (!formData.name.trim()) newErrors.name = 'ui.nameRequired';
     if (!formData.email.trim()) {
-      newErrors.email = 'Please enter your email';
+      newErrors.email = 'ui.emailRequired';
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
-      newErrors.email = 'Please enter a valid email address';
+      newErrors.email = 'ui.emailInvalid';
     }
-    if (!formData.message.trim()) newErrors.message = 'Please enter a message';
+    if (!formData.message.trim()) newErrors.message = 'ui.messageRequired';
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
@@ -134,10 +134,8 @@ export default function ContactForm({
         err instanceof TypeError &&
         (err.message.includes('fetch') || err.message.includes('Failed to fetch'));
       const msg = isFetchFailure
-        ? 'Connection blocked by browser security or local network filter. Please send your message directly via email below.'
-        : err instanceof Error && err.message
-          ? err.message
-          : 'Unable to deliver message automatically.';
+        ? 'ui.connectionError'
+        : 'contact.formError';
       setErrorMessage(msg);
       setStatus('error');
     }
@@ -158,9 +156,9 @@ export default function ContactForm({
 
   // Pre-generate fallback mailto URL in case the user wishes to open their email client
   const fallbackMailto = `mailto:${CONTACT_CONFIG.projectLeaderEmail}?subject=${encodeURIComponent(
-    `SafePathways Contact: ${formData.name || 'Website Inquiry'}`
+    `SafePathways: ${formData.name || t('ui.inquiry')}`
   )}&body=${encodeURIComponent(
-    `Name: ${formData.name}\nEmail: ${formData.email}\nCity: ${formData.city || 'N/A'}\n\nMessage:\n${formData.message}`
+    `${t('contact.formName')}: ${formData.name}\n${t('contact.formEmail')}: ${formData.email}\n${t('contact.formCity')}: ${options.find((option) => option.value === formData.city)?.label || t('ui.unspecified')}\n\n${t('contact.formMessage')}:\n${formData.message}`
   )}`;
 
   if (status === 'success') {
@@ -176,7 +174,7 @@ export default function ContactForm({
         >
           ✉️
         </div>
-        <h3 className="text-xl font-bold text-navy mb-2">Message Sent!</h3>
+        <h3 className="text-xl font-bold text-navy mb-2">{t('ui.sent')}</h3>
         <p className="text-base text-navy/80 max-w-md mx-auto mb-6">
           {successMessage || t('contact.formSuccess')}
         </p>
@@ -198,10 +196,10 @@ export default function ContactForm({
   const errorClasses = 'text-sm text-red-600 mt-1';
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-5" aria-label="Contact form">
+    <form onSubmit={handleSubmit} noValidate className="space-y-5" aria-label={t('ui.form')}>
       {/* Honeypot field to filter spam bots without annoying CAPTCHAs */}
       <div className="hidden" aria-hidden="true">
-        <label htmlFor="contact-website-url">Do not fill this field</label>
+        <label htmlFor="contact-website-url">{t('ui.honeypot')}</label>
         <input
           id="contact-website-url"
           type="text"
@@ -224,7 +222,7 @@ export default function ContactForm({
                 {t('contact.formError', "We couldn't deliver your message automatically.")}
               </p>
               {errorMessage && (
-                <p className="text-xs text-red-700/80 mt-1 font-mono">{errorMessage}</p>
+                <p className="text-xs text-red-700/80 mt-1 font-mono">{t(errorMessage)}</p>
               )}
             </div>
           </div>
@@ -273,7 +271,7 @@ export default function ContactForm({
         />
         {errors.name && (
           <p id="name-error" className={errorClasses} role="alert">
-            {errors.name}
+            {t(errors.name)}
           </p>
         )}
       </div>
@@ -299,7 +297,7 @@ export default function ContactForm({
         />
         {errors.email && (
           <p id="email-error" className={errorClasses} role="alert">
-            {errors.email}
+            {t(errors.email)}
           </p>
         )}
       </div>
@@ -317,7 +315,7 @@ export default function ContactForm({
               value={formData.city}
               onChange={(e) => setFormData({ ...formData, city: e.target.value })}
             >
-              <option value="">Select a city</option>
+              <option value="">{t('ui.selectCity')}</option>
               {options.map((opt) => (
                 <option key={opt.value} value={opt.value}>
                   {opt.label}
@@ -362,7 +360,7 @@ export default function ContactForm({
         />
         {errors.message && (
           <p id="message-error" className={errorClasses} role="alert">
-            {errors.message}
+            {t(errors.message)}
           </p>
         )}
       </div>

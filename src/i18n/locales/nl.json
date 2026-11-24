@@ -1,0 +1,432 @@
+{
+  "nav": {
+    "about": "Over het project",
+    "caseStudies": "Casestudies",
+    "partners": "Partners",
+    "news": "Nieuws en evenementen",
+    "contact": "Contact",
+    "languageSwitcher": "Taal"
+  },
+  "home": {
+    "heroTitle": "Veilige routes voor \nieder kind",
+    "heroSubtitle": "Inzichten uit verschillende culturen en samen ontwikkelde concepten voor de veilige dagelijkse mobiliteit van schoolkinderen in Europese en Oost-Aziatische steden",
+    "heroCta": "Ontdek onze steden",
+    "heroCtaSecondary": "Meer informatie",
+    "citiesTitle": "Onze steden",
+    "citiesSubtitle": "Vier buurten, vier verhalen over hoe kinderen zich verplaatsen",
+    "newsTitle": "Laatste nieuws",
+    "newsSubtitle": "Updates van het SafePathways-project",
+    "partnersTitle": "Onze partners",
+    "partnersSubtitle": "Een Europees-Aziatisch consortium dat verandering stimuleert"
+  },
+  "about": {
+    "title": "Over SafePathways",
+    "subtitle": "Begrijpen hoe kinderen hun weg vinden",
+    "challengeTitle": "Onze missie",
+    "challengeText": "SafePathways pakt autoafhankelijkheid, stedelijke vervuiling en een zittende leefstijl aan door veiligere, gezondere en kindvriendelijkere steden te ondersteunen. We bevorderen actieve en zelfstandige mobiliteit in het dagelijks leven van kinderen en ondersteunen hun gezondheid, welzijn en autonomie.",
+    "contextTitle": "Europa en Taiwan",
+    "contextText": "SafePathways onderzoekt hoe vertrouwen tussen mensen en generaties, informele relaties en de gebouwde omgeving de actieve en zelfstandige mobiliteit van kinderen kunnen ondersteunen. Het project vergelijkt de ervaringen van kinderen en ouders in Riga, Rotterdam, Barcelona en Taipei om te begrijpen hoe de lokale sociale en culturele context de veiligheidsbeleving en vervoerskeuzes beïnvloedt.",
+    "aimsTitle": "Projectdoelen",
+    "aim1": "Begrijpen hoe kinderen van 7 tot 18 jaar hun buurt ervaren en zich er verplaatsen",
+    "aim2": "Sociaal-culturele en fysieke belemmeringen voor veilige, actieve en zelfstandige mobiliteit in kaart brengen",
+    "aim3": "Samen met kinderen, gezinnen en buurtgemeenschappen benaderingen ontwikkelen",
+    "aim4": "Bevindingen uit Europese en Taiwanese steden vergelijken om overdraagbare inzichten te verkrijgen",
+    "aim5": "Samen met gemeentelijke beleidsmakers overdraagbare kaders en praktische hulpmiddelen ontwikkelen",
+    "methodologyTitle": "Methodologie",
+    "method1Title": "Samen in kaart brengen",
+    "method1Text": "Kinderen brengen dagelijkse routes en plekken in kaart, maken foto's en leggen hun ervaringen vast in mobiliteitsboekjes. De methode omvat het samen met kinderen bespreken van deze ervaringen en het stellen van prioriteiten.",
+    "method2Title": "Co-creatie",
+    "method2Text": "Met verkennende wandelingen en participatieve workshops betrekken we kinderen, gezinnen en lokale gemeenschappen bij het onderzoeken, ontwerpen en evalueren van hun omgeving.",
+    "method3Title": "Vergelijking tussen steden",
+    "method3Text": "We vergelijken sociaal-culturele en ruimtelijke factoren in de casestudies om zowel de objectieve veiligheid als de veiligheidsbeleving van kinderen en gezinnen te begrijpen.",
+    "timelineTitle": "Projectplanning",
+    "wp1": "Samen de dagelijkse mobiliteit van kinderen in kaart brengen",
+    "wp1Desc": "TU Delft leidt het gezamenlijk in kaart brengen met kinderen en ouders. De workshophandleiding plant activiteiten voor het schooljaar 2026-2027.",
+    "wp2": "Samen mobiliteitsconcepten ontwikkelen",
+    "wp2Desc": "TU Delft en Universitat Ramon Llull leiden samen de geplande workshops om oplossingen voor te stellen, de haalbaarheid te beoordelen en voorstellen te prioriteren.",
+    "wp3": "Culturele vergelijking en inzichten",
+    "wp3Desc": "National Taiwan University leidt de ontwikkeling van een vergelijkende methodologie voor vier locaties; het kader van september 2026 is nog in ontwikkeling.",
+    "wp4": "Concepten en aanbevelingen formuleren en verspreiden",
+    "wp4Desc": "Riga Technical University leidt de kennisoverdracht, publicaties, ontwerprichtlijnen en beleidsaanbevelingen binnen het projectplan voor 2026-2028.",
+    "europeTitle": "Europa",
+    "europeText": "Drie Europese casestudies naar fysieke en sociale mobiliteitsomstandigheden",
+    "taiwanTitle": "Taiwan",
+    "taiwanText": "Een casestudie in Taipei naar dagelijkse mobiliteit en de culturele context",
+    "contextSummary": "SafePathways vergelijkt fysieke en sociale omgevingen in vier steden"
+  },
+  "cities": {
+    "title": "Casestudies",
+    "subtitle": "Vier buurten in Europa en Azië verkennen",
+    "mapPrompt": "Klik op een markering om een stad te ontdekken",
+    "localTeam": "Lokaal team",
+    "localContext": "Lokale context",
+    "research": "Onderzoek",
+    "onThisPage": "Op deze pagina",
+    "teamDetailsSoon": "Teaminformatie volgt binnenkort",
+    "findings": "Bevindingen uit het samen in kaart brengen",
+    "outputs": "Resultaten van co-creatie",
+    "gallery": "Fotogalerij",
+    "backToAll": "Alle steden",
+    "previousPhoto": "Vorige foto",
+    "nextPhoto": "Volgende foto",
+    "photo": "Foto",
+    "riga": {
+      "name": "Riga",
+      "neighbourhood": "Centra apkaime",
+      "country": "Letland",
+      "description": "Centra apkaime is de historische centrale wijk van Riga, aangelegd volgens een rechthoekig stratenpatroon. Onderwijsinstellingen, kantoren, winkels, culturele locaties, parken en historische woongebouwen delen het gebied met belangrijke ov-knooppunten en intensief voetgangers-, fiets- en gemotoriseerd verkeer.",
+      "context": "De lokale strategische verkenning van Riga beschrijft de mobiliteitsplanning als grotendeels autogericht en wijst op lacunes in betrouwbare gegevens over lopen, fietsen en verplaatsingen van kinderen. De consortiumbeoordeling van juni 2026 vermeldt een fijnmazig ov-netwerk en groen, maar ook spitsverkeer, beperkte fietsparkeergelegenheid en schoolreizen van buiten de buurt.",
+      "findingsText": "Tijdens de workshop op 2 oktober 2026 op de V. Zālītis-basisschool tekenden kinderen mentale kaarten van hun route naar school en markeerden ze in groepen prettige en onprettige plekken rond de school. Het workshopverslag vermeldt dat de meeste kinderen buiten de Centrumwijk woonden, sommigen zelfs buiten Riga; sommige gemarkeerde plekken lagen ook buiten het in kaart gebrachte gebied van 800 meter.",
+      "outputsText": "Geplande resultaten van co-creatie zijn voorstellen van kinderen en ouders, een haalbaarheidsbeoordeling met professionals en gezamenlijk geprioriteerde voorstellen. Dit zijn de volgende stappen uit het WP4-werkplan van oktober 2026."
+    },
+    "rotterdam": {
+      "name": "Rotterdam",
+      "neighbourhood": "Lombardijen",
+      "country": "Nederland",
+      "description": "Lombardijen is een naoorlogse tuinstadwijk in Rotterdam-Zuid, gebouwd in de jaren zestig. De wijk combineert laagbouwrijwoningen en flats met groen, brede straten, scholen, winkels en voorzieningen rond het Spinozapark. De afstanden zijn relatief kort, terwijl de straatinfrastructuur op de auto is gericht.",
+      "context": "De Rotterdamse casestudie bouwt voort op samenwerking tussen TU Delft, de gemeente Rotterdam en basisschool De Catamaran. De school ligt in de Homerusbuurt, naast de Molièrebuurt, twee gebieden die prioriteit krijgen in de wijkvisie voor 2040. De stadsbeoordeling van oktober 2026 benoemt verkeersveiligheidsproblemen langs grote verkeersaders, met name de Pascalweg en de Spinozaweg.",
+      "findingsText": "Ter voorbereiding op het gezamenlijk in kaart brengen benoemde de SWOT-analyse van het consortium uit juni 2026 korte afstanden, groen en fietsinfrastructuur als sterke punten. Ook wees zij op de blijvende rol van de auto, beperkte middelen en zorgen over veiligheid en veiligheidsbeleving. Dit zijn consortiumbeoordelingen van lokale omstandigheden, geen door kinderen gerapporteerde bevindingen.",
+      "outputsText": "Het geplande co-creatieproces bouwt voort op het gezamenlijk in kaart brengen om met kinderen, ouders en leerkrachten mobiliteitsvoorstellen te ontwikkelen. Professionals beoordelen de haalbaarheid voordat de voorstellen gezamenlijk worden geprioriteerd. TU Delft en Universitat Ramon Llull leiden dit werk samen."
+    },
+    "barcelona": {
+      "name": "Barcelona",
+      "neighbourhood": "La Dreta de l'Eixample",
+      "country": "Spanje",
+      "description": "La Dreta de l’Eixample is een dichtbevolkte centrale buurt met een rastervormig stratenpatroon, achthoekige bouwblokken en afgeschuinde hoeken. De compacte, gemengde omgeving ondersteunt lopen en openbaar vervoer, terwijl verkeersvervuiling en toeristische druk de leefbaarheid beïnvloeden. Het fietsgebruik onder minderjarigen blijft beperkt.",
+      "context": "De benchmarkanalyse van Barcelona benoemt verkeersvolume, lucht- en geluidsoverlast, gevaarlijke oversteekplaatsen en versnipperde fietsvoorzieningen als belemmeringen voor actieve mobiliteit. De lokale strategische verkenning beschrijft Protegim les Escoles als een programma uit 2020-2023 om schoolomgevingen te verbeteren door verkeersremming, toegankelijkheid en milieumaatregelen.",
+      "findingsText": "De SWOT-analyse van het consortium uit juni 2026 benoemt een dichte, multifunctionele buurt en schooltoewijzing op basis van nabijheid als sterke punten. Verkeersdrukte, lawaai, vervuiling en een tekort aan groen en speelplekken gelden als zwakke punten. Het aanpassingsplan voor het gezamenlijk in kaart brengen in Barcelona stelt groepskaarten van buurten en individuele routes voor, met markeringen van plekken die leerlingen prettig of onprettig vinden.",
+      "outputsText": "Het WP4-werkplan van oktober 2026 beschrijft geplande workshops om met kinderen en ouders voorstellen te ontwikkelen, met professionals de haalbaarheid te beoordelen en samen prioriteiten te bepalen. Het werkplan richt zich op het ontwikkelen en prioriteren van mobiliteitsconcepten."
+    },
+    "taipei": {
+      "name": "Taipei",
+      "neighbourhood": "Ruian",
+      "country": "Taiwan",
+      "description": "Ruian in het Da’an-district van Taipei combineert woon-, winkel- en recreatieruimtes met hoogbouw en traditionele laagbouw. Er zijn onder meer een bibliotheek, een gemeentelijk ziekenhuis, een traditionele markt en scholen voor basis- en voortgezet onderwijs. Toenemende bebouwingsdichtheid en verkeersopstoppingen vormen uitdagingen voor de leefbaarheid en luchtkwaliteit.",
+      "context": "De lokale strategische verkenning van Taipei beschrijft programma's voor de verkeersomgeving in buurten en schoolroutes die de ruimte voor voetgangers moeten verbeteren en conflicten met voertuigen moeten verminderen. Het NTU-team onderzoekt de dagelijkse mobiliteit in Ruian met Taipei Municipal Da’an Junior High School en bekijkt hoe culturele context, instellingen en dagelijkse praktijken de mobiliteit van kinderen vormgeven.",
+      "findingsText": "De SWOT-analyse van het consortium uit juni 2026 benoemt de onderwijs- en institutionele basis, stedelijke dichtheid en het deelfietssysteem als sterke punten. Ook noemt zij autogerichte omstandigheden en bescherming of inmenging door gezinnen als uitdagingen. Deze beoordeling diende ter voorbereiding op het gezamenlijk in kaart brengen en stelt geen resultaten vast van routekaarten door kinderen.",
+      "outputsText": "De geplande co-creatie gebruikt bevindingen uit eerdere onderzoeksfasen om met kinderen, ouders en leerkrachten mobiliteitsvoorstellen te ontwikkelen. Het werkplan van oktober 2026 omvat een professionele haalbaarheidsbeoordeling en gezamenlijke prioritering; de culturele vergelijking zal inzichten uit de vier casestudies vergelijken."
+    }
+  },
+  "results": {
+    "title": "Verwachte projectresultaten",
+    "subtitle": "Gepland onderzoek, buurtactiviteiten en praktische hulpmiddelen voor veiligere actieve mobiliteit.",
+    "academic": {
+      "label": "Onderzoek",
+      "title": "Onderzoek en vergelijkende kennis",
+      "text": "Onderzoek met gemeenschappen bouwt een kennisbasis op over sociaal-culturele en ruimtelijke factoren die de mobiliteit van kinderen, objectieve veiligheid en veiligheidsbeleving beïnvloeden.",
+      "items": [
+        "Basisgegevens en verkennende casestudierapporten die de context van elke stad weerspiegelen.",
+        "Mentale kaarten en gezamenlijke kaarten met kinderen, gezinnen en buurtgemeenschappen.",
+        "Een systematisch literatuuronderzoek, een uitgewerkte co-creatiemethodologie en een kader voor vergelijkende culturele analyse van kinderveiligheid.",
+        "Minstens zes geplande inzendingen bij wetenschappelijke tijdschriften en presentaties op nationale en internationale conferenties."
+      ]
+    },
+    "community": {
+      "label": "Betrokkenheid van de gemeenschap",
+      "title": "Gemeenschappen en besluitvormers verbinden",
+      "text": "De betrokkenheid van gemeenschappen staat centraal. Geplande activiteiten verbinden ouders, scholen, buurtgemeenschappen en gemeentelijke instanties.",
+      "items": [
+        "Lokale tentoonstellingen die onderzoek delen met gemeenschappen.",
+        "Buurtactiviteiten die lokale ervaringen in het gesprek betrekken.",
+        "Rondetafelgesprekken die bewoners, onderwijspartijen en gemeentelijke instanties verbinden."
+      ]
+    },
+    "guidelines": {
+      "label": "Hulpmiddelen en richtlijnen",
+      "title": "Praktische middelen om toe te passen en te hergebruiken",
+      "text": "Het project vertaalt de opgedane kennis naar hulpmiddelen voor lokale overheden, planners, scholen en mobiliteitsvoorvechters.",
+      "items": [
+        "Stedenbouwkundige richtlijnen voor veiligere, kindvriendelijkere omgevingen.",
+        "Een verzameling goede voorbeelden en onderwijspakketten voor lessen, workshops en buurtcampagnes.",
+        "Toolkits en beleidsdocumenten zijn gepland in het Nederlands, Lets, Chinees, Catalaans, Spaans en Engels."
+      ]
+    },
+    "policy": {
+      "label": "Beleid",
+      "title": "Gemeentelijke mobiliteitsplanning ondersteunen",
+      "text": "Overdraagbare kaders en beleidsinstrumenten helpen gemeenten om de zeggenschap en ervaringen van kinderen mee te nemen in stedelijke en mobiliteitsplanning.",
+      "items": [
+        "Beleidsadvies op basis van onderzoek met gemeenschappen.",
+        "Methoden om kinderen, gezinnen en buurtgemeenschappen te betrekken bij straatherinrichting en maatregelen in schoolzones.",
+        "Planningsbenaderingen die fysieke veiligheid én de veiligheidsbeleving van kinderen en gezinnen meewegen."
+      ]
+    }
+  },
+  "partners": {
+    "title": "Onze partners",
+    "subtitle": "Een multidisciplinair consortium dat samenwerkt aan veiligere straten"
+  },
+  "news": {
+    "title": "Nieuws en evenementen",
+    "subtitle": "Blijf op de hoogte van SafePathways",
+    "filterAll": "Alles",
+    "filterNews": "Nieuws",
+    "filterEvents": "Evenementen",
+    "filterPublications": "Publicaties",
+    "readMore": "Lees meer →",
+    "backToNews": "Terug naar nieuws",
+    "allNews": "Alle nieuws en evenementen",
+    "readTime_one": "{{count}} min leestijd",
+    "readTime_other": "{{count}} min leestijd",
+    "type": {
+      "news": "Nieuws",
+      "event": "Evenement",
+      "publication": "Publicatie"
+    },
+    "downloads": "Bestanden en publicaties",
+    "downloadsHint": "Ondersteunende documenten en bronnen bij dit artikel.",
+    "downloadFile": "Bestand downloaden",
+    "openFile": "Bestand openen in een nieuw tabblad",
+    "openImage": "Afbeelding openen in een nieuw tabblad: {{description}}",
+    "imageUnavailable": "Afbeelding niet beschikbaar",
+    "moreUpdates": "Meer van SafePathways",
+    "exploreCity": "Ontdek {{city}}",
+    "notFound": "Artikel niet gevonden",
+    "notFoundText": "Dit artikel is mogelijk verplaatst. Bekijk ons laatste nieuws, evenementen en publicaties."
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "subtitle": "Neem contact op met het SafePathways-team",
+    "formName": "Uw naam",
+    "formEmail": "E-mailadres",
+    "formCity": "Betrokken stad (optioneel)",
+    "formMessage": "Uw bericht",
+    "formSubmit": "Bericht versturen",
+    "formSubmitting": "Bericht wordt verstuurd...",
+    "formSuccess": "Bedankt voor uw bericht! Het is succesvol bezorgd bij de projectleiders van SafePathways.",
+    "formSendAnother": "Nog een bericht versturen",
+    "formError": "We konden uw bericht niet automatisch bezorgen. Probeer het opnieuw of verstuur het rechtstreeks via uw e-mailprogramma.",
+    "formSendDirect": "Via e-mailprogramma versturen",
+    "formTryAgain": "Opnieuw proberen",
+    "copyEmail": "E-mailadres kopiëren",
+    "emailCopied": "Gekopieerd naar het klembord!",
+    "infoTitle": "Andere contactmogelijkheden",
+    "emailLabel": "E-mailadres van de projectleiders",
+    "socialLabel": "Volg ons"
+  },
+  "footer": {
+    "tagline": "Straten veiliger maken voor kinderen in Europa en Azië.",
+    "navigation": "Navigatie",
+    "getInTouch": "Neem contact op",
+    "fundingText": "SafePathways wordt gefinancierd door het programma Driving Urban Transitions, medegefinancierd door de Europese Commissie onder subsidieovereenkomst F-DUT-2024-0052, en door de onderzoeksfinancieringsorganisaties van de partnerlanden. De geuite standpunten en meningen zijn uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijk die van de Europese Unie. Noch de Europese Unie, noch de subsidieverlenende instantie kan hiervoor verantwoordelijk worden gehouden.",
+    "privacy": "Privacybeleid",
+    "cookies": "Cookiebeleid",
+    "accessibility": "Toegankelijkheid",
+    "copyright": "© {{year}} SafePathways-consortium. Alle rechten voorbehouden."
+  },
+  "cookie": {
+    "message": "We gebruiken alleen noodzakelijke cookies om deze website te laten werken. Er worden geen tracking- of advertentiecookies gebruikt.",
+    "accept": "Accepteren",
+    "learnMore": "Meer informatie"
+  },
+  "common": {
+    "loading": "Laden…",
+    "error": "Er is iets misgegaan. Probeer het opnieuw.",
+    "backToTop": "Terug naar boven"
+  },
+  "audiences": {
+    "title": "Voor wie is het project?",
+    "subtitle": "Hulpmiddelen voor de mensen die de dagelijkse mobiliteit van kinderen vormgeven.",
+    "education": {
+      "title": "Scholen en gemeenschappen",
+      "text": "Leerkrachten, ouderverenigingen en mobiliteitsvoorvechters kunnen onderwijsmaterialen en bronnen in de lokale taal gebruiken in lessen, workshops en campagnes voor veiligere schoolstraten."
+    },
+    "research": {
+      "title": "Onderzoekers",
+      "text": "Onderzoekers in de volksgezondheid, stadswetenschappers en geografen kunnen voortbouwen op de bevindingen in vergelijkend onderzoek en universitair onderwijs over kindvriendelijke omgevingen."
+    },
+    "practice": {
+      "title": "Planners en ontwerpers",
+      "text": "Stedenbouwkundigen, architecten en verkeerskundigen krijgen methoden om de perspectieven van kinderen en gezinnen te betrekken bij straatherinrichting en maatregelen in schoolzones."
+    },
+    "municipalities": {
+      "title": "Gemeenten",
+      "text": "Beleidsmedewerkers en vervoersplanners kunnen de projectkaders gebruiken om de zeggenschap en veiligheid van kinderen op te nemen in mobiliteitsplanning en straatherinrichting."
+    }
+  },
+  "ui": {
+    "skip": "Naar hoofdinhoud",
+    "mainNav": "Hoofdnavigatie",
+    "mobileNav": "Mobiele navigatie",
+    "home": "SafePathways startpagina",
+    "closeNav": "Navigatiemenu sluiten",
+    "openNav": "Navigatiemenu openen",
+    "follow": "Volg ons op {{platform}}",
+    "euEmblem": "Embleem van de Europese Unie",
+    "consent": "Cookietoestemming",
+    "visit": "Website bezoeken",
+    "visitLabel": "Bezoek de website van {{name}} (opent in een nieuw tabblad)",
+    "explore": "Casestudie bekijken",
+    "exploreLabel": "Bekijk de casestudie van {{city}}, {{country}}",
+    "cityImage": "{{city}}, {{country}} - SafePathways-casestudiebuurt {{neighbourhood}}",
+    "cityNotFound": "Stad niet gevonden",
+    "researcher": "Onderzoeker {{number}}",
+    "coordinator": "Lokale coördinator",
+    "typeFilter": "Filter op type",
+    "cityFilter": "Filter op stad",
+    "noItems": "Geen resultaten voor uw filters. Pas uw selectie aan.",
+    "selectCity": "Selecteer een stad",
+    "other": "Anders",
+    "nameRequired": "Vul uw naam in",
+    "emailRequired": "Vul uw e-mailadres in",
+    "emailInvalid": "Vul een geldig e-mailadres in",
+    "messageRequired": "Vul een bericht in",
+    "connectionError": "De verbinding is geblokkeerd. Verstuur uw bericht rechtstreeks via onderstaande e-mailoptie.",
+    "sent": "Bericht verstuurd!",
+    "form": "Contactformulier",
+    "honeypot": "Vul dit veld niet in",
+    "sendEmail": "E-mail versturen",
+    "privacyFirst": "Privacy voorop",
+    "privacyNote": "We nemen privacy serieus, vooral die van kinderen. Op deze website worden geen persoonsgegevens van kinderen gepubliceerd.",
+    "schoolYear": "Schooljaar 2026-2027",
+    "plannedFrom": "Gepland vanaf december 2026",
+    "projectPlan": "Projectplan 2026-2028",
+    "contentSections": "Inhoudssecties",
+    "hubs": "Onderzoeksgebieden",
+    "allLocations": "Europa en Oost-Azië (4 locaties)",
+    "europeLocations": "Europees onderzoeksgebied (Riga, Rotterdam, Barcelona)",
+    "asiaLocations": "Oost-Aziatisch onderzoeksgebied (Taipei, Taiwan)",
+    "allHubs": "Alle gebieden",
+    "europeCount": "Europa (3)",
+    "asiaCount": "Oost-Azië (1)",
+    "europeHub": "Europees onderzoeksgebied",
+    "asiaHub": "Oost-Aziatisch onderzoeksgebied",
+    "threeLocations": "3 locaties",
+    "oneLocation": "1 locatie",
+    "europeFull": "Europees onderzoeksgebied - alle 3 buurten",
+    "asiaFull": "Oost-Aziatisch onderzoeksgebied - Taipei, Taiwan",
+    "locations": "Locaties:",
+    "backHome": "Terug naar de startpagina",
+    "sections": "Secties van {{title}}",
+    "details": "Details van {{title}}",
+    "related": "Gerelateerde informatie",
+    "readPrivacy": "Lees ons privacybeleid",
+    "readCookies": "Lees ons cookiebeleid",
+    "cookieDetails": "Meer weten over cookies?",
+    "carousel": "carrousel",
+    "slide": "dia",
+    "taipeiRegion": "Taipei (Taiwan) en omgeving",
+    "ruianRegion": "Ruian, Da’an-district, Taipei (Taiwan) en Oost-Azië",
+    "eastAsia": "Oost-Azië",
+    "inquiry": "Websitevraag",
+    "unspecified": "Niet opgegeven",
+    "mapAttribution": "Natural Earth · Geografisch nauwkeurig",
+    "logo": "Logo van {{name}}"
+  },
+  "seo": {
+    "about": "SafePathways combineert ruimtelijke analyse en participatief onderzoek om de actieve en zelfstandige mobiliteit van kinderen in 15-minutenbuurten in Europa en Azië te ondersteunen.",
+    "cities": "Ontdek vier buurten in Europa en Azië waar SafePathways de actieve mobiliteit van kinderen onderzoekt: Riga, Rotterdam, Barcelona en Taipei.",
+    "partners": "Maak kennis met het SafePathways-consortium: universiteiten, gemeenten en organisaties die samenwerken aan veilige actieve mobiliteit voor kinderen.",
+    "news": "Het laatste nieuws, evenementen en publicaties van SafePathways over veilige actieve mobiliteit van kinderen.",
+    "contact": "Neem contact op met het SafePathways-team over onderzoek naar veilige actieve mobiliteit van kinderen."
+  },
+  "policy": {
+    "privacyDescription": "SafePathways privacybeleid - Hoe we uw gegevens verwerken en de privacy van kinderen beschermen.",
+    "privacyIntro": "SafePathways zet zich in voor de privacy van alle websitebezoekers en projectdeelnemers, met bijzondere aandacht voor de privacy en veiligheid van kinderen.",
+    "dataTitle": "Gegevens die we verzamelen",
+    "dataText": "Deze website gebruikt alleen cookies die nodig zijn voor de basisfuncties. We gebruiken geen trackingcookies, analyses of advertentietechnologie. Als u een contactformulier verstuurt, verzamelen we alleen de informatie die u opgeeft (naam, e-mail, bericht) om uw vraag te beantwoorden.",
+    "childrenTitle": "Privacy van kinderen",
+    "childrenText": "Op deze website worden geen persoonsgegevens, foto’s of identificerende gegevens gepubliceerd van kinderen die deelnemen aan SafePathways-onderzoek. Al het onderzoek met kinderen volgt strikte ethische richtlijnen, goedgekeurd door de relevante ethische commissies in elk partnerland.",
+    "rightsTitle": "Uw rechten",
+    "rightsText": "Op grond van de Algemene verordening gegevensbescherming (AVG) heeft u het recht op inzage, correctie of verwijdering van uw persoonsgegevens die we bewaren. Neem hiervoor contact met ons op via",
+    "privacyContact": "Neem voor vragen over dit privacybeleid contact op met de functionaris voor gegevensbescherming van SafePathways via",
+    "privacyEmail": "E-mail over privacy",
+    "cookiesDescription": "SafePathways cookiebeleid - Alleen noodzakelijke cookies, geen tracking- of advertentiecookies.",
+    "cookiesIntro": "Deze website gebruikt uitsluitend cookies die strikt noodzakelijk zijn voor een goede werking.",
+    "cookiesAbout": "Wat zijn cookies?",
+    "cookiesText": "Cookies zijn kleine tekstbestanden die op uw apparaat worden opgeslagen wanneer u een website bezoekt. Ze helpen de website uw voorkeuren te onthouden en basisfuncties te bieden.",
+    "cookiesUsed": "Cookies die we gebruiken",
+    "cookiesCaption": "Cookies op deze website, hun doel en bewaartermijn",
+    "cookie": "Cookie",
+    "purpose": "Doel",
+    "duration": "Bewaartermijn",
+    "consentPurpose": "Onthoudt uw cookievoorkeur",
+    "languagePurpose": "Onthoudt uw taalvoorkeur",
+    "persistent": "Blijvend",
+    "noTracking": "Geen tracking",
+    "noTrackingText": "We gebruiken geen analyse-, tracking- of advertentiecookies. Uw surfgedrag wordt niet gevolgd of gedeeld met derden.",
+    "accessibilityTitle": "Toegankelijkheidsverklaring",
+    "accessibilityDescription": "SafePathways toegankelijkheidsverklaring - Onze inzet voor een website die iedereen kan gebruiken.",
+    "accessibilityIntro": "SafePathways zet zich in voor digitale toegankelijkheid voor alle gebruikers, ook mensen met een beperking. We verbeteren de gebruikservaring voortdurend en passen relevante toegankelijkheidsnormen toe.",
+    "standards": "Normen",
+    "standardsText": "Deze website streeft naar naleving van de Web Content Accessibility Guidelines (WCAG) 2.1 op niveau AA. Deze richtlijnen leggen uit hoe webinhoud toegankelijker kan worden voor mensen met uiteenlopende beperkingen.",
+    "practices": "Wat we doen",
+    "semantic": "Semantische HTML gebruiken voor een goede structuur en navigatie",
+    "alternatives": "Tekstalternatieven bieden voor alle niet-tekstuele inhoud",
+    "contrast": "Voldoende kleurcontrast bieden voor leesbaarheid",
+    "keyboard": "Toetsenbordnavigatie op de hele website ondersteunen",
+    "focus": "Zichtbare focusindicatoren bieden voor interactieve elementen",
+    "motion": "De instelling prefers-reduced-motion respecteren",
+    "aria": "ARIA-attributen gebruiken waar HTML-semantiek niet volstaat",
+    "feedback": "Feedback",
+    "feedbackText": "Laat het ons weten als u toegankelijkheidsproblemen op deze website tegenkomt via",
+    "feedbackAfter": "We doen ons best om het probleem snel op te lossen.",
+    "report": "Toegankelijkheidsprobleem melden"
+  },
+  "partnerContent": {
+    "rtu": {
+      "country": "Letland",
+      "role": "Consortiumcoördinator; leidt projectmanagement, kennisverspreiding en de Knowledge Hub"
+    },
+    "tud": {
+      "country": "Nederland",
+      "role": "Leidt het gezamenlijk in kaart brengen en de Rotterdamse casestudie; leidt co-creatie mede"
+    },
+    "url": {
+      "country": "Spanje",
+      "role": "Leidt concepten en beleid en de casestudie in Barcelona; leidt co-creatie mede"
+    },
+    "ntu": {
+      "country": "Taiwan",
+      "role": "Leidt de culturele vergelijking en de casestudie in Taipei"
+    },
+    "rlg": {
+      "country": "Letland",
+      "role": "Samenwerkingspartner voor de casestudie in Riga en gemeentelijke planning"
+    },
+    "rdm": {
+      "country": "Nederland",
+      "role": "Samenwerkingspartner voor de casestudie in Lombardijen en lokale mobiliteitsplanning"
+    },
+    "bcn": {
+      "country": "Spanje",
+      "role": "Samenwerkingspartner die via Foment de Ciutat activiteiten voor de casestudie in Barcelona ondersteunt"
+    },
+    "daan": {
+      "country": "Taiwan",
+      "role": "Samenwerkingspartner voor schoolonderzoek in Ruian, Taipei"
+    }
+  },
+  "newsContent": {
+    "project-kickoff": {
+      "title": "Online startbijeenkomst SafePathways: doelen en partnerrollen",
+      "excerpt": "Tijdens de online startbijeenkomst op 21 januari 2026 werden de projectdoelen, vier onderzoeksbuurten, partnerrollen en werkpakketten toegelicht.",
+      "content": "Op 21 januari 2026 vond een online startbijeenkomst van het SafePathways-consortium plaats. De vergaderstukken introduceerden de focus op fysieke en sociale omstandigheden die de dagelijkse mobiliteit van kinderen in Riga, Rotterdam, Barcelona en Taipei vormgeven.\n\nDe agenda behandelde de partnerrollen, zeven werkpakketten, de onderzoeksaanpak en plannen voor bijeenkomsten en activiteiten in 2026. Riga Technical University coördineert het consortium; TU Delft leidt het gezamenlijk in kaart brengen, Universitat Ramon Llull leidt concepten en beleid en National Taiwan University leidt de culturele vergelijking.\n\nDe projectaanpak combineert literatuur- en beleidsonderzoek, gezamenlijk in kaart brengen en co-creatie met kinderen, ouders en leerkrachten. De startdocumenten beschrijven ontwerprichtlijnen en beleidsaanbevelingen als beoogde resultaten."
+    },
+    "riga-comapping-begins": {
+      "title": "Kinderen brengen dagelijkse routes in kaart tijdens workshop in Riga",
+      "excerpt": "Tijdens een workshop op de V. Zālītis-basisschool werden mentale kaarten en groepskaarten gebruikt om schoolroutes en prettige en onprettige plekken te verkennen.",
+      "content": "Op 2 oktober 2026 organiseerde het team in Riga een workshop op de V. Zālītis-basisschool om samen routes in kaart te brengen. Kinderen markeerden hun woonbuurten op een stadskaart en tekenden individuele mentale kaarten van hun route en vervoerswijze naar school.\n\nIn vijf groepen markeerden ze prettige en onprettige plekken op kaarten van een gebied van 800 meter rond de school. Daarna presenteerden ze hun kaarten kort aan klasgenoten. Ook de individuele mentale kaarten werden samen tentoongesteld.\n\nDe workshopreflectie vermeldt dat de meeste kinderen niet in de Centrumwijk woonden en sommigen buiten Riga. Sommige gemarkeerde plekken lagen buiten het gebied van 800 meter op de kaarten.\n\nDe WP3-aanpak gebruikt routes en ervaringen van kinderen als basis voor gezamenlijke interpretatie en het stellen van veranderprioriteiten."
+    },
+    "taipei-study-visit": {
+      "title": "Consortiumbijeenkomst in Taipei en programma studietour Ruian",
+      "excerpt": "Het programma van oktober 2026 voorzag in consortiumworkshops bij NTU, een wandel- en fietstocht in Ruian en een openbaar seminar op Da’an Junior High School.",
+      "content": "De agenda voor de consortiumbijeenkomst in Taipei plande activiteiten van 18 tot en met 24 oktober, inclusief aankomst- en vertrekdagen. Werksessies waren gepland bij het Graduate Institute of Building and Planning van National Taiwan University op 19 en 20 oktober.\n\nHet programma omvatte updates over concepten en beleid, benchmarking, het gezamenlijk in kaart brengen in de vier casestudies, co-creatie en culturele vergelijking. Ook stond een gezamenlijk methodologisch experiment voor WP5 gepland.\n\nVoor 21 oktober voorzag de agenda in een wandel- en fietstocht in Ruian, inclusief observatie van het uitgaan van de school, gevolgd door een openbaar seminar op Taipei Municipal Da’an Junior High School. Het seminarprogramma omvatte stedelijke perspectieven en bijdragen van Taiwanese verkeersveiligheidsorganisaties.\n\nDe agenda vermeldt geplande activiteiten en rapporteert geen deelnemersaantallen of bezoekresultaten."
+    },
+    "rotterdam-play-streets": {
+      "title": "Rotterdamse schoolstraatproeven: lessen voor schoolomgevingen",
+      "excerpt": "De presentatie over Rotterdam beschrijft gemeentelijke schoolstraatproeven uit 2024, met gemengde resultaten en lessen over lokale omstandigheden en verkeersverplaatsing.",
+      "content": "De presentatie over het Rotterdamse stadsperspectief voor de consortiumbijeenkomst in Taipei beschrijft schoolstraatproeven bij drie basisscholen in 2024. Tijdelijke beperkingen voor motorvoertuigen tijdens het brengen en halen moesten de ervaren verkeersveiligheid verbeteren en zelfstandig lopen en fietsen ondersteunen.\n\nDe presentatie rapporteert gemengde resultaten: twee schoolstraten werden ingevoerd, terwijl één werd stopgezet wegens onvoldoende lokaal draagvlak. Straatindeling, steun uit de buurt en blijvende betrokkenheid van de school worden als belangrijke voorwaarden genoemd.\n\nUitvoeringsproblemen waren onder meer verkeersverplaatsing naar omliggende straten, wisselende naleving en beperkte gedragsverandering. De presentatie beschrijft schoolstraten als een laatste middel wanneer andere infrastructurele en gedragsmaatregelen onvoldoende effect hebben.\n\nDit zijn gemeentelijke proefervaringen als context voor SafePathways-onderzoek, geen SafePathways-proef in Lombardijen."
+    },
+    "barcelona-superblock-children": {
+      "title": "Kinderstemmen geven vorm aan het volgende superblok van Barcelona",
+      "excerpt": "Jonge bewoners van Eixample droegen ontwerpen bij voor kindvriendelijke aanpassingen aan het groeiende superblokkenprogramma van Barcelona.",
+      "content": "Kinderen uit La Dreta de l’Eixample hebben via SafePathways-co-creatieworkshops actief bijgedragen aan de volgende fase van het superblokkenprogramma van Barcelona. Meer dan 40 kinderen van 7 tot 15 jaar namen deel aan ontwerpworkshops en stelden aanpassingen voor die specifiek op hun behoeften zijn gericht.\n\nBelangrijke voorstellen zijn kleine speelplekken op de afgeschuinde hoeken van Eixample-bouwblokken, zintuiglijke paden met verschillende bestrating tussen scholen en parken, en een netwerk van als veilige haven gemarkeerde winkels waar kinderen zo nodig hulp kunnen vragen.\n\nDe gemeente Barcelona heeft veel belangstelling getoond om deze kindgerichte voorstellen mee te nemen in toekomstige superblokken, vanuit de erkenning dat kinderperspectieven unieke inzichten bieden voor de stedenbouw."
+    },
+    "academic-conference-presentation": {
+      "title": "SafePathways presenteert op Europese mobiliteitsconferentie",
+      "excerpt": "Het onderzoeksteam presenteerde voorlopige vergelijkende bevindingen op de Europese conferentie over duurzame stedelijke mobiliteit in Brussel.",
+      "content": "SafePathways-onderzoekers presenteerden voorlopige bevindingen uit het eerste projectjaar op de European Conference on Sustainable Urban Mobility (ECSUM) in Brussel. De presentatie “Vertrouwen, ontwerp en actieve mobiliteit van kinderen: een intercultureel perspectief” trok veel belangstelling van wetenschappers, professionals en beleidsmakers.\n\nDe presentatie belichtte vroege bevindingen uit het gezamenlijk in kaart brengen in alle vier de steden, met aandacht voor het verschil tussen fysieke infrastructuurbenaderingen in Europa en modellen van sociaal vertrouwen in Taiwan. Belangrijke inzichten waren het belang van bekende gezichten langs schoolroutes, de rol van tussenruimtes (binnenplaatsen, steegjes, speelstraten) in de mobiliteit van kinderen en de mogelijkheden om fysieke en sociale maatregelen te combineren.\n\nEen werkdocument op basis van de presentatie wordt begin 2027 verwacht."
+    }
+  }
+}

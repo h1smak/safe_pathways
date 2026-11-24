@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import PartnerLogo from './PartnerLogo';
 import { partners } from '../content/partners';
 
@@ -6,6 +7,7 @@ interface PartnerCarouselProps {
 }
 
 export default function PartnerCarousel({ className = '' }: PartnerCarouselProps) {
+  const { t } = useTranslation();
   // Duplicated set per track ensures seamless infinite loop on any screen resolution
   const items = [...partners, ...partners];
 
@@ -22,8 +24,8 @@ export default function PartnerCarousel({ className = '' }: PartnerCarouselProps
           rel="noopener noreferrer"
           tabIndex={ariaHidden ? -1 : 0}
           className="group/card flex flex-col items-center shrink-0 transition-all duration-300 hover:-translate-y-1 outline-none focus:outline-none focus:ring-0 active:outline-none focus-visible:outline-none select-none rounded-2xl no-underline"
-          title={`${partner.name} (${partner.country})`}
-          aria-label={`Visit ${partner.name} website (opens in new tab)`}
+          title={`${partner.name} (${t(`partnerContent.${partner.id}.country`)})`}
+          aria-label={t('ui.visitLabel', { name: partner.name })}
         >
           <PartnerLogo
             partner={partner}
@@ -35,7 +37,7 @@ export default function PartnerCarousel({ className = '' }: PartnerCarouselProps
               {partner.name}
             </span>
             <span className="block text-[11px] sm:text-xs text-primary font-semibold mt-0.5">
-              {partner.country}
+              {t(`partnerContent.${partner.id}.country`)}
             </span>
           </div>
         </a>

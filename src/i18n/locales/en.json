@@ -9,7 +9,7 @@
   },
   "home": {
     "heroTitle": "Safe Pathways for \nEvery Child",
-    "heroSubtitle": "Supporting children’s everyday walking, cycling, and independent mobility through research with families, communities, and cities across Europe and Asia.",
+    "heroSubtitle": "Cross-cultural insights and co-designed concepts for safe everyday mobility of schoolchildren in European and East Asian cities",
     "heroCta": "Explore our cities",
     "heroCtaSecondary": "Learn more",
     "citiesTitle": "Our Cities",
@@ -242,6 +242,191 @@
     "municipalities": {
       "title": "Municipal Governments",
       "text": "Policy officers and transport planners will be able to use the project’s frameworks to include children’s agency and safety in mobility planning and street revisions."
+    }
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation",
+    "home": "SafePathways home",
+    "closeNav": "Close navigation menu",
+    "openNav": "Open navigation menu",
+    "follow": "Follow us on {{platform}}",
+    "euEmblem": "European Union emblem",
+    "consent": "Cookie consent",
+    "visit": "Visit website",
+    "visitLabel": "Visit {{name}} website (opens in new tab)",
+    "explore": "Explore case study",
+    "exploreLabel": "Explore {{city}}, {{country}} case study",
+    "cityImage": "{{city}}, {{country}} - SafePathways case study neighbourhood {{neighbourhood}}",
+    "cityNotFound": "City not found",
+    "researcher": "Researcher {{number}}",
+    "coordinator": "Local Coordinator",
+    "typeFilter": "Filter by type",
+    "cityFilter": "Filter by city",
+    "noItems": "No items match your filters. Try adjusting your selection.",
+    "selectCity": "Select a city",
+    "other": "Other",
+    "nameRequired": "Please enter your name",
+    "emailRequired": "Please enter your email",
+    "emailInvalid": "Please enter a valid email address",
+    "messageRequired": "Please enter a message",
+    "connectionError": "The connection was blocked. Please send your message directly via email below.",
+    "sent": "Message Sent!",
+    "form": "Contact form",
+    "honeypot": "Do not fill this field",
+    "sendEmail": "Send email",
+    "privacyFirst": "Privacy First",
+    "privacyNote": "We take privacy seriously, especially when it comes to children. No personal data of children is published on this website.",
+    "schoolYear": "2026-2027 school year",
+    "plannedFrom": "Planned from Dec 2026",
+    "projectPlan": "2026-2028 project plan",
+    "contentSections": "Content sections",
+    "hubs": "Focused Study Hubs",
+    "allLocations": "Europe & East Asia (4 Locations)",
+    "europeLocations": "Europe Hub (Riga, Rotterdam, Barcelona)",
+    "asiaLocations": "East Asia Hub (Taipei, Taiwan)",
+    "allHubs": "All Hubs",
+    "europeCount": "Europe (3)",
+    "asiaCount": "East Asia (1)",
+    "europeHub": "Europe Hub",
+    "asiaHub": "East Asia Hub",
+    "threeLocations": "3 Locations",
+    "oneLocation": "1 Location",
+    "europeFull": "Europe Hub - All 3 Neighbourhood Locations",
+    "asiaFull": "East Asia Hub - Taipei, Taiwan",
+    "locations": "Locations:",
+    "backHome": "Back to home",
+    "sections": "{{title}} sections",
+    "details": "{{title}} details",
+    "related": "Related information",
+    "readPrivacy": "Read our Privacy Policy",
+    "readCookies": "Read our Cookie Policy",
+    "cookieDetails": "Looking for cookie details?",
+    "carousel": "carousel",
+    "slide": "slide",
+    "taipeiRegion": "Taipei (Taiwan) & Surrounding Region",
+    "ruianRegion": "Ruian Subdistrict, Daan District, Taipei (Taiwan) & East Asian Region",
+    "eastAsia": "East Asia",
+    "inquiry": "Website inquiry",
+    "unspecified": "Not specified",
+    "mapAttribution": "Natural Earth · Geographically Accurate",
+    "logo": "{{name}} logo"
+  },
+  "seo": {
+    "about": "SafePathways combines spatial analysis and participatory research to support children’s active and independent mobility in 15-minute neighbourhoods across Europe and Asia.",
+    "cities": "Explore four neighbourhoods across Europe and Asia where SafePathways studies children's active mobility: Riga, Rotterdam, Barcelona, and Taipei.",
+    "partners": "Meet the SafePathways consortium: universities, municipalities, and organisations working together for children's safe active mobility.",
+    "news": "Latest news, events, and publications from the SafePathways project on children's safe active mobility.",
+    "contact": "Get in touch with the SafePathways team. We'd love to hear from you about children's safe active mobility research."
+  },
+  "policy": {
+    "privacyDescription": "SafePathways Privacy Policy - How we handle your data and protect children's privacy.",
+    "privacyIntro": "SafePathways is committed to protecting the privacy of all website visitors and project participants, with particular attention to the privacy and safety of children.",
+    "dataTitle": "Data We Collect",
+    "dataText": "This website uses only essential cookies required for basic functionality. We do not use tracking cookies, analytics, or advertising technologies. When you submit a contact form, we collect only the information you provide (name, email, message) and use it solely to respond to your enquiry.",
+    "childrenTitle": "Children's Privacy",
+    "childrenText": "No personal data, photographs, or identifying information about children who participate in SafePathways research activities is published on this website. All research involving children follows strict ethical guidelines approved by the relevant ethics committees in each partner country.",
+    "rightsTitle": "Your Rights",
+    "rightsText": "Under the General Data Protection Regulation (GDPR), you have the right to access, correct, or delete any personal data we hold about you. To exercise these rights, please contact us at",
+    "privacyContact": "For questions about this privacy policy, please contact the SafePathways Data Protection Officer at",
+    "privacyEmail": "Email about privacy",
+    "cookiesDescription": "SafePathways Cookie Policy - We use only essential cookies. No tracking or advertising cookies.",
+    "cookiesIntro": "This website uses only essential cookies that are strictly necessary for the website to function properly.",
+    "cookiesAbout": "What Are Cookies?",
+    "cookiesText": "Cookies are small text files stored on your device when you visit a website. They help the website remember your preferences and provide basic functionality.",
+    "cookiesUsed": "Cookies We Use",
+    "cookiesCaption": "Cookies used by this website, their purpose, and duration",
+    "cookie": "Cookie",
+    "purpose": "Purpose",
+    "duration": "Duration",
+    "consentPurpose": "Remembers your cookie consent preference",
+    "languagePurpose": "Remembers your language preference",
+    "persistent": "Persistent",
+    "noTracking": "No Tracking",
+    "noTrackingText": "We do not use any analytics, tracking, or advertising cookies. Your browsing behaviour is not monitored or shared with third parties.",
+    "accessibilityTitle": "Accessibility Statement",
+    "accessibilityDescription": "SafePathways accessibility statement - Our commitment to making this website usable by everyone.",
+    "accessibilityIntro": "SafePathways is committed to ensuring digital accessibility for all users, including people with disabilities. We continually improve the user experience and apply the relevant accessibility standards.",
+    "standards": "Standards",
+    "standardsText": "This website aims to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA. These guidelines explain how to make web content more accessible to people with a wide range of disabilities.",
+    "practices": "What We Do",
+    "semantic": "Use semantic HTML to ensure proper structure and navigation",
+    "alternatives": "Provide text alternatives for all non-text content",
+    "contrast": "Ensure sufficient colour contrast for readability",
+    "keyboard": "Support keyboard navigation throughout the site",
+    "focus": "Provide visible focus indicators for interactive elements",
+    "motion": "Respect the prefers-reduced-motion setting",
+    "aria": "Use ARIA attributes where native HTML semantics are insufficient",
+    "feedback": "Feedback",
+    "feedbackText": "If you encounter any accessibility barriers on this website, please let us know at",
+    "feedbackAfter": "We will do our best to address the issue promptly.",
+    "report": "Report an accessibility issue"
+  },
+  "partnerContent": {
+    "rtu": {
+      "country": "Latvia",
+      "role": "Consortium coordinator; leads project management, dissemination, and the Knowledge Hub"
+    },
+    "tud": {
+      "country": "Netherlands",
+      "role": "Leads co-mapping and the Rotterdam case study; co-leads co-creation"
+    },
+    "url": {
+      "country": "Spain",
+      "role": "Leads concepts and policies and the Barcelona case study; co-leads co-creation"
+    },
+    "ntu": {
+      "country": "Taiwan",
+      "role": "Leads cross-cultural analysis and the Taipei case study"
+    },
+    "rlg": {
+      "country": "Latvia",
+      "role": "Cooperation partner for the Riga case study and municipal planning"
+    },
+    "rdm": {
+      "country": "Netherlands",
+      "role": "Cooperation partner for the Lombardijen case study and local mobility planning"
+    },
+    "bcn": {
+      "country": "Spain",
+      "role": "Cooperation partner supporting Barcelona case study activities through Foment de Ciutat"
+    },
+    "daan": {
+      "country": "Taiwan",
+      "role": "Cooperation partner for school-based research in Ruian, Taipei"
+    }
+  },
+  "newsContent": {
+    "project-kickoff": {
+      "title": "SafePathways Online Kick-off: Objectives and Partner Roles",
+      "excerpt": "The online kick-off on 21 January 2026 introduced the project objectives, four case study neighbourhoods, partner roles, and work packages.",
+      "content": "An online SafePathways consortium kick-off took place on 21 January 2026. The meeting materials introduced the project’s focus on the physical and social conditions shaping children’s everyday mobility in Riga, Rotterdam, Barcelona, and Taipei.\n\nThe agenda covered partner roles, the seven work packages, the research approach, and plans for meetings and activities in 2026. Riga Technical University coordinates the consortium; TU Delft leads co-mapping, Universitat Ramon Llull leads concepts and policies, and National Taiwan University leads cross-cultural analysis.\n\nThe project approach combines literature and policy review, co-mapping, and co-creation with children, parents, and teachers. The kick-off materials describe design guidelines and policy recommendations as intended outputs."
+    },
+    "riga-comapping-begins": {
+      "title": "Children Map Everyday Journeys at Riga Workshop",
+      "excerpt": "A workshop at V. Zālītis primary school used mental maps and group mapping to explore children’s journeys to school and places they like or dislike.",
+      "content": "On 2 October 2026, the Riga team ran a co-mapping workshop at V. Zālītis primary school. Children marked their home neighbourhoods on a city map and drew individual mental maps of their route and mode of travel to school.\n\nWorking in five groups, they marked liked and disliked places on maps of an 800-metre area around the school, then briefly presented their maps to classmates. Individual mental maps were also displayed together.\n\nThe workshop reflection records that most children did not live in the Centre neighbourhood, and some lived outside Riga. Some places marked by children were beyond the 800-metre area shown on the maps.\n\nThe WP3 co-mapping approach uses children’s routes and experiences as a basis for collective interpretation and priorities for change."
+    },
+    "taipei-study-visit": {
+      "title": "Taipei Consortium Meeting and Ruian Study Tour Programme",
+      "excerpt": "The October 2026 programme scheduled consortium workshops at NTU, a walking and cycling tour in Ruian, and a public seminar at Da’an Junior High School.",
+      "content": "The Taipei consortium meeting agenda scheduled activities from 18 to 24 October, including arrival and departure days. Working sessions were planned at National Taiwan University’s Graduate Institute of Building and Planning on 19 and 20 October.\n\nThe programme included updates on concepts and policies, benchmarking, co-mapping in the four case studies, co-creation, and cross-cultural analysis. It also scheduled a collective methodological experiment for WP5.\n\nFor 21 October, the agenda set out a walking and cycling tour in Ruian subdistrict, including observation of children’s dismissal time, followed by a public seminar at Taipei Municipal Da’an Junior High School. The seminar programme included city perspectives and contributions from Taiwanese road-safety organisations.\n\nThe agenda lists planned activities and does not report attendance or visit outcomes."
+    },
+    "rotterdam-play-streets": {
+      "title": "Rotterdam School Street Pilots: Lessons for School Environments",
+      "excerpt": "The Rotterdam city-perspectives presentation describes municipal School Street pilots from 2024, with mixed outcomes and lessons about local context and traffic displacement.",
+      "content": "The Rotterdam city-perspectives presentation prepared for the Taipei consortium meeting describes School Street pilots at three primary schools in 2024. Temporary restrictions on motor vehicles during drop-off and pick-up times aimed to improve perceived traffic safety and support independent walking and cycling.\n\nThe presentation reports mixed outcomes: two School Streets were introduced, while one was discontinued because of insufficient local support. It identifies street configuration, neighbourhood support, and sustained school involvement as important conditions.\n\nImplementation challenges included traffic displacement to surrounding streets, inconsistent compliance, and limited behavioural change. The presentation describes School Streets as a last-resort intervention when other infrastructure and behavioural measures have proved insufficient.\n\nThese are municipal pilot experiences presented as context for SafePathways research, rather than a SafePathways pilot in Lombardijen."
+    },
+    "barcelona-superblock-children": {
+      "title": "Children's Voices Shape Barcelona's Next Superblock",
+      "excerpt": "Young residents of the Eixample contributed designs for child-friendly adaptations to Barcelona's expanding superblock programme.",
+      "content": "Children living in La Dreta de l'Eixample have been actively contributing to the next phase of Barcelona's superblock programme through SafePathways co-creation workshops. Over 40 children aged 7–15 participated in design workshops where they proposed adaptations specifically addressing children's needs.\n\nKey proposals include 'pocket playgrounds' at the chamfered corners of Eixample blocks, sensory paths with textured pavements connecting schools to parks, and a network of 'safe haven' shops marked with a special sign where children can seek help if needed.\n\nThe Ajuntament de Barcelona has expressed strong interest in incorporating these child-centred proposals into upcoming superblock implementations, recognising that children's perspectives bring unique insights to urban planning."
+    },
+    "academic-conference-presentation": {
+      "title": "SafePathways Presents at European Mobility Conference",
+      "excerpt": "The research team presented preliminary cross-city findings at the European Conference on Sustainable Urban Mobility in Brussels.",
+      "content": "SafePathways researchers presented preliminary findings from the first year of the project at the European Conference on Sustainable Urban Mobility (ECSUM) in Brussels. The presentation, titled \"Trust, Design, and Children's Active Mobility: A Cross-Cultural Perspective,\" drew significant interest from academics, practitioners, and policymakers.\n\nThe presentation highlighted early findings from co-mapping exercises across all four cities, focusing on the contrast between physical infrastructure approaches in Europe and social trust models in Taiwan. Key insights included the importance of familiar faces along school routes, the role of intermediate spaces (courtyards, alleys, play streets) in children's mobility, and the potential for blending physical and social interventions.\n\nA working paper based on the presentation is expected to be published in early 2027."
     }
   }
 }

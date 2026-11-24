@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 import type { CityData } from '../content/cities';
 import CityImage from './CityImage';
@@ -35,6 +36,7 @@ export function CityPhoto({ city, slot, collection, className = '', alt = '', ea
 }
 
 export default function CityHeroCollage({ city }: { city: CityData }) {
+  const { t } = useTranslation();
   return (
     <div className="city-collage" aria-hidden="true">
       <span className="city-collage-paper" />
@@ -43,7 +45,7 @@ export default function CityHeroCollage({ city }: { city: CityData }) {
           <CityPhoto key={`${city.slug}-${slot}`} city={city} slot={slot} collection="collage" eager />
         </div>
       ))}
-      <span className="city-collage-caption">{city.neighbourhood}</span>
+      <span className="city-collage-caption">{t(`cities.${city.slug}.neighbourhood`)}</span>
     </div>
   );
 }

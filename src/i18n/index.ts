@@ -2,21 +2,34 @@ import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 import en from './locales/en.json';
+import lv from './locales/lv.json';
+import nl from './locales/nl.json';
+import es from './locales/es.json';
+import zh from './locales/zh.json';
 import { resolveAssetUrl } from '../utils/assets';
-
-// TODO: Add translations for other languages
-// import lv from './locales/lv.json';
-// import nl from './locales/nl.json';
-// import es from './locales/es.json';
-// import zh from './locales/zh.json';
 
 const resources = {
   en: { translation: en },
-  // lv: { translation: lv },
-  // nl: { translation: nl },
-  // es: { translation: es },
-  // zh: { translation: zh },
+  lv: { translation: lv },
+  nl: { translation: nl },
+  es: { translation: es },
+  zh: { translation: zh },
 };
+
+export const localeTags: Record<string, string> = {
+  en: 'en-GB',
+  lv: 'lv-LV',
+  nl: 'nl-NL',
+  es: 'es-ES',
+  zh: 'zh-TW',
+};
+
+function updateDocumentLanguage(language: string) {
+  if (typeof document === 'undefined') return;
+  document.documentElement.lang = language.split('-')[0] === 'zh' ? 'zh-Hant' : language.split('-')[0]!;
+}
+
+i18n.on('languageChanged', updateDocumentLanguage);
 
 i18n
   .use(LanguageDetector)
@@ -25,6 +38,7 @@ i18n
     resources,
     fallbackLng: 'en',
     supportedLngs: ['en', 'lv', 'nl', 'es', 'zh'],
+    load: 'languageOnly',
     interpolation: {
       escapeValue: false,
     },
@@ -41,5 +55,5 @@ export const languages = [
   { code: 'lv', label: 'Latviešu', flag: resolveAssetUrl('flags/lv.png') },
   { code: 'nl', label: 'Nederlands', flag: resolveAssetUrl('flags/nl.png') },
   { code: 'es', label: 'Español', flag: resolveAssetUrl('flags/es.png') },
-  { code: 'zh', label: '中文', flag: resolveAssetUrl('flags/tw.png') },
+  { code: 'zh', label: '繁體中文', flag: resolveAssetUrl('flags/tw.png') },
 ];

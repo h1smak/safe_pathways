@@ -1,0 +1,432 @@
+{
+  "nav": {
+    "about": "關於計畫",
+    "caseStudies": "案例研究",
+    "partners": "合作夥伴",
+    "news": "最新消息與活動",
+    "contact": "聯絡我們",
+    "languageSwitcher": "語言"
+  },
+  "home": {
+    "heroTitle": "為每個孩子\n打造安全的道路",
+    "heroSubtitle": "透過跨文化洞見與共同設計的構想，促進歐洲與東亞城市學童安全的日常移動",
+    "heroCta": "探索研究城市",
+    "heroCtaSecondary": "了解更多",
+    "citiesTitle": "研究城市",
+    "citiesSubtitle": "四個社區，四段兒童移動的故事",
+    "newsTitle": "最新消息",
+    "newsSubtitle": "SafePathways 計畫動態",
+    "partnersTitle": "合作夥伴",
+    "partnersSubtitle": "攜手推動改變的歐亞研究團隊"
+  },
+  "about": {
+    "title": "關於 SafePathways",
+    "subtitle": "了解兒童如何探索與穿梭生活環境",
+    "challengeTitle": "我們的使命",
+    "challengeText": "SafePathways 致力於打造更安全、健康且對兒童友善的城市，回應汽車依賴、都市污染及久坐生活型態等問題。我們促進兒童日常生活中的主動與自主移動，支持他們的健康、福祉與自主性。",
+    "contextTitle": "歐洲與臺灣",
+    "contextText": "SafePathways 探討人際與世代間的信任、非正式關係及建成環境，如何支持兒童的主動與自主移動。計畫比較里加、鹿特丹、巴塞隆納與臺北的兒童及家長經驗，以了解在地社會文化脈絡如何影響安全感受與移動選擇。",
+    "aimsTitle": "計畫目標",
+    "aim1": "了解 7 至 18 歲兒童及青少年如何感知社區並在其中移動",
+    "aim2": "找出妨礙安全、主動與自主移動的社會文化及實體環境障礙",
+    "aim3": "與兒童、家庭及社區共同創造實踐方法",
+    "aim4": "比較歐洲與臺灣城市的研究發現，提煉可轉用的洞見",
+    "aim5": "與地方政府政策制定者共同發展可轉用的架構及實用工具",
+    "methodologyTitle": "研究方法",
+    "method1Title": "共同繪圖",
+    "method1Text": "兒童繪製日常路線與地點、拍攝照片，並在移動紀錄手冊中記下經驗。共同繪圖方法也包括與兒童一起討論這些經驗及排定優先順序。",
+    "method2Title": "共同創作",
+    "method2Text": "運用探索步行與參與式工作坊，邀請兒童、家庭及在地社區一同診斷、設計與評估生活環境。",
+    "method3Title": "跨城市比較",
+    "method3Text": "比較各案例的社會文化與空間因素，同時了解客觀安全狀況，以及兒童與家庭對安全的感受。",
+    "timelineTitle": "計畫時程",
+    "wp1": "共同繪製兒童日常移動",
+    "wp1Desc": "代爾夫特理工大學主導兒童與家長的共同繪圖。工作坊指南規劃於 2026-2027 學年度辦理活動。",
+    "wp2": "共同創作移動構想",
+    "wp2Desc": "代爾夫特理工大學與拉蒙尤以大學共同主導規劃中的工作坊，提出解決方案、評估可行性並排定提案優先順序。",
+    "wp3": "跨文化分析與洞見",
+    "wp3Desc": "國立臺灣大學主導四個研究地點的比較方法發展；2026 年 9 月的架構仍在持續修訂中。",
+    "wp4": "研擬與推廣構想及建議",
+    "wp4Desc": "里加工業大學主導 2026-2028 年計畫中的知識移轉、出版、設計準則與政策建議。",
+    "europeTitle": "歐洲",
+    "europeText": "三個探討移動實體與社會條件的歐洲案例",
+    "taiwanTitle": "臺灣",
+    "taiwanText": "以臺北為案例，探討日常移動及其文化脈絡",
+    "contextSummary": "SafePathways 比較四座城市的實體與社會環境"
+  },
+  "cities": {
+    "title": "案例研究",
+    "subtitle": "探索歐洲與亞洲的四個社區",
+    "mapPrompt": "點選標記，探索研究城市",
+    "localTeam": "在地團隊",
+    "localContext": "在地脈絡",
+    "research": "研究",
+    "onThisPage": "本頁內容",
+    "teamDetailsSoon": "團隊詳細資訊即將公布",
+    "findings": "共同繪圖發現",
+    "outputs": "共同創作成果",
+    "gallery": "相片集",
+    "backToAll": "所有城市",
+    "previousPhoto": "上一張相片",
+    "nextPhoto": "下一張相片",
+    "photo": "相片",
+    "riga": {
+      "name": "里加",
+      "neighbourhood": "中心區（Centra apkaime）",
+      "country": "拉脫維亞",
+      "description": "Centra apkaime 是里加的歷史中心區，街道呈矩形網格。教育機構、辦公室、商店、文化場所、公園與歷史住宅，和主要公共運輸樞紐及密集的步行、自行車與機動車流共存。",
+      "context": "里加的在地策略展望指出，移動規劃大多以汽車為中心，並缺乏關於步行、自行車及兒童通行的可靠資料。2026 年 6 月研究團隊的評估提到密集的公共運輸服務與綠地，同時也指出尖峰時段車流、自行車停車空間有限，以及來自社區外的通學行程。",
+      "findingsText": "2026 年 10 月 2 日在 V. Zālītis 小學的工作坊中，兒童繪製通學心智地圖，並分組標記學校周邊喜歡與不喜歡的地點。工作坊紀錄指出，多數兒童住在中心區以外，部分甚至住在里加市外；他們標記的部分地點也超出地圖涵蓋的 800 公尺範圍。",
+      "outputsText": "規劃中的共同創作成果包括兒童與家長的提案、與專業人士進行的可行性評估，以及共同排定的提案優先順序。這些是 2026 年 10 月 WP4 工作計畫所列的下一步。"
+    },
+    "rotterdam": {
+      "name": "鹿特丹",
+      "neighbourhood": "Lombardijen",
+      "country": "荷蘭",
+      "description": "Lombardijen 位於鹿特丹南部，是 1960 年代興建的戰後花園城市型社區。低層連棟住宅與公寓，搭配 Spinozapark 周邊的綠地、寬闊街道、學校、商店及生活設施。各處距離相對短，但街道基礎設施仍以汽車為主。",
+      "context": "鹿特丹案例建立於代爾夫特理工大學、鹿特丹市政府與 De Catamaran 小學的合作。學校位於 Homerusbuurt，鄰近 Molièrebuurt，兩地均為社區 2040 年願景中的優先地區。2026 年 10 月的城市評估指出主要交通幹道沿線的道路安全疑慮，尤其是 Pascalweg 與 Spinozaweg。",
+      "findingsText": "為準備共同繪圖，研究團隊於 2026 年 6 月進行的 SWOT 評估將短距離、綠地與自行車設施列為優勢，也指出汽車仍然重要、資源有限，以及對安全與安全感的擔憂。這些是研究團隊對在地條件的評估，並非兒童陳述的研究發現。",
+      "outputsText": "規劃中的共同創作將以共同繪圖為基礎，與兒童、家長及教師發展移動提案。專業人士將先評估可行性，再共同排定優先順序。此工作由代爾夫特理工大學與拉蒙尤以大學共同主導。"
+    },
+    "barcelona": {
+      "name": "巴塞隆納",
+      "neighbourhood": "La Dreta de l'Eixample",
+      "country": "西班牙",
+      "description": "La Dreta de l’Eixample 是人口密集的市中心社區，具有網格街道、八角形街廓及截角。緊湊且混合使用的環境有利步行與公共運輸，但交通污染與觀光壓力影響宜居性。未成年人的自行車使用仍有限。",
+      "context": "巴塞隆納的基準分析將車流量、空氣與噪音污染、危險路口，以及不連續的自行車設施列為主動移動的障礙。在地策略展望將 Protegim les Escoles 描述為 2020-2023 年間透過交通寧靜化、無障礙與環境改善來提升校園周邊品質的計畫。",
+      "findingsText": "2026 年 6 月研究團隊的 SWOT 評估將高密度、多功能社區及依鄰近性分配學校列為優勢，並將車流密度、噪音、污染、綠地與遊戲場不足列為弱點。巴塞隆納共同繪圖調整計畫建議製作社區小組地圖與個人路線圖，標示學生喜歡或不喜歡的地點。",
+      "outputsText": "2026 年 10 月 WP4 工作計畫規劃與兒童及家長共同提出構想、由專業人士評估可行性，並一同排定優先順序的工作坊。工作重點在於發展移動構想及確定其優先順序。"
+    },
+    "taipei": {
+      "name": "臺北",
+      "neighbourhood": "瑞安里",
+      "country": "臺灣",
+      "description": "臺北市大安區的瑞安里結合住宅、商業與休憩空間，並存高樓與傳統低層建築。生活設施包括圖書館、市立醫院、傳統市場，以及國小、國中與高中。開發密度增加與交通壅塞，對宜居性及空氣品質帶來挑戰。",
+      "context": "臺北的在地策略展望說明鄰里交通環境計畫及通學巷，目標是改善行人空間並減少人車衝突。臺大團隊與臺北市立大安國中合作，研究瑞安里的日常移動，探討文化脈絡、制度及日常實踐如何形塑兒童的移動。",
+      "findingsText": "2026 年 6 月研究團隊的 SWOT 評估將教育與制度基礎、都市密度及公共自行車系統列為優勢，也將汽車導向的環境與家庭保護或介入列為挑戰。此評估用於共同繪圖的準備，並不代表兒童路線繪圖的研究結果。",
+      "outputsText": "規劃中的共同創作將運用先前研究階段的發現，與兒童、家長及教師發展移動提案。2026 年 10 月工作計畫包括專業可行性評估與共同排定提案優先順序；跨文化分析將比較四個案例的洞見。"
+    }
+  },
+  "results": {
+    "title": "預期計畫成果",
+    "subtitle": "規劃中的研究、社區活動與實用資源，促進更安全的主動移動。",
+    "academic": {
+      "label": "研究",
+      "title": "研究與比較證據",
+      "text": "以社區為基礎的研究將建立證據，探討影響兒童移動、客觀安全與安全感的社會文化及空間因素。",
+      "items": [
+        "反映各城市脈絡的基礎資料與探索性案例研究報告。",
+        "與兒童、家庭及社區共同製作的心智地圖及協作地圖。",
+        "系統性文獻回顧、完整的共同創作方法，以及兒童安全的比較文化分析架構。",
+        "預計至少投稿六篇科學期刊論文，並於國內外研討會發表。"
+      ]
+    },
+    "community": {
+      "label": "社區參與",
+      "title": "連結社區與決策者",
+      "text": "社區參與是本計畫的核心。規劃中的活動將連結家長、學校、社區與地方政府機關。",
+      "items": [
+        "透過在地展覽與社區分享研究。",
+        "以社區活動將在地經驗帶入討論。",
+        "舉辦利害關係人圓桌會議，連結居民、教育工作者與地方政府機關。"
+      ]
+    },
+    "guidelines": {
+      "label": "工具與指引",
+      "title": "可應用與再利用的實用資源",
+      "text": "本計畫將把所學轉化為地方政府、規劃者、學校與移動倡議者可使用的工具。",
+      "items": [
+        "打造更安全、兒童友善環境的都市設計準則。",
+        "供課堂、工作坊與社區倡議使用的良好實務資料庫及教學套件。",
+        "工具包與政策文件預計以荷蘭文、拉脫維亞文、中文、加泰隆尼亞文、西班牙文及英文提供。"
+      ]
+    },
+    "policy": {
+      "label": "政策",
+      "title": "支持地方政府的移動規劃",
+      "text": "可轉用的架構與政策工具，將協助地方政府在都市與移動規劃中納入兒童的能動性與經驗。",
+      "items": [
+        "以社區研究為基礎的政策指引。",
+        "讓兒童、家庭及社區參與街道改造與學校周邊改善的方法。",
+        "兼顧實體安全與兒童及家庭安全感的規劃方法。"
+      ]
+    }
+  },
+  "partners": {
+    "title": "合作夥伴",
+    "subtitle": "跨領域團隊攜手打造更安全的街道"
+  },
+  "news": {
+    "title": "最新消息與活動",
+    "subtitle": "掌握 SafePathways 最新動態",
+    "filterAll": "全部",
+    "filterNews": "消息",
+    "filterEvents": "活動",
+    "filterPublications": "出版品",
+    "readMore": "閱讀更多 →",
+    "backToNews": "返回最新消息",
+    "allNews": "所有消息與活動",
+    "readTime_one": "閱讀時間約 {{count}} 分鐘",
+    "readTime_other": "閱讀時間約 {{count}} 分鐘",
+    "type": {
+      "news": "消息",
+      "event": "活動",
+      "publication": "出版品"
+    },
+    "downloads": "檔案與出版品",
+    "downloadsHint": "本文的補充文件與資源。",
+    "downloadFile": "下載檔案",
+    "openFile": "在新分頁開啟檔案",
+    "openImage": "在新分頁開啟圖片：{{description}}",
+    "imageUnavailable": "無法顯示圖片",
+    "moreUpdates": "更多 SafePathways 動態",
+    "exploreCity": "探索{{city}}",
+    "notFound": "找不到文章",
+    "notFoundText": "這篇文章可能已移動。請瀏覽最新消息、活動與出版品。"
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "subtitle": "與 SafePathways 團隊聯絡",
+    "formName": "您的姓名",
+    "formEmail": "電子郵件地址",
+    "formCity": "相關城市（選填）",
+    "formMessage": "您的訊息",
+    "formSubmit": "傳送訊息",
+    "formSubmitting": "正在傳送訊息...",
+    "formSuccess": "感謝您的來信！訊息已成功送達 SafePathways 計畫主持人。",
+    "formSendAnother": "再傳送一則訊息",
+    "formError": "無法自動傳送您的訊息。請重試，或透過電子郵件應用程式直接寄送。",
+    "formSendDirect": "透過電子郵件應用程式寄送",
+    "formTryAgain": "重試",
+    "copyEmail": "複製電子郵件地址",
+    "emailCopied": "已複製到剪貼簿！",
+    "infoTitle": "其他聯絡方式",
+    "emailLabel": "計畫主持人電子郵件",
+    "socialLabel": "追蹤我們"
+  },
+  "footer": {
+    "tagline": "為歐洲與亞洲的兒童打造更安全的街道。",
+    "navigation": "網站導覽",
+    "getInTouch": "聯絡我們",
+    "fundingText": "SafePathways 由 Driving Urban Transitions 計畫資助，並由歐盟執行委員會依補助協議 F-DUT-2024-0052 及各夥伴國家的研究資助機構共同出資。文中表達的觀點與意見僅屬作者所有，不一定代表歐盟立場。歐盟及補助機關均不對此負責。",
+    "privacy": "隱私權政策",
+    "cookies": "Cookie 政策",
+    "accessibility": "無障礙聲明",
+    "copyright": "© {{year}} SafePathways 研究團隊。保留所有權利。"
+  },
+  "cookie": {
+    "message": "本網站僅使用維持網站運作所必需的 Cookie，不使用追蹤或廣告 Cookie。",
+    "accept": "接受",
+    "learnMore": "了解更多"
+  },
+  "common": {
+    "loading": "載入中…",
+    "error": "發生錯誤，請重試。",
+    "backToTop": "回到頂端"
+  },
+  "audiences": {
+    "title": "計畫服務對象",
+    "subtitle": "提供資源，支持形塑兒童日常移動的各界夥伴。",
+    "education": {
+      "title": "學校與社區",
+      "text": "教師、家長協會與移動倡議者，可在課堂、工作坊及安全通學街道倡議中使用教學材料與在地語言資源。"
+    },
+    "research": {
+      "title": "研究人員",
+      "text": "公共衛生研究者、都市學者與地理學者，可將研究發現應用於比較研究及兒童友善環境的大學教學。"
+    },
+    "practice": {
+      "title": "規劃與設計專業人員",
+      "text": "都市規劃師、建築師與交通工程師將取得方法，在街道改造與學校周邊改善中納入兒童及家庭觀點。"
+    },
+    "municipalities": {
+      "title": "地方政府",
+      "text": "政策人員與運輸規劃者可運用本計畫的架構，在移動規劃與街道調整中納入兒童能動性與安全。"
+    }
+  },
+  "ui": {
+    "skip": "跳至主要內容",
+    "mainNav": "主要導覽",
+    "mobileNav": "行動版導覽",
+    "home": "SafePathways 首頁",
+    "closeNav": "關閉導覽選單",
+    "openNav": "開啟導覽選單",
+    "follow": "在 {{platform}} 追蹤我們",
+    "euEmblem": "歐盟標誌",
+    "consent": "Cookie 同意設定",
+    "visit": "前往網站",
+    "visitLabel": "前往 {{name}} 網站（在新分頁開啟）",
+    "explore": "探索案例研究",
+    "exploreLabel": "探索{{country}}{{city}}的案例研究",
+    "cityImage": "{{country}}{{city}} - SafePathways 案例研究社區：{{neighbourhood}}",
+    "cityNotFound": "找不到城市",
+    "researcher": "研究人員 {{number}}",
+    "coordinator": "在地協調人",
+    "typeFilter": "依類型篩選",
+    "cityFilter": "依城市篩選",
+    "noItems": "沒有符合篩選條件的項目，請調整選擇。",
+    "selectCity": "請選擇城市",
+    "other": "其他",
+    "nameRequired": "請輸入姓名",
+    "emailRequired": "請輸入電子郵件地址",
+    "emailInvalid": "請輸入有效的電子郵件地址",
+    "messageRequired": "請輸入訊息",
+    "connectionError": "連線遭到封鎖，請透過下方電子郵件選項直接寄送訊息。",
+    "sent": "訊息已傳送！",
+    "form": "聯絡表單",
+    "honeypot": "請勿填寫此欄位",
+    "sendEmail": "寄送電子郵件",
+    "privacyFirst": "隱私優先",
+    "privacyNote": "我們重視隱私，尤其是兒童隱私。本網站不會公開兒童的個人資料。",
+    "schoolYear": "2026-2027 學年度",
+    "plannedFrom": "預計自 2026 年 12 月起",
+    "projectPlan": "2026-2028 年計畫",
+    "contentSections": "內容章節",
+    "hubs": "重點研究區域",
+    "allLocations": "歐洲與東亞（4 個地點）",
+    "europeLocations": "歐洲研究區域（里加、鹿特丹、巴塞隆納）",
+    "asiaLocations": "東亞研究區域（臺灣臺北）",
+    "allHubs": "所有區域",
+    "europeCount": "歐洲（3）",
+    "asiaCount": "東亞（1）",
+    "europeHub": "歐洲研究區域",
+    "asiaHub": "東亞研究區域",
+    "threeLocations": "3 個地點",
+    "oneLocation": "1 個地點",
+    "europeFull": "歐洲研究區域 - 全部 3 個社區",
+    "asiaFull": "東亞研究區域 - 臺灣臺北",
+    "locations": "地點：",
+    "backHome": "返回首頁",
+    "sections": "{{title}}章節",
+    "details": "{{title}}詳細內容",
+    "related": "相關資訊",
+    "readPrivacy": "閱讀隱私權政策",
+    "readCookies": "閱讀 Cookie 政策",
+    "cookieDetails": "想了解 Cookie 詳情嗎？",
+    "carousel": "輪播",
+    "slide": "投影片",
+    "taipeiRegion": "臺北（臺灣）與周邊地區",
+    "ruianRegion": "臺灣臺北市大安區瑞安里與東亞地區",
+    "eastAsia": "東亞",
+    "inquiry": "網站詢問",
+    "unspecified": "未指定",
+    "mapAttribution": "Natural Earth · 地理位置精確",
+    "logo": "{{name}} 標誌"
+  },
+  "seo": {
+    "about": "SafePathways 結合空間分析與參與式研究，支持歐洲及亞洲 15 分鐘生活圈中兒童的主動與自主移動。",
+    "cities": "探索 SafePathways 研究兒童主動移動的歐亞四個社區：里加、鹿特丹、巴塞隆納與臺北。",
+    "partners": "認識 SafePathways 研究團隊：大學、地方政府與組織攜手促進兒童安全的主動移動。",
+    "news": "SafePathways 關於兒童安全主動移動的最新消息、活動與出版品。",
+    "contact": "歡迎聯絡 SafePathways 團隊，與我們交流兒童安全主動移動研究。"
+  },
+  "policy": {
+    "privacyDescription": "SafePathways 隱私權政策 - 我們如何處理您的資料及保護兒童隱私。",
+    "privacyIntro": "SafePathways 致力於保護所有網站訪客與計畫參與者的隱私，特別關注兒童的隱私與安全。",
+    "dataTitle": "我們蒐集的資料",
+    "dataText": "本網站僅使用基本功能所需的必要 Cookie，不使用追蹤 Cookie、分析或廣告技術。當您提交聯絡表單時，我們僅蒐集您提供的資訊（姓名、電子郵件、訊息），並僅用於回覆您的詢問。",
+    "childrenTitle": "兒童隱私",
+    "childrenText": "本網站不會公開參與 SafePathways 研究活動之兒童的個人資料、照片或可識別身分的資訊。所有涉及兒童的研究均遵循各夥伴國家相關倫理委員會核准的嚴格倫理準則。",
+    "rightsTitle": "您的權利",
+    "rightsText": "依據《一般資料保護規則》（GDPR），您有權存取、更正或刪除我們持有的您的個人資料。如欲行使這些權利，請聯絡",
+    "privacyContact": "如對本隱私權政策有疑問，請聯絡 SafePathways 資料保護負責人",
+    "privacyEmail": "寄送隱私相關詢問",
+    "cookiesDescription": "SafePathways Cookie 政策 - 僅使用必要 Cookie，不使用追蹤或廣告 Cookie。",
+    "cookiesIntro": "本網站僅使用維持網站正常運作所必需的 Cookie。",
+    "cookiesAbout": "什麼是 Cookie？",
+    "cookiesText": "Cookie 是您造訪網站時儲存在裝置上的小型文字檔，有助於網站記住您的偏好並提供基本功能。",
+    "cookiesUsed": "我們使用的 Cookie",
+    "cookiesCaption": "本網站使用的 Cookie、用途與保存期間",
+    "cookie": "Cookie",
+    "purpose": "用途",
+    "duration": "保存期間",
+    "consentPurpose": "記住您的 Cookie 同意偏好",
+    "languagePurpose": "記住您的語言偏好",
+    "persistent": "持續保存",
+    "noTracking": "不進行追蹤",
+    "noTrackingText": "我們不使用任何分析、追蹤或廣告 Cookie，也不會監控您的瀏覽行為或與第三方分享。",
+    "accessibilityTitle": "無障礙聲明",
+    "accessibilityDescription": "SafePathways 無障礙聲明 - 致力讓每個人都能使用本網站。",
+    "accessibilityIntro": "SafePathways 致力於確保所有使用者（包括身心障礙者）都能享有數位無障礙。我們持續改善使用體驗，並採用相關無障礙標準。",
+    "standards": "標準",
+    "standardsText": "本網站致力符合《網頁內容無障礙指引》（WCAG）2.1 AA 等級。這些指引說明如何讓各類身心障礙者更容易使用網頁內容。",
+    "practices": "我們的做法",
+    "semantic": "使用語意化 HTML，確保適當的結構與導覽",
+    "alternatives": "為所有非文字內容提供替代文字",
+    "contrast": "確保足夠的色彩對比，提升可讀性",
+    "keyboard": "支援全站鍵盤操作",
+    "focus": "為互動元素提供清楚的焦點指示",
+    "motion": "尊重 prefers-reduced-motion 設定",
+    "aria": "在原生 HTML 語意不足時使用 ARIA 屬性",
+    "feedback": "意見回饋",
+    "feedbackText": "如在本網站遇到無障礙使用問題，請告知我們",
+    "feedbackAfter": "我們將盡力儘速處理問題。",
+    "report": "回報無障礙問題"
+  },
+  "partnerContent": {
+    "rtu": {
+      "country": "拉脫維亞",
+      "role": "研究團隊協調單位；主導計畫管理、推廣與知識中心"
+    },
+    "tud": {
+      "country": "荷蘭",
+      "role": "主導共同繪圖與鹿特丹案例研究；共同主導共同創作"
+    },
+    "url": {
+      "country": "西班牙",
+      "role": "主導構想與政策及巴塞隆納案例研究；共同主導共同創作"
+    },
+    "ntu": {
+      "country": "臺灣",
+      "role": "主導跨文化分析與臺北案例研究"
+    },
+    "rlg": {
+      "country": "拉脫維亞",
+      "role": "里加案例研究與地方政府規劃合作夥伴"
+    },
+    "rdm": {
+      "country": "荷蘭",
+      "role": "Lombardijen 案例研究與在地移動規劃合作夥伴"
+    },
+    "bcn": {
+      "country": "西班牙",
+      "role": "透過 Foment de Ciutat 支持巴塞隆納案例研究活動的合作夥伴"
+    },
+    "daan": {
+      "country": "臺灣",
+      "role": "臺北瑞安里學校研究合作夥伴"
+    }
+  },
+  "newsContent": {
+    "project-kickoff": {
+      "title": "SafePathways 線上啟動會議：目標與夥伴分工",
+      "excerpt": "2026 年 1 月 21 日的線上啟動會議介紹計畫目標、四個案例社區、夥伴分工及工作項目。",
+      "content": "SafePathways 研究團隊於 2026 年 1 月 21 日舉行線上啟動會議。會議資料介紹計畫重點：影響里加、鹿特丹、巴塞隆納與臺北兒童日常移動的實體與社會條件。\n\n議程涵蓋夥伴分工、七個工作項目、研究方法，以及 2026 年的會議與活動規劃。里加工業大學負責協調研究團隊；代爾夫特理工大學主導共同繪圖，拉蒙尤以大學主導構想與政策，國立臺灣大學主導跨文化分析。\n\n計畫方法結合文獻與政策回顧、共同繪圖，以及與兒童、家長和教師的共同創作。啟動會議資料將設計準則與政策建議列為預期成果。"
+    },
+    "riga-comapping-begins": {
+      "title": "里加工作坊：兒童繪製日常通學路線",
+      "excerpt": "V. Zālītis 小學工作坊運用心智地圖與分組繪圖，探索兒童通學路線及喜歡或不喜歡的地點。",
+      "content": "2026 年 10 月 2 日，里加團隊在 V. Zālītis 小學舉辦共同繪圖工作坊。兒童在城市地圖上標記居住社區，並各自繪製通學路線及交通方式的心智地圖。\n\n他們分成五組，在學校周邊 800 公尺範圍的地圖上標示喜歡與不喜歡的地點，再向同學簡短介紹。個人心智地圖也一同展示。\n\n工作坊反思紀錄指出，多數兒童不住在中心區，有些住在里加市外。部分兒童標記的地點超出地圖所示的 800 公尺範圍。\n\nWP3 共同繪圖方法以兒童路線與經驗為基礎，進行集體詮釋並確定改變的優先事項。"
+    },
+    "taipei-study-visit": {
+      "title": "臺北研究團隊會議與瑞安里參訪行程",
+      "excerpt": "2026 年 10 月行程規劃於臺大舉行團隊工作坊、在瑞安里步行與騎自行車參訪，並於大安國中舉辦公開研討會。",
+      "content": "臺北研究團隊會議議程規劃於 10 月 18 至 24 日辦理活動，包含抵達與離開日期。10 月 19 與 20 日預計在國立臺灣大學建築與城鄉研究所進行工作會議。\n\n議程包括構想與政策、基準分析、四個案例的共同繪圖、共同創作及跨文化分析的進度更新，也安排 WP5 的集體方法實驗。\n\n10 月 21 日議程規劃在瑞安里進行步行及自行車參訪，包括觀察兒童放學情形，隨後於臺北市立大安國中舉行公開研討會。研討會議程包括各城市觀點及臺灣道路安全組織的分享。\n\n此議程列出的是規劃中的活動，並未報告出席人數或參訪成果。"
+    },
+    "rotterdam-play-streets": {
+      "title": "鹿特丹學校街道試辦：校園環境的經驗",
+      "excerpt": "鹿特丹城市觀點簡報介紹 2024 年地方政府學校街道試辦，呈現不同成效，以及在地脈絡與交通轉移的經驗。",
+      "content": "為臺北研究團隊會議準備的鹿特丹城市觀點簡報，介紹 2024 年三所小學的學校街道試辦。上下學時段暫時限制機動車輛，目的是改善交通安全感並支持自主步行與騎自行車。\n\n簡報指出成效不一：兩條學校街道順利實施，一條因在地支持不足而停止。街道配置、社區支持與學校持續參與，被視為重要條件。\n\n執行挑戰包括車流轉移至周邊街道、遵守規定的情形不一，以及行為改變有限。簡報將學校街道描述為其他基礎設施及行為措施效果不足時的最後手段。\n\n這些是作為 SafePathways 研究背景的地方政府試辦經驗，並非 SafePathways 在 Lombardijen 的試辦。"
+    },
+    "barcelona-superblock-children": {
+      "title": "兒童的聲音形塑巴塞隆納下一個超級街區",
+      "excerpt": "擴建區的年輕居民為巴塞隆納持續擴展的超級街區計畫提出兒童友善設計。",
+      "content": "居住在 La Dreta de l’Eixample 的兒童，透過 SafePathways 共同創作工作坊，積極參與巴塞隆納超級街區計畫的下一階段。超過 40 名 7 至 15 歲兒童參加設計工作坊，提出直接回應兒童需求的調整建議。\n\n主要提案包括在擴建區街廓截角設置口袋遊戲場、以不同觸感鋪面連結學校與公園的感官步道，以及以特殊標誌識別的安全庇護商店網絡，讓兒童需要時可以求助。\n\n巴塞隆納市政府對將這些以兒童為中心的提案納入未來超級街區實施方案表示高度興趣，並認同兒童觀點能為都市規劃帶來獨特洞見。"
+    },
+    "academic-conference-presentation": {
+      "title": "SafePathways 於歐洲移動研討會發表",
+      "excerpt": "研究團隊在布魯塞爾的歐洲永續都市移動研討會，發表初步跨城市研究結果。",
+      "content": "SafePathways 研究人員於布魯塞爾的歐洲永續都市移動研討會（ECSUM），發表計畫第一年的初步成果。題為「信任、設計與兒童主動移動：跨文化觀點」的簡報，獲得學者、實務工作者及政策制定者高度關注。\n\n簡報呈現四座城市共同繪圖的早期發現，著重歐洲實體基礎設施取向與臺灣社會信任模式的差異。主要洞見包括通學路線上熟面孔的重要性、中介空間（庭院、巷弄、遊戲街道）在兒童移動中的角色，以及結合實體與社會介入措施的潛力。\n\n以此次簡報為基礎的工作論文預計於 2027 年初出版。"
+    }
+  }
+}

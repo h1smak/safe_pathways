@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import CityImage from './CityImage';
@@ -10,6 +11,7 @@ interface CityCardProps {
 }
 
 export default function CityCard({ city, delay = 0 }: CityCardProps) {
+  const { t } = useTranslation();
   return (
     <motion.div
       initial={{ opacity: 0, y: 30 }}
@@ -21,7 +23,7 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
       <Link
         to={`/cities/${city.slug}`}
         className="group flex flex-col h-full rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-lg transition-all duration-300 no-underline border border-secondary/20"
-        aria-label={`Explore ${city.name}, ${city.country} case study`}
+        aria-label={t('ui.exploreLabel', { city: t(`cities.${city.slug}.name`), country: t(`cities.${city.slug}.country`) })}
       >
         {/* Banner with high-res city image or fallback */}
         <div
@@ -62,11 +64,11 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
         {/* Card Content */}
         <div className="p-5 flex flex-col flex-1">
           <h3 className="text-xl font-bold text-navy group-hover:text-primary transition-colors">
-            {city.name}
+            {t(`cities.${city.slug}.name`)}
           </h3>
-          <p className="text-sm text-navy-light mt-1 flex-1">{city.neighbourhood}</p>
+          <p className="text-sm text-navy-light mt-1 flex-1">{t(`cities.${city.slug}.neighbourhood`)}</p>
           <div className="mt-4 pt-3 border-t border-secondary/20 flex items-center justify-between text-xs font-semibold text-primary">
-            <span className="group-hover:underline">Explore case study</span>
+            <span className="group-hover:underline">{t('ui.explore')}</span>
             <ArrowIcon className="transition-transform duration-300 group-hover:translate-x-1" />
           </div>
         </div>

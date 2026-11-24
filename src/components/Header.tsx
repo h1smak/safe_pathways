@@ -39,12 +39,12 @@ export default function Header() {
     return () => { document.body.style.overflow = ''; };
   }, [mobileOpen]);
 
-  const currentLang = languages.find((l) => l.code === i18n.language) || languages[0];
+  const currentLang = languages.find((l) => l.code === i18n.resolvedLanguage) || languages[0];
 
   return (
     <>
       <a href="#main-content" className="skip-link">
-        Skip to main content
+        {t('ui.skip')}
       </a>
       <header
         className={`sticky top-0 z-50 bg-white border-b border-gray-100 transition-shadow duration-300 ${scrolled ? 'shadow-sm' : ''
@@ -53,13 +53,13 @@ export default function Header() {
       >
         <nav
           className="mx-auto flex h-16 min-w-0 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:gap-4 sm:px-6 md:h-20 lg:px-8"
-          aria-label="Main navigation"
+          aria-label={t('ui.mainNav')}
         >
           {/* Logo */}
           <Link
             to="/"
             className="flex items-center no-underline shrink-0 group py-1"
-            aria-label="SafePathways home"
+            aria-label={t('ui.home')}
           >
             <BrandLogo
               className="block h-auto w-[140px] max-w-full sm:w-[190px] md:w-[220px] transition-transform duration-200 group-hover:scale-105"
@@ -129,12 +129,12 @@ export default function Header() {
                       <li key={lang.code}>
                         <button
                           role="option"
-                          aria-selected={i18n.language === lang.code}
+                          aria-selected={i18n.resolvedLanguage === lang.code}
                           onClick={() => {
                             i18n.changeLanguage(lang.code);
                             setLangOpen(false);
                           }}
-                          className={`w-full px-4 py-2.5 text-left text-sm flex items-center gap-2.5 hover:bg-secondary-light transition-colors cursor-pointer ${i18n.language === lang.code ? 'bg-secondary font-semibold text-primary' : 'text-navy'
+                          className={`w-full px-4 py-2.5 text-left text-sm flex items-center gap-2.5 hover:bg-secondary-light transition-colors cursor-pointer ${i18n.resolvedLanguage === lang.code ? 'bg-secondary font-semibold text-primary' : 'text-navy'
                             }`}
                         >
                           <img
@@ -158,7 +158,7 @@ export default function Header() {
               className="lg:hidden p-2 rounded-lg text-navy hover:bg-secondary/40 transition-colors cursor-pointer"
               aria-expanded={mobileOpen}
               aria-controls="mobile-menu"
-              aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-label={mobileOpen ? t('ui.closeNav') : t('ui.openNav')}
             >
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
                 {mobileOpen ? (
@@ -182,7 +182,7 @@ export default function Header() {
               transition={{ duration: 0.25 }}
               className="lg:hidden overflow-hidden bg-white border-t border-secondary"
             >
-              <nav className="px-4 py-4 space-y-1" aria-label="Mobile navigation">
+              <nav className="px-4 py-4 space-y-1" aria-label={t('ui.mobileNav')}>
                 {navItems.map((item) => (
                   <NavLink
                     key={item.path}

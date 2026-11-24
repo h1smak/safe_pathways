@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { useState, useCallback, useMemo, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -175,6 +176,7 @@ interface TooltipState {
    Main Component
    ════════════════════════════════════════════════════════════ */
 export default function CaseStudiesMap() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const [viewMode, setViewMode] = useState<ViewMode>('all');
   const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
@@ -259,14 +261,14 @@ export default function CaseStudiesMap() {
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-6 py-3.5 border-b border-secondary/30 bg-gradient-to-r from-cream/40 via-white to-secondary-light/30">
         <div>
           <span className="text-xs font-bold uppercase tracking-wider text-navy/60 font-heading">
-            Focused Study Hubs
+            {t('ui.hubs')}
           </span>
           <h3 className="text-sm sm:text-base font-extrabold text-navy font-heading">
             {viewMode === 'all'
-              ? 'Europe & East Asia (4 Locations)'
+              ? t('ui.allLocations')
               : viewMode === 'europe'
-                ? 'Europe Hub (Riga, Rotterdam, Barcelona)'
-                : 'East Asia Hub (Taipei, Taiwan)'}
+                ? t('ui.europeLocations')
+                : t('ui.asiaLocations')}
           </h3>
         </div>
 
@@ -293,7 +295,7 @@ export default function CaseStudiesMap() {
             )}
             <span className="relative z-10 flex items-center gap-1.5">
               <span>🌍</span>
-              <span>All Hubs</span>
+              <span>{t('ui.allHubs')}</span>
             </span>
           </button>
 
@@ -318,7 +320,7 @@ export default function CaseStudiesMap() {
             )}
             <span className="relative z-10 flex items-center gap-1.5">
               <img src={FLAG_EU} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
-              <span>Europe (3)</span>
+              <span>{t('ui.europeCount')}</span>
             </span>
           </button>
 
@@ -343,7 +345,7 @@ export default function CaseStudiesMap() {
             )}
             <span className="relative z-10 flex items-center gap-1.5">
               <img src={FLAG_TW} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
-              <span>East Asia (1)</span>
+              <span>{t('ui.asiaCount')}</span>
             </span>
           </button>
         </div>
@@ -363,15 +365,15 @@ export default function CaseStudiesMap() {
                     <img src={FLAG_EU} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
-                        <span>Europe Hub</span>
+                        <span>{t('ui.europeHub')}</span>
                       </h4>
                       <p className="text-[10px] sm:text-[11px] text-navy-light font-medium">
-                        Riga (LV) · Rotterdam (NL) · Barcelona (ES)
+                        {['riga', 'rotterdam', 'barcelona'].map((slug) => t(`cities.${slug}.name`)).join(' · ')}
                       </p>
                     </div>
                   </div>
                   <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-primary text-white shadow-2xs shrink-0">
-                    3 Locations
+                    {t('ui.threeLocations')}
                   </span>
                 </div>
 
@@ -417,15 +419,15 @@ export default function CaseStudiesMap() {
                     <img src={FLAG_TW} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
-                        <span>East Asia Hub</span>
+                        <span>{t('ui.asiaHub')}</span>
                       </h4>
                       <p className="text-[10px] sm:text-[11px] text-navy-light font-medium">
-                        Taipei (Taiwan) & Surrounding Region
+                        {t('ui.taipeiRegion')}
                       </p>
                     </div>
                   </div>
                   <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#d6453d] text-white shadow-2xs shrink-0">
-                    1 Location
+                    {t('ui.oneLocation')}
                   </span>
                 </div>
 
@@ -475,15 +477,15 @@ export default function CaseStudiesMap() {
                   <img src={FLAG_EU} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
-                      Europe Hub — All 3 Neighbourhood Locations
+                      {t('ui.europeFull')}
                     </h4>
                     <p className="text-xs text-navy-light font-medium">
-                      Riga (Centra apkaime), Rotterdam (Lombardijen), Barcelona (Dreta de l'Eixample)
+                      {['riga', 'rotterdam', 'barcelona'].map((slug) => `${t(`cities.${slug}.name`)} (${t(`cities.${slug}.neighbourhood`)})`).join(', ')}
                     </p>
                   </div>
                 </div>
                 <span className="px-3 py-1 rounded-full text-xs font-bold bg-primary text-white shadow-2xs">
-                  Europe Region
+                  {t('about.europeTitle')}
                 </span>
               </div>
 
@@ -530,15 +532,15 @@ export default function CaseStudiesMap() {
                   <img src={FLAG_TW} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
-                      East Asia Hub — Taipei, Taiwan
+                      {t('ui.asiaFull')}
                     </h4>
                     <p className="text-xs text-navy-light font-medium">
-                      Ruian Subdistrict, Daan District, Taipei (Taiwan) & East Asian Region
+                      {t('ui.ruianRegion')}
                     </p>
                   </div>
                 </div>
                 <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#d6453d] text-white shadow-2xs">
-                  East Asia Region
+                  {t('ui.eastAsia')}
                 </span>
               </div>
 
@@ -581,7 +583,7 @@ export default function CaseStudiesMap() {
       <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 sm:px-6 py-3 border-t border-secondary/30 bg-cream/30">
         <div className="flex flex-wrap items-center gap-2 sm:gap-3">
           <span className="text-[10px] sm:text-[11px] font-bold text-navy/70 uppercase tracking-wider font-heading">
-            Locations:
+            {t('ui.locations')}
           </span>
           {cities.map((city) => {
             const pinColor = CITY_PIN_COLORS[city.slug] ?? city.color;
@@ -609,14 +611,14 @@ export default function CaseStudiesMap() {
                   className="w-3.5 h-3.5 rounded-full object-cover shrink-0 shadow-2xs"
                   aria-hidden="true"
                 />
-                <span>{city.name}</span>
+                <span>{t(`cities.${city.slug}.name`)}</span>
               </button>
             );
           })}
         </div>
 
         <p className="text-[10px] text-navy/40 font-medium tracking-wide">
-          Natural Earth · Geographically Accurate
+          {t('ui.mapAttribution')}
         </p>
       </div>
     </div>
@@ -637,6 +639,7 @@ function CityTooltip({
   onMouseEnter?: () => void;
   onMouseLeave?: () => void;
 }) {
+  const { t } = useTranslation();
   const tooltipRef = useRef<HTMLDivElement>(null);
   const [containerSize, setContainerSize] = useState<{
     w: number;
@@ -781,14 +784,14 @@ function CityTooltip({
         {/* Card info */}
         <div className="px-3 py-2.5 bg-white">
           <h4 className="font-bold text-navy text-sm leading-tight font-heading">
-            {tip.city.name}
+            {t(`cities.${tip.city.slug}.name`)}
           </h4>
           <p className="text-[11px] text-navy-light mt-0.5 font-medium truncate">
-            {tip.city.neighbourhood}
+            {t(`cities.${tip.city.slug}.neighbourhood`)}
           </p>
           <div className="mt-2 pt-1.5 border-t border-secondary/20 flex items-center justify-between text-primary">
             <span className="text-[10px] font-bold">
-              Explore case study
+              {t('ui.explore')}
             </span>
             <span className="text-xs" aria-hidden="true">
               →
@@ -867,6 +870,7 @@ function RegionSvg({
   onCityLeave,
   onCityClick,
 }: RegionSvgProps) {
+  const { t } = useTranslation();
   const gradientId = useMemo(
     () => `ocean-g-${Math.random().toString(36).slice(2, 8)}`,
     [],
@@ -991,7 +995,7 @@ function RegionSvg({
             onBlur={onCityLeave}
             role="button"
             tabIndex={0}
-            aria-label={`View ${city.name}, ${city.country} case study`}
+            aria-label={t('ui.exploreLabel', { city: t(`cities.${city.slug}.name`), country: t(`cities.${city.slug}.country`) })}
             onKeyDown={(e) => {
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault();
@@ -1046,7 +1050,7 @@ function RegionSvg({
                 strokeLinejoin: 'round',
               }}
             >
-              {city.name}
+              {t(`cities.${city.slug}.name`)}
             </text>
           </g>
         );

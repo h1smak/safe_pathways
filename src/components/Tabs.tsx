@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { useState, type ReactNode } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -13,6 +14,7 @@ interface TabsProps {
 }
 
 export default function Tabs({ tabs, defaultTab }: TabsProps) {
+  const { t } = useTranslation();
   const [activeId, setActiveId] = useState(defaultTab || tabs[0]?.id);
 
   return (
@@ -20,7 +22,7 @@ export default function Tabs({ tabs, defaultTab }: TabsProps) {
       <div
         className="flex flex-wrap gap-2 mb-8"
         role="tablist"
-        aria-label="Content sections"
+        aria-label={t('ui.contentSections')}
       >
         {tabs.map((tab) => (
           <button

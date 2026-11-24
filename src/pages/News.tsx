@@ -30,8 +30,8 @@ export default function News() {
   return (
     <>
       <SEO
-        title="News & Events"
-        description="Latest news, events, and publications from the SafePathways project on children's safe active mobility."
+        title={t('news.title')}
+        description={t('seo.news')}
       />
 
       {/* Hero */}
@@ -42,8 +42,8 @@ export default function News() {
         <div className="flex flex-wrap gap-6 items-start mb-10">
           {/* Type filter */}
           <div>
-            <label className="block text-sm font-semibold text-navy mb-2">Filter by type</label>
-            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by type">
+            <label className="block text-sm font-semibold text-navy mb-2">{t('ui.typeFilter')}</label>
+            <div className="flex flex-wrap gap-2" role="group" aria-label={t('ui.typeFilter')}>
               {typeFilters.map((f) => (
                 <button
                   key={f.value}
@@ -62,7 +62,7 @@ export default function News() {
 
           {/* City filter */}
           <div>
-            <label htmlFor="city-filter" className="block text-sm font-semibold text-navy mb-2">Filter by city</label>
+            <label htmlFor="city-filter" className="block text-sm font-semibold text-navy mb-2">{t('ui.cityFilter')}</label>
             <div className="relative inline-block">
               <select
                 id="city-filter"
@@ -70,9 +70,9 @@ export default function News() {
                 onChange={(e) => setCityFilter(e.target.value)}
                 className="appearance-none pr-9 px-4 py-2 rounded-xl border-2 border-secondary bg-white text-navy text-sm focus:border-primary outline-none cursor-pointer"
               >
-                <option value="all">All cities</option>
+                <option value="all">{t('cities.backToAll')}</option>
                 {cities.map((city) => (
-                  <option key={city.slug} value={city.slug}>{city.name}</option>
+                  <option key={city.slug} value={city.slug}>{t(`cities.${city.slug}.name`)}</option>
                 ))}
               </select>
               <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-navy/60">
@@ -96,7 +96,7 @@ export default function News() {
         {/* News grid */}
         {filtered.length === 0 ? (
           <div className="text-center py-16">
-            <p className="text-navy-light text-lg">No items match your filters. Try adjusting your selection.</p>
+            <p className="text-navy-light text-lg">{t('ui.noItems')}</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

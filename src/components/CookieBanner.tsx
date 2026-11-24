@@ -33,7 +33,7 @@ export default function CookieBanner() {
           transition={{ duration: 0.4, ease: 'easeOut' }}
           className="fixed bottom-0 left-0 right-0 z-50 p-4"
           role="dialog"
-          aria-label="Cookie consent"
+          aria-label={t('ui.consent')}
         >
           <div className="mx-auto max-w-4xl bg-white rounded-2xl shadow-xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4 border border-secondary">
             <p className="text-sm text-navy flex-1">

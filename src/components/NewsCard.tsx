@@ -1,3 +1,5 @@
+import { localeTags } from '../i18n';
+import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import type { NewsItem } from '../content/news';
@@ -14,7 +16,8 @@ const typeColors: Record<string, string> = {
 };
 
 export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
-  const formattedDate = new Date(item.date).toLocaleDateString('en-GB', {
+  const { t, i18n } = useTranslation();
+  const formattedDate = new Date(`${item.date}T12:00:00`).toLocaleDateString(localeTags[i18n.resolvedLanguage || 'en'] || 'en-GB', {
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -40,11 +43,11 @@ export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
                 typeColors[item.type] || 'bg-secondary text-primary'
               }`}
             >
-              {item.type}
+              {t(`news.type.${item.type}`)}
             </span>
             {item.city && (
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-accent-peach text-navy capitalize">
-                {item.city}
+                {t(`cities.${item.city}.name`)}
               </span>
             )}
           </div>
@@ -52,9 +55,9 @@ export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
             {formattedDate}
           </time>
           <h3 className="text-lg font-bold text-navy mt-2 group-hover:text-primary transition-colors">
-            {item.title}
+            {t(`newsContent.${item.id}.title`, { defaultValue: item.title })}
           </h3>
-          <p className="text-navy-light mt-3 text-sm line-clamp-3">{item.excerpt}</p>
+          <p className="text-navy-light mt-3 text-sm line-clamp-3">{t(`newsContent.${item.id}.excerpt`, { defaultValue: item.excerpt })}</p>
         </div>
       </Link>
     </motion.article>

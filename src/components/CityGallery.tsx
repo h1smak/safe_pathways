@@ -76,7 +76,7 @@ export default function CityGallery({ city }: { city: CityData }) {
   };
 
   return (
-    <section id="gallery" tabIndex={-1} className="city-gallery city-content-section" aria-labelledby="city-gallery-heading" aria-roledescription="carousel">
+    <section id="gallery" tabIndex={-1} className="city-gallery city-content-section" aria-labelledby="city-gallery-heading" aria-roledescription={t('ui.carousel')}>
       <div className="city-gallery-header">
         <h2 id="city-gallery-heading">{t('cities.gallery')}</h2>
         <div className="city-gallery-controls">
@@ -91,18 +91,18 @@ export default function CityGallery({ city }: { city: CityData }) {
         }
       }}>
         {photos.length ? photos.map((photo, index) => (
-          <div className="city-gallery-slide" key={photo.src} role="group" aria-roledescription="slide" aria-label={`${index + 1} / ${photos.length}`}>
+          <div className="city-gallery-slide" key={photo.src} role="group" aria-roledescription={t('ui.slide')} aria-label={`${index + 1} / ${photos.length}`}>
             <img
               src={resolveAssetUrl(photo.src)}
               srcSet={`${resolveAssetUrl(photo.src)} 640w, ${resolveAssetUrl(photo.large)} 1280w`}
               sizes="(max-width: 767px) 86vw, (max-width: 1208px) calc((100vw - 80px) / 3), 376px"
               width="640" height="480"
-              alt={`${city.name} — ${city.neighbourhood}, ${t('cities.photo')} ${photo.slot}`}
+              alt={`${t(`cities.${city.slug}.name`)} - ${t(`cities.${city.slug}.neighbourhood`)}, ${t('cities.photo')} ${photo.slot}`}
               className="city-photo-image" loading="lazy" decoding="async"
             />
           </div>
         )) : (
-          <div className="city-gallery-slide" role="group" aria-roledescription="slide" aria-label="1 / 1">
+          <div className="city-gallery-slide" role="group" aria-roledescription={t('ui.slide')} aria-label="1 / 1">
             <CityImage city={city} imgClassName="city-photo-image" />
           </div>
         )}

@@ -1,36 +1,38 @@
+import { useTranslation } from 'react-i18next';
 import PolicyPage from '../components/PolicyPage';
 
 export default function Cookies() {
+  const { t } = useTranslation();
   return (
     <PolicyPage
-      title="Cookie Policy"
-      description="SafePathways Cookie Policy – We use only essential cookies. No tracking or advertising cookies."
-      introduction="This website uses only essential cookies that are strictly necessary for the website to function properly."
+      title={t('footer.cookies')}
+      description={t('policy.cookiesDescription')}
+      introduction={t('policy.cookiesIntro')}
       sections={[
         {
           id: 'cookies-about',
-          title: 'What Are Cookies?',
-          content: <p>Cookies are small text files stored on your device when you visit a website. They help the website remember your preferences and provide basic functionality.</p>,
+          title: t('policy.cookiesAbout'),
+          content: <p>{t('policy.cookiesText')}</p>,
         },
         {
           id: 'cookies-used',
-          title: 'Cookies We Use',
+          title: t('policy.cookiesUsed'),
           content: (
             <div className="policy-cookie-table">
               <table>
-                <caption className="sr-only">Cookies used by this website, their purpose, and duration</caption>
+                <caption className="sr-only">{t('policy.cookiesCaption')}</caption>
                 <colgroup><col className="policy-cookie-name" /><col className="policy-cookie-purpose" /><col className="policy-cookie-duration" /></colgroup>
-                <thead><tr><th scope="col">Cookie</th><th scope="col">Purpose</th><th scope="col">Duration</th></tr></thead>
+                <thead><tr><th scope="col">{t('policy.cookie')}</th><th scope="col">{t('policy.purpose')}</th><th scope="col">{t('policy.duration')}</th></tr></thead>
                 <tbody>
                   <tr>
                     <th scope="row"><code>safepathways_cookies_accepted</code></th>
-                    <td>Remembers your cookie consent preference</td>
-                    <td>Persistent</td>
+                    <td>{t('policy.consentPurpose')}</td>
+                    <td>{t('policy.persistent')}</td>
                   </tr>
                   <tr>
                     <th scope="row"><code>i18nextLng</code></th>
-                    <td>Remembers your language preference</td>
-                    <td>Persistent</td>
+                    <td>{t('policy.languagePurpose')}</td>
+                    <td>{t('policy.persistent')}</td>
                   </tr>
                 </tbody>
               </table>
@@ -39,11 +41,11 @@ export default function Cookies() {
         },
         {
           id: 'cookies-tracking',
-          title: 'No Tracking',
-          content: <p>We do not use any analytics, tracking, or advertising cookies. Your browsing behaviour is not monitored or shared with third parties.</p>,
+          title: t('policy.noTracking'),
+          content: <p>{t('policy.noTrackingText')}</p>,
         },
       ]}
-      related={[{ to: '/privacy', label: 'Privacy Policy' }, { to: '/accessibility', label: 'Accessibility' }]}
+      related={[{ to: '/privacy', label: t('footer.privacy') }, { to: '/accessibility', label: t('footer.accessibility') }]}
     />
   );
 }

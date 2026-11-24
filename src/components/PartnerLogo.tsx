@@ -1,4 +1,5 @@
 import { useState, useMemo, useRef, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
 import type { Partner } from '../content/partners';
 
 interface PartnerLogoProps {
@@ -23,6 +24,7 @@ export default function PartnerLogo({
   className = '',
   imgClassName = '',
 }: PartnerLogoProps) {
+  const { t } = useTranslation();
   const imgRef = useRef<HTMLImageElement | null>(null);
 
   // Generate prioritized candidate image paths to try
@@ -106,7 +108,7 @@ export default function PartnerLogo({
         ref={imgRef}
         key={currentSrc}
         src={currentSrc}
-        alt={`${partner.name} logo`}
+        alt={t('ui.logo', { name: partner.name })}
         width={128}
         height={128}
         decoding="async"

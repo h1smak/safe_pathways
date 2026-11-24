@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { useState, useMemo, useRef, useEffect } from 'react';
 import type { CityData } from '../content/cities';
 
@@ -18,6 +19,7 @@ export default function CityImage({
   alt,
   showFallbackIcon = true,
 }: CityImageProps) {
+  const { t } = useTranslation();
   const imgRef = useRef<HTMLImageElement | null>(null);
 
   // Generate candidate image paths in priority order
@@ -97,7 +99,7 @@ export default function CityImage({
         ref={imgRef}
         key={currentSrc}
         src={currentSrc}
-        alt={alt || `${city.name}, ${city.country} – SafePathways case study neighbourhood ${city.neighbourhood}`}
+        alt={alt ?? t('ui.cityImage', { city: t(`cities.${city.slug}.name`), country: t(`cities.${city.slug}.country`), neighbourhood: t(`cities.${city.slug}.neighbourhood`) })}
         decoding="async"
         onError={handleImageError}
         className={`w-full h-full object-cover ${imgClassName}`}

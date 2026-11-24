@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { localeTags } from '../i18n';
 
 interface SEOProps {
   title: string;
@@ -10,11 +12,10 @@ interface SEOProps {
 }
 
 export default function SEO({ title, description, image, type = 'website' }: SEOProps) {
+  const { i18n } = useTranslation();
   const location = useLocation();
   const siteUrl = 'https://safepathways.eu'; // TODO: Replace with actual URL
-  const fullTitle = title === 'Home'
-    ? 'SafePathways – Safe Active Mobility for Children'
-    : `${title} | SafePathways`;
+  const fullTitle = `${title} | SafePathways`;
   const url = `${siteUrl}${location.pathname}`;
   const ogImage = image || `${siteUrl}/og-image.jpg`; // TODO: Create OG image
 
@@ -36,6 +37,7 @@ export default function SEO({ title, description, image, type = 'website' }: SEO
       <meta property="og:url" content={url} />
       <meta property="og:image" content={ogImage} />
       <meta property="og:site_name" content="SafePathways" />
+      <meta property="og:locale" content={(localeTags[i18n.resolvedLanguage || 'en'] || 'en-GB').replace('-', '_')} />
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />

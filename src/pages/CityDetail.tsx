@@ -15,7 +15,7 @@ export default function CityDetail() {
   if (!city) {
     return (
       <section className="city-not-found city-container">
-        <h1>City not found</h1>
+        <h1>{t('ui.cityNotFound')}</h1>
         <Link to="/cities" className="city-back"><ArrowIcon direction="left" />{t('cities.backToAll')}</Link>
       </section>
     );
@@ -31,7 +31,7 @@ export default function CityDetail() {
 
   return (
     <article className="city-detail" data-city={city.slug} style={{ '--city-color': city.color } as CSSProperties}>
-      <SEO title={`${city.name} – ${city.neighbourhood}`} description={t(`${prefix}.description`)} />
+      <SEO title={`${t(`${prefix}.name`)} - ${t(`${prefix}.neighbourhood`)}`} description={t(`${prefix}.description`)} />
 
       <section className="city-hero">
         <div className="city-container">
@@ -84,7 +84,7 @@ export default function CityDetail() {
         <section id="team" tabIndex={-1} className="city-team city-content-section">
           <h2>{t('cities.localTeam')}</h2>
           <div className="city-team-list">
-            {['Researcher 1', 'Researcher 2', 'Local Coordinator'].map((name) => (
+            {[t('ui.researcher', { number: 1 }), t('ui.researcher', { number: 2 }), t('ui.coordinator')].map((name) => (
               <div key={name} className="city-team-member">
                 <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                   <circle cx="16" cy="11" r="5" />

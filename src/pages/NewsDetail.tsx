@@ -1,3 +1,4 @@
+import { localeTags } from '../i18n';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
@@ -11,8 +12,14 @@ import { cities } from '../content/cities';
 
 export default function NewsDetail() {
   const { id } = useParams<{ id: string }>();
-  const { t } = useTranslation();
-  const article = newsItems.find((item) => item.id === id);
+  const { t, i18n } = useTranslation();
+  const source = newsItems.find((item) => item.id === id);
+  const article = source ? {
+    ...source,
+    title: t(`newsContent.${source.id}.title`, { defaultValue: source.title }),
+    excerpt: t(`newsContent.${source.id}.excerpt`, { defaultValue: source.excerpt }),
+    content: typeof source.content === 'string' ? t(`newsContent.${source.id}.content`, { defaultValue: source.content }) : source.content,
+  } : undefined;
 
   if (!article) {
     return (
@@ -34,7 +41,7 @@ export default function NewsDetail() {
   const words = blocks.flatMap((block) => block.type === 'paragraph' || block.type === 'heading' ? [block.text] : []).join(' ').trim().split(/\s+/).length;
   const minutes = Math.max(1, Math.ceil(words / 200));
   const city = cities.find((item) => item.slug === article.city);
-  const formattedDate = new Date(`${article.date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const formattedDate = new Date(`${article.date}T12:00:00`).toLocaleDateString(localeTags[i18n.resolvedLanguage || 'en'] || 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   const typeLabel = t(`news.type.${article.type}`);
   const related = newsItems.filter((item) => item.id !== article.id)
     .sort((a, b) => Number(b.type === article.type) - Number(a.type === article.type) || b.date.localeCompare(a.date)).slice(0, 2);
@@ -52,7 +59,7 @@ export default function NewsDetail() {
               <span className={`news-type news-type-${article.type}`}>{typeLabel}</span>
               <time dateTime={article.date}>{formattedDate}</time>
               <span>{t('news.readTime', { count: minutes })}</span>
-              {city && <Link to={`/cities/${city.slug}`}>{city.name}</Link>}
+              {city && <Link to={`/cities/${city.slug}`}>{t(`cities.${city.slug}.name`)}</Link>}
             </div>
             <h1 id="article-title">{article.title}</h1>
             <p className="news-article-lead">{article.excerpt}</p>
@@ -80,7 +87,7 @@ export default function NewsDetail() {
         </article>
         <footer className="news-article-footer">
           <Link to="/news" className="news-back"><ArrowIcon direction="left" />{t('news.allNews')}</Link>
-          {city && <Link to={`/cities/${city.slug}`} className="news-back">{t('news.exploreCity', { city: city.name })}<ArrowIcon /></Link>}
+          {city && <Link to={`/cities/${city.slug}`} className="news-back">{t('news.exploreCity', { city: t(`cities.${city.slug}.name`) })}<ArrowIcon /></Link>}
         </footer>
         {related.length > 0 && (
           <section className="news-related" aria-labelledby="related-news-heading">

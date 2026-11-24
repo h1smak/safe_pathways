@@ -26,7 +26,7 @@ export default function Footer() {
             <Link
               to="/"
               className="inline-block no-underline mb-5 group"
-              aria-label="SafePathways home"
+              aria-label={t('ui.home')}
             >
               <BrandLogo className="h-12 sm:h-14 md:h-16 w-auto transition-transform duration-200 group-hover:scale-105" />
             </Link>
@@ -111,7 +111,7 @@ export default function Footer() {
                 <a
                   href="#"
                   className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
-                  aria-label="Follow us on Facebook"
+                  aria-label={t('ui.follow', { platform: 'Facebook' })}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
@@ -120,7 +120,7 @@ export default function Footer() {
                 <a
                   href="#"
                   className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
-                  aria-label="Follow us on LinkedIn"
+                  aria-label={t('ui.follow', { platform: 'LinkedIn' })}
                 >
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -146,7 +146,7 @@ export default function Footer() {
               />
               <div
                 className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
-                aria-label="European Union emblem"
+                aria-label={t('ui.euEmblem')}
               >
                 <svg width="34" height="24" viewBox="0 0 32 22" aria-hidden="true">
                   <rect width="32" height="22" rx="2" fill="#003399" />
@@ -178,7 +178,7 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-navy-light">
             <p>
-              Copyright © {year}, SafePathways
+              {t('footer.copyright', { year })}
             </p>
             <Link
               to="/privacy"

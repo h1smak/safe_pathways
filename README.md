@@ -33,12 +33,14 @@ SafePathways is an EU-funded research project studying how children aged 7–18 
 
 The content is stored in static files to make it easy for researchers to edit without touching the React code.
 
-- **Translations / Main Text:** Edit `src/i18n/locales/en.json` (and other languages as they are added). This file controls the text for the navigation, footer, forms, and general page structure.
+- **Translations / Main Text:** Edit the matching catalog in `src/i18n/locales/`: English (`en.json`), Latvian (`lv.json`), Dutch (`nl.json`), Spanish (`es.json`), and Traditional Chinese (`zh.json`). These files cover page content, navigation, forms, accessibility labels, policies, partner roles, and news. Keep translation keys, array lengths, and placeholders such as `{{city}}` consistent across languages. Official institution names remain in their original language.
 - **Cities & Case Studies:** Edit `src/content/cities.ts`.
-- **News & Events:** Edit `src/content/news.ts`. Add new objects to the array following the existing format. Use `\n\n` for paragraphs in the `content` field.
+- **News & Events:** Edit metadata (dates, types, city slugs and media) in `src/content/news.ts`. Existing article copy lives under `newsContent.<article-id>` in each language catalog. When adding articles, add their title, excerpt and content to all catalogs and reference the English copy from the news object. Use `\n\n` for paragraphs. Future untranslated articles fall back to their English source.
 - **Partners:** Edit `src/content/partners.ts`.
 
 Search for `TODO:` in the codebase to find placeholders that need to be updated with real content (e.g. actual EU funding emblem, partner logos, social media links).
+
+Run `npm run check:locales` to check translation coverage, placeholders, plural forms and regional language detection. The language selector saves the chosen language locally. A `?lng=lv` query before the hash route (for example, `?lng=lv#/cities`) can select a language for a direct link. Chinese uses Traditional Chinese, with `zh-TW` dates and `zh-Hant` document language.
 
 ## Deployment
 

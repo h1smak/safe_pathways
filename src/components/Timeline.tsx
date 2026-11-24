@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 
 interface TimelineItem {
@@ -24,8 +25,9 @@ const statusDotColors = {
 };
 
 export default function Timeline({ items }: TimelineProps) {
+  const { t } = useTranslation();
   return (
-    <div className="relative" role="list" aria-label="Project timeline">
+    <div className="relative" role="list" aria-label={t('about.timelineTitle')}>
       {/* Vertical line */}
       <div
         className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 bg-secondary"

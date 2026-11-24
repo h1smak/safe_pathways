@@ -1,0 +1,433 @@
+{
+  "nav": {
+    "about": "El proyecto",
+    "caseStudies": "Casos de estudio",
+    "partners": "Socios",
+    "news": "Noticias y eventos",
+    "contact": "Contacto",
+    "languageSwitcher": "Idioma"
+  },
+  "home": {
+    "heroTitle": "Caminos seguros para \ncada niño y niña",
+    "heroSubtitle": "Perspectivas interculturales y conceptos codiseñados para la movilidad cotidiana segura del alumnado en ciudades europeas y de Asia Oriental",
+    "heroCta": "Explora nuestras ciudades",
+    "heroCtaSecondary": "Más información",
+    "citiesTitle": "Nuestras ciudades",
+    "citiesSubtitle": "Cuatro barrios, cuatro historias sobre cómo se desplazan los niños y niñas",
+    "newsTitle": "Últimas noticias",
+    "newsSubtitle": "Novedades del proyecto SafePathways",
+    "partnersTitle": "Nuestros socios",
+    "partnersSubtitle": "Un consorcio europeo y asiático que impulsa el cambio"
+  },
+  "about": {
+    "title": "Acerca de SafePathways",
+    "subtitle": "Comprender cómo la infancia se mueve por su entorno",
+    "challengeTitle": "Nuestra misión",
+    "challengeText": "SafePathways aborda la dependencia del automóvil, la contaminación urbana y el sedentarismo mediante el apoyo a ciudades más seguras, saludables y adaptadas a la infancia. Promovemos la movilidad activa y autónoma en la vida cotidiana de los niños y niñas, favoreciendo su salud, bienestar y autonomía.",
+    "contextTitle": "Europa y Taiwán",
+    "contextText": "SafePathways explora cómo la confianza interpersonal e intergeneracional, las relaciones informales y el entorno construido pueden favorecer la movilidad activa y autónoma infantil. El proyecto compara las experiencias de niños, niñas y familias en Riga, Róterdam, Barcelona y Taipéi para comprender cómo los contextos sociales y culturales locales influyen en la percepción de seguridad y las decisiones de movilidad.",
+    "aimsTitle": "Objetivos del proyecto",
+    "aim1": "Comprender cómo los niños y niñas de 7 a 18 años perciben sus barrios y se desplazan por ellos",
+    "aim2": "Identificar las barreras socioculturales y físicas para una movilidad activa y autónoma segura",
+    "aim3": "Crear enfoques junto con la infancia, las familias y las comunidades vecinales",
+    "aim4": "Comparar los resultados de ciudades europeas y taiwanesas para extraer conocimientos transferibles",
+    "aim5": "Desarrollar marcos transferibles y herramientas prácticas con responsables de políticas municipales",
+    "methodologyTitle": "Metodología",
+    "method1Title": "Mapeo colaborativo",
+    "method1Text": "Los niños y niñas cartografían rutas y lugares cotidianos, toman fotografías y documentan sus experiencias en cuadernos de movilidad. El método de mapeo colaborativo incluye debatir y priorizar estas experiencias junto con la infancia.",
+    "method2Title": "Cocreación",
+    "method2Text": "Mediante paseos exploratorios y talleres participativos se implica a la infancia, las familias y las comunidades locales en el diagnóstico, diseño y evaluación de sus entornos.",
+    "method3Title": "Comparación entre ciudades",
+    "method3Text": "La comparación de factores socioculturales y espaciales entre los casos de estudio permite comprender tanto la seguridad objetiva como su percepción por parte de la infancia y las familias.",
+    "timelineTitle": "Cronograma del proyecto",
+    "wp1": "Mapeo colaborativo de la movilidad cotidiana infantil",
+    "wp1Desc": "TU Delft dirige el mapeo colaborativo con niños, niñas y familias. La guía de talleres prevé actividades para el curso escolar 2026-2027.",
+    "wp2": "Cocreación de conceptos de movilidad",
+    "wp2Desc": "TU Delft y la Universitat Ramon Llull codirigen los talleres previstos para proponer soluciones, evaluar su viabilidad y priorizar propuestas.",
+    "wp3": "Análisis y perspectivas interculturales",
+    "wp3Desc": "La Universidad Nacional de Taiwán dirige el desarrollo de una metodología comparativa para cuatro lugares; el marco de septiembre de 2026 sigue en elaboración.",
+    "wp4": "Formulación y difusión de conceptos y recomendaciones",
+    "wp4Desc": "La Universidad Técnica de Riga dirige la transferencia de conocimiento, las publicaciones, las guías de diseño y las recomendaciones de políticas del plan del proyecto 2026-2028.",
+    "europeTitle": "Europa",
+    "europeText": "Tres casos de estudio europeos sobre las condiciones físicas y sociales de la movilidad",
+    "taiwanTitle": "Taiwán",
+    "taiwanText": "Un caso de estudio en Taipéi sobre movilidad cotidiana y su contexto cultural",
+    "contextSummary": "SafePathways compara los entornos físicos y sociales de cuatro ciudades"
+  },
+  "cities": {
+    "title": "Casos de estudio",
+    "subtitle": "Exploramos cuatro barrios de Europa y Asia",
+    "mapPrompt": "Haz clic en un marcador para explorar una ciudad",
+    "localTeam": "Equipo local",
+    "localContext": "Contexto local",
+    "research": "Investigación",
+    "onThisPage": "En esta página",
+    "teamDetailsSoon": "Próximamente, información del equipo",
+    "findings": "Resultados del mapeo colaborativo",
+    "outputs": "Resultados de la cocreación",
+    "gallery": "Galería",
+    "backToAll": "Todas las ciudades",
+    "previousPhoto": "Foto anterior",
+    "nextPhoto": "Foto siguiente",
+    "photo": "Foto",
+    "riga": {
+      "name": "Riga",
+      "neighbourhood": "Centra apkaime",
+      "country": "Letonia",
+      "description": "Centra apkaime es el distrito central histórico de Riga, organizado en una trama de calles rectangular. Instituciones educativas, oficinas, comercios, espacios culturales, parques y edificios residenciales históricos comparten el área con importantes nodos de transporte público y un intenso tráfico peatonal, ciclista y motorizado.",
+      "context": "El informe estratégico local de Riga describe una planificación de la movilidad centrada principalmente en el automóvil y señala la falta de datos fiables sobre los desplazamientos a pie, en bicicleta y de la infancia. La evaluación del consorcio de junio de 2026 destacó la amplia cobertura de transporte público y la vegetación, junto con el tráfico en horas punta, el aparcamiento limitado para bicicletas y los viajes escolares desde fuera del barrio.",
+      "findingsText": "En el taller del 2 de octubre de 2026 en la escuela primaria V. Zālītis, los niños y niñas dibujaron mapas mentales de sus trayectos a la escuela y señalaron en grupos lugares que les gustaban o les desagradaban en sus alrededores. El registro del taller indica que la mayoría vivía fuera del barrio del Centro, algunos incluso fuera de Riga; varios lugares señalados también quedaban fuera del área cartografiada de 800 metros.",
+      "outputsText": "Los resultados previstos de la cocreación incluyen propuestas de la infancia y las familias, una evaluación de viabilidad con profesionales y una priorización conjunta de las propuestas. Son los siguientes pasos definidos en el plan de trabajo de WP4 de octubre de 2026."
+    },
+    "rotterdam": {
+      "name": "Róterdam",
+      "neighbourhood": "Lombardijen",
+      "country": "Países Bajos",
+      "description": "Lombardijen es un barrio de tipo ciudad jardín de posguerra en el sur de Róterdam, construido en los años sesenta. Combina viviendas adosadas de poca altura y bloques de pisos con espacios verdes, calles anchas, escuelas, comercios y servicios alrededor de Spinozapark. Las distancias son relativamente cortas, mientras que la infraestructura viaria está orientada al automóvil.",
+      "context": "El caso de estudio de Róterdam se basa en la colaboración entre TU Delft, el Ayuntamiento de Róterdam y la escuela primaria De Catamaran. La escuela está en Homerusbuurt, junto a Molièrebuurt, dos áreas prioritarias en la visión del barrio para 2040. La evaluación de la ciudad de octubre de 2026 identifica problemas de seguridad vial en los principales ejes de tráfico, especialmente Pascalweg y Spinozaweg.",
+      "findingsText": "Como preparación para el mapeo colaborativo, el análisis DAFO del consorcio de junio de 2026 identificó las distancias cortas, los espacios verdes y la infraestructura ciclista como fortalezas. También señaló la importancia persistente del automóvil, los recursos limitados y la preocupación por la seguridad y su percepción. Son evaluaciones del consorcio sobre las condiciones locales, no resultados comunicados por la infancia.",
+      "outputsText": "El proceso previsto de cocreación se apoyará en el mapeo colaborativo para desarrollar propuestas de movilidad con niños, niñas, familias y docentes. Los profesionales evaluarán la viabilidad antes de priorizar conjuntamente las propuestas. TU Delft y la Universitat Ramon Llull codirigen este trabajo."
+    },
+    "barcelona": {
+      "name": "Barcelona",
+      "neighbourhood": "La Dreta de l'Eixample",
+      "country": "España",
+      "description": "La Dreta de l’Eixample es un barrio céntrico densamente poblado con una trama de calles en cuadrícula, manzanas octogonales y esquinas achaflanadas. Su entorno compacto y de usos mixtos favorece los desplazamientos a pie y el transporte público, mientras que la contaminación del tráfico y la presión turística afectan a la calidad de vida. El uso de la bicicleta entre menores sigue siendo limitado.",
+      "context": "El análisis comparativo de Barcelona identifica el volumen de tráfico, la contaminación atmosférica y acústica, los cruces peligrosos y la fragmentación de la infraestructura ciclista como barreras para la movilidad activa. El informe estratégico local describe Protegim les Escoles como un programa de 2020-2023 para mejorar los entornos escolares mediante medidas de pacificación del tráfico, accesibilidad y mejora ambiental.",
+      "findingsText": "El análisis DAFO del consorcio de junio de 2026 identificó como fortalezas un barrio denso y multifuncional y la asignación de escuelas basada en la proximidad. Destacó como debilidades la densidad del tráfico, el ruido, la contaminación y la falta de espacios verdes y zonas de juego. El plan de adaptación del mapeo colaborativo de Barcelona propone mapas grupales de los barrios y rutas individuales con lugares que gustan o desagradan al alumnado.",
+      "outputsText": "El plan de trabajo de WP4 de octubre de 2026 prevé talleres para desarrollar propuestas con la infancia y las familias, evaluar su viabilidad con profesionales y priorizarlas conjuntamente. El plan se centra en desarrollar y priorizar conceptos de movilidad."
+    },
+    "taipei": {
+      "name": "Taipéi",
+      "neighbourhood": "Subdistrito de Ruian",
+      "country": "Taiwán",
+      "description": "El subdistrito de Ruian, en el distrito de Da’an de Taipéi, combina espacios residenciales, comerciales y recreativos con edificios altos y construcciones tradicionales de poca altura. Cuenta con biblioteca, hospital municipal, mercado tradicional y centros de educación primaria y secundaria. La creciente densidad edificatoria y la congestión del tráfico plantean retos para la calidad de vida y del aire.",
+      "context": "El informe estratégico local de Taipéi describe programas de mejora del entorno viario de los barrios y carriles de acceso escolar destinados a ampliar el espacio peatonal y reducir los conflictos con los vehículos. El equipo de NTU estudia la movilidad cotidiana en Ruian con la Escuela Secundaria Municipal Da’an de Taipéi, analizando cómo el contexto cultural, las instituciones y las prácticas cotidianas influyen en la movilidad infantil.",
+      "findingsText": "El análisis DAFO del consorcio de junio de 2026 identificó la base educativa e institucional, la densidad urbana y el sistema de bicicletas compartidas como fortalezas. También señaló como retos las condiciones orientadas al automóvil y la protección o intervención familiar. Esta evaluación sirvió para preparar el mapeo colaborativo y no establece resultados del mapeo de rutas realizado por la infancia.",
+      "outputsText": "La cocreación prevista utilizará los resultados de fases anteriores de investigación para desarrollar propuestas de movilidad con la infancia, las familias y el profesorado. El plan de trabajo de octubre de 2026 incluye una evaluación profesional de viabilidad y la priorización conjunta de propuestas; el análisis intercultural comparará las perspectivas de los cuatro casos de estudio."
+    }
+  },
+  "results": {
+    "title": "Resultados esperados del proyecto",
+    "subtitle": "Investigación, actividades comunitarias y recursos prácticos previstos para una movilidad activa más segura.",
+    "academic": {
+      "label": "Investigación",
+      "title": "Investigación y evidencia comparativa",
+      "text": "La investigación comunitaria construirá una base de evidencia sobre los factores socioculturales y espaciales que afectan a la movilidad infantil, la seguridad objetiva y la percepción de seguridad.",
+      "items": [
+        "Datos de referencia e informes exploratorios de casos de estudio que reflejen el contexto de cada ciudad.",
+        "Mapas mentales y colaborativos elaborados con la infancia, las familias y las comunidades vecinales.",
+        "Una revisión sistemática de la literatura, una metodología de cocreación finalizada y un marco de análisis cultural comparativo de la seguridad infantil.",
+        "Al menos seis envíos previstos a revistas científicas y presentaciones en congresos nacionales e internacionales."
+      ]
+    },
+    "community": {
+      "label": "Participación comunitaria",
+      "title": "Conectar a las comunidades con quienes toman decisiones",
+      "text": "La participación comunitaria es esencial para el proyecto. Las actividades previstas conectarán a familias, escuelas, comunidades vecinales y organismos municipales.",
+      "items": [
+        "Exposiciones locales para compartir la investigación con las comunidades.",
+        "Eventos comunitarios que incorporen las experiencias locales al debate.",
+        "Mesas redondas que conecten a residentes, agentes educativos y organismos municipales."
+      ]
+    },
+    "guidelines": {
+      "label": "Herramientas y guías",
+      "title": "Recursos prácticos para aplicar y reutilizar",
+      "text": "El proyecto transformará sus aprendizajes en herramientas para autoridades locales, profesionales de la planificación, escuelas y promotores de la movilidad.",
+      "items": [
+        "Guías de diseño urbano para entornos más seguros y adaptados a la infancia.",
+        "Un repositorio de buenas prácticas y paquetes educativos para clases, talleres y campañas comunitarias.",
+        "Se prevén herramientas y documentos de políticas en neerlandés, letón, chino, catalán, español e inglés."
+      ]
+    },
+    "policy": {
+      "label": "Políticas",
+      "title": "Apoyo a la planificación municipal de la movilidad",
+      "text": "Los marcos transferibles y las herramientas de políticas ayudarán a los municipios a incorporar la capacidad de acción y las experiencias de la infancia en la planificación urbana y de la movilidad.",
+      "items": [
+        "Orientaciones de políticas basadas en la investigación comunitaria.",
+        "Métodos para involucrar a la infancia, las familias y las comunidades vecinales en el rediseño de calles y las intervenciones en zonas escolares.",
+        "Enfoques de planificación que consideren la seguridad física junto con la percepción de seguridad de la infancia y las familias."
+      ]
+    }
+  },
+  "partners": {
+    "title": "Nuestros socios",
+    "subtitle": "Un consorcio multidisciplinar que trabaja por unas calles más seguras"
+  },
+  "news": {
+    "title": "Noticias y eventos",
+    "subtitle": "Mantente al día con SafePathways",
+    "filterAll": "Todo",
+    "filterNews": "Noticias",
+    "filterEvents": "Eventos",
+    "filterPublications": "Publicaciones",
+    "readMore": "Leer más →",
+    "backToNews": "Volver a noticias",
+    "allNews": "Todas las noticias y eventos",
+    "readTime_one": "{{count}} min de lectura",
+    "readTime_other": "{{count}} min de lectura",
+    "readTime_many": "{{count}} min de lectura",
+    "type": {
+      "news": "Noticia",
+      "event": "Evento",
+      "publication": "Publicación"
+    },
+    "downloads": "Archivos y publicaciones",
+    "downloadsHint": "Documentos y recursos complementarios de este artículo.",
+    "downloadFile": "Descargar archivo",
+    "openFile": "Abrir archivo en una pestaña nueva",
+    "openImage": "Abrir imagen en una pestaña nueva: {{description}}",
+    "imageUnavailable": "Imagen no disponible",
+    "moreUpdates": "Más de SafePathways",
+    "exploreCity": "Explora {{city}}",
+    "notFound": "Artículo no encontrado",
+    "notFoundText": "Es posible que este artículo se haya trasladado. Consulta nuestras últimas noticias, eventos y publicaciones."
+  },
+  "contact": {
+    "title": "Contacta con nosotros",
+    "subtitle": "Ponte en contacto con el equipo de SafePathways",
+    "formName": "Tu nombre",
+    "formEmail": "Correo electrónico",
+    "formCity": "Ciudad relacionada (opcional)",
+    "formMessage": "Tu mensaje",
+    "formSubmit": "Enviar mensaje",
+    "formSubmitting": "Enviando mensaje...",
+    "formSuccess": "¡Gracias por tu mensaje! Se ha entregado correctamente a la dirección del proyecto SafePathways.",
+    "formSendAnother": "Enviar otro mensaje",
+    "formError": "No hemos podido entregar tu mensaje automáticamente. Puedes intentarlo de nuevo o enviarlo directamente desde tu aplicación de correo.",
+    "formSendDirect": "Enviar desde la aplicación de correo",
+    "formTryAgain": "Volver a intentarlo",
+    "copyEmail": "Copiar correo",
+    "emailCopied": "¡Copiado al portapapeles!",
+    "infoTitle": "Otras formas de contacto",
+    "emailLabel": "Correo de la dirección del proyecto",
+    "socialLabel": "Síguenos"
+  },
+  "footer": {
+    "tagline": "Calles más seguras para la infancia en Europa y Asia.",
+    "navigation": "Navegación",
+    "getInTouch": "Contacta con nosotros",
+    "fundingText": "SafePathways está financiado por el programa Driving Urban Transitions, cofinanciado por la Comisión Europea en virtud del acuerdo de subvención F-DUT-2024-0052, y por las respectivas agencias de financiación de la investigación de los países socios. Los puntos de vista y opiniones expresados son exclusivamente los de sus autores y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad otorgante pueden ser consideradas responsables de ellos.",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "accessibility": "Accesibilidad",
+    "copyright": "© {{year}} Consorcio SafePathways. Todos los derechos reservados."
+  },
+  "cookie": {
+    "message": "Solo utilizamos cookies esenciales para el funcionamiento de este sitio web. No utilizamos cookies de seguimiento ni publicitarias.",
+    "accept": "Aceptar",
+    "learnMore": "Más información"
+  },
+  "common": {
+    "loading": "Cargando…",
+    "error": "Se ha producido un error. Inténtalo de nuevo.",
+    "backToTop": "Volver arriba"
+  },
+  "audiences": {
+    "title": "A quién se dirige el proyecto",
+    "subtitle": "Recursos para quienes dan forma a la movilidad cotidiana infantil.",
+    "education": {
+      "title": "Escuelas y comunidades",
+      "text": "El profesorado, las asociaciones de familias y los promotores de la movilidad podrán utilizar materiales educativos y recursos en los idiomas locales en clases, talleres y campañas por unas calles escolares más seguras."
+    },
+    "research": {
+      "title": "Personal investigador",
+      "text": "Quienes investigan en salud pública, estudios urbanos y geografía podrán aprovechar los resultados en investigaciones comparativas y en la docencia universitaria sobre entornos adaptados a la infancia."
+    },
+    "practice": {
+      "title": "Profesionales de la planificación y el diseño",
+      "text": "Urbanistas, arquitectos e ingenieros de tráfico dispondrán de métodos para incorporar las perspectivas de la infancia y las familias en el rediseño de calles y las intervenciones en zonas escolares."
+    },
+    "municipalities": {
+      "title": "Gobiernos municipales",
+      "text": "Responsables de políticas y de planificación del transporte podrán utilizar los marcos del proyecto para incluir la capacidad de acción y la seguridad infantil en la planificación de la movilidad y la transformación de calles."
+    }
+  },
+  "ui": {
+    "skip": "Saltar al contenido principal",
+    "mainNav": "Navegación principal",
+    "mobileNav": "Navegación móvil",
+    "home": "Inicio de SafePathways",
+    "closeNav": "Cerrar menú de navegación",
+    "openNav": "Abrir menú de navegación",
+    "follow": "Síguenos en {{platform}}",
+    "euEmblem": "Emblema de la Unión Europea",
+    "consent": "Consentimiento de cookies",
+    "visit": "Visitar sitio web",
+    "visitLabel": "Visitar el sitio web de {{name}} (se abre en una pestaña nueva)",
+    "explore": "Explorar caso de estudio",
+    "exploreLabel": "Explorar el caso de estudio de {{city}}, {{country}}",
+    "cityImage": "{{city}}, {{country}} - Barrio del caso de estudio de SafePathways: {{neighbourhood}}",
+    "cityNotFound": "Ciudad no encontrada",
+    "researcher": "Investigador/a {{number}}",
+    "coordinator": "Coordinación local",
+    "typeFilter": "Filtrar por tipo",
+    "cityFilter": "Filtrar por ciudad",
+    "noItems": "No hay resultados para estos filtros. Prueba a cambiar la selección.",
+    "selectCity": "Selecciona una ciudad",
+    "other": "Otra",
+    "nameRequired": "Introduce tu nombre",
+    "emailRequired": "Introduce tu correo electrónico",
+    "emailInvalid": "Introduce un correo electrónico válido",
+    "messageRequired": "Introduce un mensaje",
+    "connectionError": "Se ha bloqueado la conexión. Envía tu mensaje directamente por correo electrónico a continuación.",
+    "sent": "¡Mensaje enviado!",
+    "form": "Formulario de contacto",
+    "honeypot": "No rellenes este campo",
+    "sendEmail": "Enviar correo electrónico",
+    "privacyFirst": "La privacidad es lo primero",
+    "privacyNote": "Nos tomamos la privacidad en serio, especialmente la de la infancia. Este sitio web no publica datos personales de menores.",
+    "schoolYear": "Curso escolar 2026-2027",
+    "plannedFrom": "Previsto a partir de diciembre de 2026",
+    "projectPlan": "Plan del proyecto 2026-2028",
+    "contentSections": "Secciones de contenido",
+    "hubs": "Áreas de estudio",
+    "allLocations": "Europa y Asia Oriental (4 lugares)",
+    "europeLocations": "Área europea (Riga, Róterdam, Barcelona)",
+    "asiaLocations": "Área de Asia Oriental (Taipéi, Taiwán)",
+    "allHubs": "Todas las áreas",
+    "europeCount": "Europa (3)",
+    "asiaCount": "Asia Oriental (1)",
+    "europeHub": "Área europea",
+    "asiaHub": "Área de Asia Oriental",
+    "threeLocations": "3 lugares",
+    "oneLocation": "1 lugar",
+    "europeFull": "Área europea - los 3 barrios",
+    "asiaFull": "Área de Asia Oriental - Taipéi, Taiwán",
+    "locations": "Lugares:",
+    "backHome": "Volver al inicio",
+    "sections": "Secciones de {{title}}",
+    "details": "Detalles de {{title}}",
+    "related": "Información relacionada",
+    "readPrivacy": "Lee nuestra política de privacidad",
+    "readCookies": "Lee nuestra política de cookies",
+    "cookieDetails": "¿Buscas información sobre cookies?",
+    "carousel": "carrusel",
+    "slide": "diapositiva",
+    "taipeiRegion": "Taipéi (Taiwán) y alrededores",
+    "ruianRegion": "Ruian, distrito de Da’an, Taipéi (Taiwán) y Asia Oriental",
+    "eastAsia": "Asia Oriental",
+    "inquiry": "Consulta desde el sitio web",
+    "unspecified": "Sin especificar",
+    "mapAttribution": "Natural Earth · Precisión geográfica",
+    "logo": "Logotipo de {{name}}"
+  },
+  "seo": {
+    "about": "SafePathways combina análisis espacial e investigación participativa para apoyar la movilidad activa y autónoma infantil en barrios de 15 minutos de Europa y Asia.",
+    "cities": "Explora cuatro barrios de Europa y Asia donde SafePathways estudia la movilidad activa infantil: Riga, Róterdam, Barcelona y Taipéi.",
+    "partners": "Conoce al consorcio SafePathways: universidades, municipios y organizaciones que colaboran por una movilidad activa infantil segura.",
+    "news": "Últimas noticias, eventos y publicaciones de SafePathways sobre movilidad activa infantil segura.",
+    "contact": "Contacta con el equipo de SafePathways para hablar sobre investigación en movilidad activa infantil segura."
+  },
+  "policy": {
+    "privacyDescription": "Política de privacidad de SafePathways - Cómo tratamos tus datos y protegemos la privacidad infantil.",
+    "privacyIntro": "SafePathways se compromete a proteger la privacidad de quienes visitan la web y participan en el proyecto, con especial atención a la privacidad y seguridad infantil.",
+    "dataTitle": "Datos que recopilamos",
+    "dataText": "Este sitio web utiliza únicamente cookies esenciales para las funciones básicas. No utilizamos cookies de seguimiento, analítica ni tecnologías publicitarias. Al enviar el formulario de contacto, solo recopilamos la información que proporcionas (nombre, correo y mensaje) y la usamos exclusivamente para responder a tu consulta.",
+    "childrenTitle": "Privacidad infantil",
+    "childrenText": "Este sitio web no publica datos personales, fotografías ni información identificativa de menores que participen en las actividades de investigación de SafePathways. Toda investigación con menores sigue estrictas directrices éticas aprobadas por los comités correspondientes de cada país socio.",
+    "rightsTitle": "Tus derechos",
+    "rightsText": "Conforme al Reglamento General de Protección de Datos (RGPD), tienes derecho a acceder, rectificar o eliminar los datos personales que conservemos sobre ti. Para ejercer estos derechos, contacta con nosotros en",
+    "privacyContact": "Si tienes preguntas sobre esta política de privacidad, contacta con la persona responsable de protección de datos de SafePathways en",
+    "privacyEmail": "Enviar consulta sobre privacidad",
+    "cookiesDescription": "Política de cookies de SafePathways - Solo cookies esenciales, sin seguimiento ni publicidad.",
+    "cookiesIntro": "Este sitio web solo utiliza cookies esenciales estrictamente necesarias para su correcto funcionamiento.",
+    "cookiesAbout": "¿Qué son las cookies?",
+    "cookiesText": "Las cookies son pequeños archivos de texto que se guardan en tu dispositivo al visitar un sitio web. Ayudan a recordar tus preferencias y a ofrecer funciones básicas.",
+    "cookiesUsed": "Cookies que utilizamos",
+    "cookiesCaption": "Cookies de este sitio web, su finalidad y duración",
+    "cookie": "Cookie",
+    "purpose": "Finalidad",
+    "duration": "Duración",
+    "consentPurpose": "Recuerda tu preferencia de consentimiento de cookies",
+    "languagePurpose": "Recuerda tu preferencia de idioma",
+    "persistent": "Persistente",
+    "noTracking": "Sin seguimiento",
+    "noTrackingText": "No utilizamos cookies analíticas, de seguimiento ni publicitarias. No supervisamos tu navegación ni la compartimos con terceros.",
+    "accessibilityTitle": "Declaración de accesibilidad",
+    "accessibilityDescription": "Declaración de accesibilidad de SafePathways - Nuestro compromiso con una web utilizable por todas las personas.",
+    "accessibilityIntro": "SafePathways se compromete con la accesibilidad digital para todas las personas, incluidas aquellas con discapacidad. Mejoramos continuamente la experiencia de uso y aplicamos las normas de accesibilidad pertinentes.",
+    "standards": "Normas",
+    "standardsText": "Este sitio web aspira a cumplir las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, nivel AA. Estas pautas explican cómo hacer el contenido web más accesible para personas con diversas discapacidades.",
+    "practices": "Qué hacemos",
+    "semantic": "Utilizar HTML semántico para una estructura y navegación adecuadas",
+    "alternatives": "Ofrecer alternativas textuales para el contenido no textual",
+    "contrast": "Garantizar un contraste de color suficiente para la lectura",
+    "keyboard": "Permitir la navegación con teclado en todo el sitio",
+    "focus": "Mostrar indicadores de foco visibles en los elementos interactivos",
+    "motion": "Respetar la preferencia prefers-reduced-motion",
+    "aria": "Utilizar atributos ARIA cuando la semántica de HTML no sea suficiente",
+    "feedback": "Comentarios",
+    "feedbackText": "Si encuentras barreras de accesibilidad en este sitio web, comunícanoslo en",
+    "feedbackAfter": "Haremos todo lo posible por resolver el problema con prontitud.",
+    "report": "Comunicar un problema de accesibilidad"
+  },
+  "partnerContent": {
+    "rtu": {
+      "country": "Letonia",
+      "role": "Coordinación del consorcio; dirige la gestión del proyecto, la difusión y el Centro de Conocimiento"
+    },
+    "tud": {
+      "country": "Países Bajos",
+      "role": "Dirige el mapeo colaborativo y el caso de Róterdam; codirige la cocreación"
+    },
+    "url": {
+      "country": "España",
+      "role": "Dirige los conceptos y políticas y el caso de Barcelona; codirige la cocreación"
+    },
+    "ntu": {
+      "country": "Taiwán",
+      "role": "Dirige el análisis intercultural y el caso de Taipéi"
+    },
+    "rlg": {
+      "country": "Letonia",
+      "role": "Socio colaborador para el caso de Riga y la planificación municipal"
+    },
+    "rdm": {
+      "country": "Países Bajos",
+      "role": "Socio colaborador para el caso de Lombardijen y la planificación de la movilidad local"
+    },
+    "bcn": {
+      "country": "España",
+      "role": "Socio colaborador que apoya las actividades del caso de Barcelona a través de Foment de Ciutat"
+    },
+    "daan": {
+      "country": "Taiwán",
+      "role": "Socio colaborador para la investigación escolar en Ruian, Taipéi"
+    }
+  },
+  "newsContent": {
+    "project-kickoff": {
+      "title": "Inicio en línea de SafePathways: objetivos y funciones de los socios",
+      "excerpt": "La reunión de inicio en línea del 21 de enero de 2026 presentó los objetivos, los cuatro barrios de estudio, las funciones de los socios y los paquetes de trabajo.",
+      "content": "El 21 de enero de 2026 tuvo lugar una reunión de inicio en línea del consorcio SafePathways. Los materiales presentaron el enfoque del proyecto sobre las condiciones físicas y sociales que influyen en la movilidad cotidiana infantil en Riga, Róterdam, Barcelona y Taipéi.\n\nLa agenda abordó las funciones de los socios, los siete paquetes de trabajo, el enfoque de investigación y los planes de reuniones y actividades para 2026. La Universidad Técnica de Riga coordina el consorcio; TU Delft dirige el mapeo colaborativo, la Universitat Ramon Llull dirige los conceptos y políticas y la Universidad Nacional de Taiwán dirige el análisis intercultural.\n\nEl enfoque combina revisión de literatura y políticas, mapeo colaborativo y cocreación con la infancia, las familias y el profesorado. Los materiales de inicio describen las guías de diseño y las recomendaciones de políticas como resultados previstos."
+    },
+    "riga-comapping-begins": {
+      "title": "La infancia cartografía sus trayectos cotidianos en un taller de Riga",
+      "excerpt": "Un taller en la escuela primaria V. Zālītis utilizó mapas mentales y grupales para explorar los trayectos escolares y los lugares que gustan o desagradan a la infancia.",
+      "content": "El 2 de octubre de 2026, el equipo de Riga organizó un taller de mapeo colaborativo en la escuela primaria V. Zālītis. Los niños y niñas señalaron sus barrios en un mapa de la ciudad y dibujaron mapas mentales individuales de su ruta y modo de desplazamiento a la escuela.\n\nEn cinco grupos, marcaron lugares que les gustaban o desagradaban en mapas de un área de 800 metros alrededor de la escuela y luego los presentaron brevemente a sus compañeros. Los mapas mentales individuales también se expusieron juntos.\n\nLa reflexión del taller señala que la mayoría no vivía en el barrio del Centro y algunos residían fuera de Riga. Algunos lugares señalados quedaban fuera del área de 800 metros representada en los mapas.\n\nEl enfoque de mapeo colaborativo de WP3 utiliza las rutas y experiencias infantiles como base para la interpretación colectiva y la definición de prioridades de cambio."
+    },
+    "taipei-study-visit": {
+      "title": "Reunión del consorcio en Taipéi y programa de visita a Ruian",
+      "excerpt": "El programa de octubre de 2026 preveía talleres del consorcio en NTU, un recorrido a pie y en bicicleta por Ruian y un seminario público en la Escuela Secundaria Da’an.",
+      "content": "La agenda de la reunión del consorcio en Taipéi programó actividades del 18 al 24 de octubre, incluidos los días de llegada y salida. Se previeron sesiones de trabajo en el Instituto de Posgrado de Edificación y Planificación de la Universidad Nacional de Taiwán los días 19 y 20 de octubre.\n\nEl programa incluía novedades sobre conceptos y políticas, análisis comparativo, mapeo colaborativo en los cuatro casos, cocreación y análisis intercultural. También preveía un experimento metodológico colectivo para WP5.\n\nPara el 21 de octubre, la agenda establecía un recorrido a pie y en bicicleta por Ruian, incluida la observación de la salida del alumnado, seguido de un seminario público en la Escuela Secundaria Municipal Da’an de Taipéi. El programa del seminario incluía perspectivas de las ciudades y aportaciones de organizaciones taiwanesas de seguridad vial.\n\nLa agenda enumera actividades previstas y no informa sobre asistencia ni resultados de la visita."
+    },
+    "rotterdam-play-streets": {
+      "title": "Pruebas de calles escolares en Róterdam: lecciones para los entornos educativos",
+      "excerpt": "La presentación de Róterdam describe pruebas municipales de calles escolares de 2024, con resultados diversos y lecciones sobre el contexto local y el desplazamiento del tráfico.",
+      "content": "La presentación de perspectivas de Róterdam preparada para la reunión del consorcio en Taipéi describe pruebas de calles escolares en tres escuelas primarias en 2024. Las restricciones temporales a vehículos motorizados durante las entradas y salidas buscaban mejorar la percepción de seguridad vial y favorecer los desplazamientos autónomos a pie y en bicicleta.\n\nLa presentación comunica resultados diversos: se implantaron dos calles escolares, mientras que una se suspendió por falta de apoyo local. Identifica la configuración de las calles, el apoyo vecinal y la implicación sostenida de las escuelas como condiciones importantes.\n\nLos retos de implementación incluyeron el desplazamiento del tráfico a calles cercanas, el cumplimiento irregular y un cambio de comportamiento limitado. La presentación describe las calles escolares como una intervención de último recurso cuando otras medidas de infraestructura y comportamiento han resultado insuficientes.\n\nSon experiencias piloto municipales presentadas como contexto de la investigación de SafePathways, no una prueba de SafePathways en Lombardijen."
+    },
+    "barcelona-superblock-children": {
+      "title": "Las voces infantiles dan forma a la próxima supermanzana de Barcelona",
+      "excerpt": "Jóvenes residentes del Eixample aportaron diseños para adaptar a la infancia el programa de supermanzanas en expansión de Barcelona.",
+      "content": "Los niños y niñas de La Dreta de l’Eixample han contribuido activamente a la siguiente fase del programa de supermanzanas de Barcelona mediante talleres de cocreación de SafePathways. Más de 40 participantes de 7 a 15 años asistieron a talleres de diseño donde propusieron adaptaciones específicas para las necesidades infantiles.\n\nLas propuestas principales incluyen pequeños espacios de juego en los chaflanes de las manzanas del Eixample, caminos sensoriales con pavimentos de distintas texturas que conecten escuelas y parques, y una red de comercios señalizados como refugios seguros donde la infancia pueda pedir ayuda.\n\nEl Ayuntamiento de Barcelona ha mostrado gran interés en incorporar estas propuestas centradas en la infancia en futuras supermanzanas, reconociendo que la perspectiva infantil aporta conocimientos únicos a la planificación urbana."
+    },
+    "academic-conference-presentation": {
+      "title": "SafePathways presenta sus avances en una conferencia europea de movilidad",
+      "excerpt": "El equipo presentó resultados preliminares de la comparación entre ciudades en la Conferencia Europea de Movilidad Urbana Sostenible de Bruselas.",
+      "content": "El equipo investigador de SafePathways presentó resultados preliminares del primer año del proyecto en la European Conference on Sustainable Urban Mobility (ECSUM), en Bruselas. La presentación, titulada “Confianza, diseño y movilidad activa infantil: una perspectiva intercultural”, despertó gran interés entre personal académico, profesionales y responsables de políticas.\n\nLa presentación destacó los primeros resultados del mapeo colaborativo en las cuatro ciudades, centrándose en el contraste entre los enfoques de infraestructura física de Europa y los modelos de confianza social de Taiwán. Entre las ideas principales figuraban la importancia de las caras conocidas en los trayectos escolares, el papel de los espacios intermedios (patios, callejones y calles de juego) en la movilidad infantil y el potencial de combinar intervenciones físicas y sociales.\n\nSe espera publicar un documento de trabajo basado en la presentación a principios de 2027."
+    }
+  }
+}

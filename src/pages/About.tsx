@@ -23,25 +23,25 @@ export default function About() {
     {
       title: `WP3: ${t('about.wp1')}`,
       description: t('about.wp1Desc'),
-      period: '2026-2027 school year',
+      period: t('ui.schoolYear'),
       status: 'completed' as const,
     },
     {
       title: `WP4: ${t('about.wp2')}`,
       description: t('about.wp2Desc'),
-      period: 'Planned from Dec 2026',
+      period: t('ui.plannedFrom'),
       status: 'active' as const,
     },
     {
       title: `WP5: ${t('about.wp3')}`,
       description: t('about.wp3Desc'),
-      period: '2026-2028 project plan',
+      period: t('ui.projectPlan'),
       status: 'upcoming' as const,
     },
     {
       title: `WP6: ${t('about.wp4')}`,
       description: t('about.wp4Desc'),
-      period: '2026-2028 project plan',
+      period: t('ui.projectPlan'),
       status: 'upcoming' as const,
     },
   ];
@@ -71,8 +71,8 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About"
-        description="SafePathways combines spatial analysis and participatory research to support children’s active and independent mobility in 15-minute neighbourhoods across Europe and Asia."
+        title={t('nav.about')}
+        description={t('seo.about')}
       />
 
       {/* ── Hero ── */}
@@ -243,7 +243,7 @@ export default function About() {
         </div>
         <div className="text-center mt-10">
           <Button as="link" to="/news" variant="outline">
-            View all news →
+            {t('news.allNews')} →
           </Button>
         </div>
       </Section>

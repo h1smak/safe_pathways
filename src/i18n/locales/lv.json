@@ -1,0 +1,433 @@
+{
+  "nav": {
+    "about": "Par projektu",
+    "caseStudies": "Gadījumu izpēte",
+    "partners": "Partneri",
+    "news": "Jaunumi un pasākumi",
+    "contact": "Kontakti",
+    "languageSwitcher": "Valoda"
+  },
+  "home": {
+    "heroTitle": "Droši ceļi \nkatram bērnam",
+    "heroSubtitle": "Starpkultūru atziņas un kopīgi veidotas koncepcijas skolēnu drošai ikdienas mobilitātei Eiropas un Austrumāzijas pilsētās",
+    "heroCta": "Iepazīstiet mūsu pilsētas",
+    "heroCtaSecondary": "Uzzināt vairāk",
+    "citiesTitle": "Mūsu pilsētas",
+    "citiesSubtitle": "Četras apkaimes, četri stāsti par bērnu pārvietošanos",
+    "newsTitle": "Jaunākās ziņas",
+    "newsSubtitle": "SafePathways projekta aktualitātes",
+    "partnersTitle": "Mūsu partneri",
+    "partnersSubtitle": "Eiropas un Āzijas konsorcijs pārmaiņu veicināšanai"
+  },
+  "about": {
+    "title": "Par SafePathways",
+    "subtitle": "Izprast, kā bērni orientējas apkārtējā pasaulē",
+    "challengeTitle": "Mūsu misija",
+    "challengeText": "SafePathways risina atkarības no automašīnām, pilsētvides piesārņojuma un mazkustīga dzīvesveida problēmas, atbalstot drošākas, veselīgākas un bērniem draudzīgākas pilsētas. Mēs veicinām aktīvu un patstāvīgu pārvietošanos bērnu ikdienā, atbalstot viņu veselību, labbūtību un patstāvību.",
+    "contextTitle": "Eiropa un Taivāna",
+    "contextText": "SafePathways pēta, kā savstarpēja un paaudžu uzticēšanās, neformālas attiecības un apbūvētā vide var veicināt bērnu aktīvu un patstāvīgu mobilitāti. Projektā salīdzina bērnu un vecāku pieredzi Rīgā, Roterdamā, Barselonā un Taipejā, lai izprastu, kā vietējais sociālais un kultūras konteksts veido drošības uztveri un pārvietošanās izvēles.",
+    "aimsTitle": "Projekta mērķi",
+    "aim1": "Izprast, kā bērni vecumā no 7 līdz 18 gadiem uztver savu apkaimi un tajā pārvietojas",
+    "aim2": "Apzināt sociālos, kultūras un fiziskos šķēršļus drošai, aktīvai un patstāvīgai mobilitātei",
+    "aim3": "Kopīgi ar bērniem, ģimenēm un apkaimju kopienām veidot pieejas",
+    "aim4": "Salīdzināt Eiropas un Taivānas pilsētu rezultātus, lai iegūtu citviet izmantojamas atziņas",
+    "aim5": "Kopā ar pašvaldību politikas veidotājiem izstrādāt pārnesamus ietvarus un praktiskus rīkus",
+    "methodologyTitle": "Metodoloģija",
+    "method1Title": "Kopīga kartēšana",
+    "method1Text": "Bērni kartē ikdienas maršrutus un vietas, fotografē un dokumentē savu pieredzi mobilitātes burtnīcās. Kopīgās kartēšanas metode ietver šīs pieredzes apspriešanu un prioritāšu noteikšanu kopā ar bērniem.",
+    "method2Title": "Koprade",
+    "method2Text": "Izpētes pastaigas un līdzdalības darbnīcas iesaista bērnus, ģimenes un vietējās kopienas savas vides izvērtēšanā, veidošanā un novērtēšanā.",
+    "method3Title": "Pilsētu salīdzinājums",
+    "method3Text": "Sociālo, kultūras un telpisko faktoru salīdzinājums izpētes vietās palīdz izprast gan objektīvo drošību, gan tās uztveri bērnu un ģimeņu skatījumā.",
+    "timelineTitle": "Projekta laika grafiks",
+    "wp1": "Bērnu ikdienas mobilitātes kopīga kartēšana",
+    "wp1Desc": "TU Delft vada kopīgo kartēšanu ar bērniem un vecākiem. Darbnīcu ceļvedī aktivitātes plānotas 2026.-2027. mācību gadam.",
+    "wp2": "Mobilitātes koncepciju koprade",
+    "wp2Desc": "TU Delft un Universitat Ramon Llull kopīgi vada plānotās darbnīcas risinājumu izstrādei, īstenojamības novērtēšanai un priekšlikumu prioritizēšanai.",
+    "wp3": "Starpkultūru analīze un atziņas",
+    "wp3Desc": "Taivānas Nacionālā universitāte vada salīdzinošās metodoloģijas izstrādi četrām izpētes vietām; 2026. gada septembra ietvars vēl tiek pilnveidots.",
+    "wp4": "Koncepciju un ieteikumu formulēšana un izplatīšana",
+    "wp4Desc": "Rīgas Tehniskā universitāte vada zināšanu pārnesi, publikāciju, projektēšanas vadlīniju un politikas ieteikumu izstrādi 2026.-2028. gada projekta plānā.",
+    "europeTitle": "Eiropa",
+    "europeText": "Trīs Eiropas gadījumu izpētes par mobilitātes fiziskajiem un sociālajiem apstākļiem",
+    "taiwanTitle": "Taivāna",
+    "taiwanText": "Taipejas gadījuma izpēte par ikdienas mobilitāti un tās kultūras kontekstu",
+    "contextSummary": "SafePathways salīdzina fizisko un sociālo vidi četrās pilsētās"
+  },
+  "cities": {
+    "title": "Gadījumu izpēte",
+    "subtitle": "Četru apkaimju izpēte Eiropā un Āzijā",
+    "mapPrompt": "Noklikšķiniet uz marķiera, lai iepazītu pilsētu",
+    "localTeam": "Vietējā komanda",
+    "localContext": "Vietējais konteksts",
+    "research": "Pētījums",
+    "onThisPage": "Šajā lapā",
+    "teamDetailsSoon": "Informācija par komandu drīzumā",
+    "findings": "Kopīgās kartēšanas atziņas",
+    "outputs": "Koprades rezultāti",
+    "gallery": "Galerija",
+    "backToAll": "Visas pilsētas",
+    "previousPhoto": "Iepriekšējais foto",
+    "nextPhoto": "Nākamais foto",
+    "photo": "Foto",
+    "riga": {
+      "name": "Rīga",
+      "neighbourhood": "Centra apkaime",
+      "country": "Latvija",
+      "description": "Centra apkaime ir Rīgas vēsturiskais centrālais rajons ar taisnstūrveida ielu tīklu. Izglītības iestādes, biroji, veikali, kultūras objekti, parki un vēsturiskas dzīvojamās ēkas te atrodas līdzās nozīmīgiem sabiedriskā transporta mezgliem un intensīvai gājēju, velosipēdu un motorizētajai satiksmei.",
+      "context": "Rīgas vietējais stratēģiskais pārskats raksturo mobilitātes plānošanu kā galvenokārt uz automašīnām orientētu un norāda uz uzticamu datu trūkumu par iešanu kājām, riteņbraukšanu un bērnu pārvietošanos. Konsorcija 2026. gada jūnija novērtējumā minēts blīvs sabiedriskā transporta pārklājums un apstādījumi, kā arī sastrēgumstundu satiksme, ierobežotas velosipēdu novietošanas iespējas un skolēnu braucieni no citām apkaimēm.",
+      "findingsText": "2026. gada 2. oktobra darbnīcā V. Zālīša sākumskolā bērni zīmēja sava ceļa uz skolu mentālās kartes un grupās atzīmēja patīkamas un nepatīkamas vietas skolas apkārtnē. Darbnīcas pierakstos norādīts, ka lielākā daļa bērnu dzīvoja ārpus Centra apkaimes, daži pat ārpus Rīgas; arī dažas atzīmētās vietas atradās ārpus kartētās 800 metru zonas.",
+      "outputsText": "Plānotie koprades rezultāti ietver bērnu un vecāku priekšlikumus, īstenojamības novērtējumu ar speciālistiem un kopīgu priekšlikumu prioritizēšanu. Šie nākamie soļi noteikti 2026. gada oktobra WP4 darba plānā."
+    },
+    "rotterdam": {
+      "name": "Roterdama",
+      "neighbourhood": "Lombardijen",
+      "country": "Nīderlande",
+      "description": "Lombardijen ir pēckara dārzu pilsētas tipa apkaime Roterdamas dienvidos, kas celta 20. gadsimta 60. gados. Tajā mazstāvu rindu mājas un daudzdzīvokļu ēkas apvienojas ar zaļajām zonām, platām ielām, skolām, veikaliem un pakalpojumiem ap Spinozapark. Attālumi ir samērā nelieli, bet ielu infrastruktūra ir orientēta uz automašīnām.",
+      "context": "Roterdamas gadījuma izpētes pamatā ir TU Delft, Roterdamas pašvaldības un sākumskolas De Catamaran sadarbība. Skola atrodas Homerusbuurt blakus Molièrebuurt - divām teritorijām, kas ir prioritāras apkaimes 2040. gada vīzijā. 2026. gada oktobra pilsētas novērtējums norāda uz ceļu satiksmes drošības problēmām gar galvenajām satiksmes artērijām, īpaši Pascalweg un Spinozaweg.",
+      "findingsText": "Gatavojoties kopīgajai kartēšanai, konsorcija 2026. gada jūnija SVID analīzē par stiprajām pusēm atzīti nelieli attālumi, zaļās zonas un veloinfrastruktūra. Tajā arī norādīts uz automašīnu joprojām lielo nozīmi, ierobežotiem resursiem un bažām par drošību un drošības sajūtu. Tie ir konsorcija vietējo apstākļu novērtējumi, nevis bērnu ziņotās atziņas.",
+      "outputsText": "Plānotais koprades process balstīsies uz kopīgo kartēšanu, lai izstrādātu mobilitātes priekšlikumus kopā ar bērniem, vecākiem un skolotājiem. Pirms kopīgas prioritāšu noteikšanas speciālisti novērtēs priekšlikumu īstenojamību. Šo darbu kopīgi vada TU Delft un Universitat Ramon Llull."
+    },
+    "barcelona": {
+      "name": "Barselona",
+      "neighbourhood": "La Dreta de l'Eixample",
+      "country": "Spānija",
+      "description": "La Dreta de l’Eixample ir blīvi apdzīvota centrālā apkaime ar regulāru ielu tīklu, astoņstūru kvartāliem un nošķeltiem stūriem. Kompaktā, daudzfunkcionālā vide veicina iešanu kājām un sabiedriskā transporta izmantošanu, bet satiksmes piesārņojums un tūrisma radītā slodze ietekmē dzīves kvalitāti. Nepilngadīgo riteņbraukšana joprojām ir ierobežota.",
+      "context": "Barselonas salīdzinošā analīze identificē satiksmes intensitāti, gaisa un trokšņa piesārņojumu, bīstamas šķērsošanas vietas un sadrumstalotu veloinfrastruktūru kā šķēršļus aktīvai mobilitātei. Vietējais stratēģiskais pārskats apraksta Protegim les Escoles kā 2020.-2023. gada programmu skolu apkārtnes uzlabošanai ar satiksmes mierināšanu, pieejamības un vides uzlabojumiem.",
+      "findingsText": "Konsorcija 2026. gada jūnija SVID analīze kā stiprās puses min blīvu, daudzfunkcionālu apkaimi un skolu izvēli pēc tuvuma. Kā vājās puses izcelta intensīva satiksme, troksnis, piesārņojums un zaļo zonu un rotaļlaukumu trūkums. Barselonas kopīgās kartēšanas pielāgošanas plāns paredz apkaimju grupu kartes un individuālos maršrutus ar skolēniem patīkamo un nepatīkamo vietu atzīmēm.",
+      "outputsText": "2026. gada oktobra WP4 darba plānā paredzētas darbnīcas priekšlikumu izstrādei ar bērniem un vecākiem, īstenojamības novērtēšanai ar speciālistiem un kopīgai prioritizēšanai. Darba plāna uzmanības centrā ir mobilitātes koncepciju izstrāde un prioritizēšana."
+    },
+    "taipei": {
+      "name": "Taipeja",
+      "neighbourhood": "Ruian apkaime",
+      "country": "Taivāna",
+      "description": "Ruian apkaime Taipejas Da’an rajonā apvieno dzīvojamās, komerciālās un atpūtas zonas ar augstceltnēm un tradicionālām mazstāvu ēkām. Tajā ir bibliotēka, pašvaldības slimnīca, tradicionālais tirgus, sākumskolas, pamatskolas un vidusskolas. Pieaugošs apbūves blīvums un satiksmes sastrēgumi rada dzīves kvalitātes un gaisa kvalitātes problēmas.",
+      "context": "Taipejas vietējais stratēģiskais pārskats apraksta apkaimju satiksmes vides programmas un skolu piekļuves joslas, kuru mērķis ir uzlabot gājēju telpu un mazināt konfliktus ar transportlīdzekļiem. NTU komanda kopā ar Taipejas pašvaldības Da’an pamatskolu pēta ikdienas mobilitāti Ruian, analizējot kultūras konteksta, institūciju un ikdienas paradumu ietekmi uz bērnu mobilitāti.",
+      "findingsText": "Konsorcija 2026. gada jūnija SVID analīzē par stiprajām pusēm atzīta izglītības un institucionālā bāze, pilsētas blīvums un koplietošanas velosipēdu sistēma. Tā arī min uz automašīnām orientētus apstākļus un ģimenes aizsargājošu rīcību vai iejaukšanos kā izaicinājumus. Šis novērtējums palīdzēja sagatavot kopīgo kartēšanu un neapliecina bērnu maršrutu kartēšanas rezultātus.",
+      "outputsText": "Plānotā koprade izmantos agrāko pētījuma posmu atziņas, lai kopā ar bērniem, vecākiem un skolotājiem izstrādātu mobilitātes priekšlikumus. 2026. gada oktobra darba plāns ietver profesionālu īstenojamības novērtējumu un kopīgu priekšlikumu prioritizēšanu; starpkultūru analīze salīdzinās atziņas visās četrās izpētes vietās."
+    }
+  },
+  "results": {
+    "title": "Sagaidāmie projekta rezultāti",
+    "subtitle": "Plānotie pētījumi, kopienu aktivitātes un praktiski resursi drošākai aktīvajai mobilitātei.",
+    "academic": {
+      "label": "Pētniecība",
+      "title": "Pētījumi un salīdzinošie pierādījumi",
+      "text": "Kopienās balstīti pētījumi veidos pierādījumu bāzi par sociālajiem, kultūras un telpiskajiem faktoriem, kas ietekmē bērnu mobilitāti, objektīvo drošību un drošības uztveri.",
+      "items": [
+        "Sākotnējie dati un izpētes ziņojumi, kas atspoguļo katras pilsētas kontekstu.",
+        "Mentālās un kopīgi veidotās kartes ar bērniem, ģimenēm un apkaimju kopienām.",
+        "Sistemātisks literatūras pārskats, pabeigta koprades metodoloģija un ietvars bērnu drošības salīdzinošai kultūras analīzei.",
+        "Vismaz seši plānoti iesniegumi zinātniskajiem žurnāliem un prezentācijas valsts un starptautiskās konferencēs."
+      ]
+    },
+    "community": {
+      "label": "Kopienu iesaiste",
+      "title": "Kopienu un lēmumu pieņēmēju sadarbība",
+      "text": "Kopienu iesaiste ir projekta pamatā. Plānotās aktivitātes savienos vecākus, skolas, apkaimju kopienas un pašvaldību institūcijas.",
+      "items": [
+        "Vietējās izstādes, kurās kopienas iepazīst pētījumu.",
+        "Kopienu pasākumi, kas sarunā iekļauj vietējo pieredzi.",
+        "Ieinteresēto pušu apaļā galda diskusijas, kas savieno iedzīvotājus, izglītības jomas pārstāvjus un pašvaldību institūcijas."
+      ]
+    },
+    "guidelines": {
+      "label": "Rīki un vadlīnijas",
+      "title": "Praktiski resursi izmantošanai un pielāgošanai",
+      "text": "Projekts pārvērtīs iegūtās atziņas rīkos pašvaldībām, plānotājiem, skolām un mobilitātes aktīvistiem.",
+      "items": [
+        "Pilsētvides projektēšanas vadlīnijas drošākai, bērniem draudzīgākai videi.",
+        "Labās prakses krātuve un mācību materiāli nodarbībām, darbnīcām un kopienu kampaņām.",
+        "Rīku kopas un politikas dokumenti plānoti nīderlandiešu, latviešu, ķīniešu, katalāņu, spāņu un angļu valodā."
+      ]
+    },
+    "policy": {
+      "label": "Politika",
+      "title": "Atbalsts pašvaldību mobilitātes plānošanai",
+      "text": "Pārnesami ietvari un politikas rīki palīdzēs pašvaldībām iekļaut bērnu rīcībspēju un pieredzi pilsētu un mobilitātes plānošanā.",
+      "items": [
+        "Politikas vadlīnijas, kas balstītas kopienu pētījumos.",
+        "Metodes bērnu, ģimeņu un apkaimju kopienu iesaistīšanai ielu pārveidē un pasākumos skolu zonās.",
+        "Plānošanas pieejas, kas līdzās fiziskajai drošībai ņem vērā bērnu un ģimeņu drošības uztveri."
+      ]
+    }
+  },
+  "partners": {
+    "title": "Mūsu partneri",
+    "subtitle": "Daudznozaru konsorcijs kopīgam darbam drošāku ielu labā"
+  },
+  "news": {
+    "title": "Jaunumi un pasākumi",
+    "subtitle": "Sekojiet SafePathways aktualitātēm",
+    "filterAll": "Visi",
+    "filterNews": "Ziņas",
+    "filterEvents": "Pasākumi",
+    "filterPublications": "Publikācijas",
+    "readMore": "Lasīt vairāk →",
+    "backToNews": "Atpakaļ uz ziņām",
+    "allNews": "Visi jaunumi un pasākumi",
+    "readTime_zero": "{{count}} min lasīšanai",
+    "readTime_one": "{{count}} min lasīšanai",
+    "readTime_other": "{{count}} min lasīšanai",
+    "type": {
+      "news": "Ziņas",
+      "event": "Pasākums",
+      "publication": "Publikācija"
+    },
+    "downloads": "Faili un publikācijas",
+    "downloadsHint": "Raksta papildu dokumenti un resursi.",
+    "downloadFile": "Lejupielādēt failu",
+    "openFile": "Atvērt failu jaunā cilnē",
+    "openImage": "Atvērt attēlu jaunā cilnē: {{description}}",
+    "imageUnavailable": "Attēls nav pieejams",
+    "moreUpdates": "Vairāk no SafePathways",
+    "exploreCity": "Iepazīt pilsētu: {{city}}",
+    "notFound": "Raksts nav atrasts",
+    "notFoundText": "Šis raksts, iespējams, ir pārvietots. Apskatiet jaunākās ziņas, pasākumus un publikācijas."
+  },
+  "contact": {
+    "title": "Sazinieties ar mums",
+    "subtitle": "Sazinieties ar SafePathways komandu",
+    "formName": "Jūsu vārds",
+    "formEmail": "E-pasta adrese",
+    "formCity": "Saistītā pilsēta (neobligāti)",
+    "formMessage": "Jūsu ziņojums",
+    "formSubmit": "Nosūtīt ziņojumu",
+    "formSubmitting": "Ziņojums tiek sūtīts...",
+    "formSuccess": "Paldies par ziņojumu! Tas ir veiksmīgi piegādāts SafePathways projekta vadītājiem.",
+    "formSendAnother": "Nosūtīt vēl vienu ziņojumu",
+    "formError": "Neizdevās automātiski piegādāt jūsu ziņojumu. Mēģiniet vēlreiz vai nosūtiet to tieši savā e-pasta lietotnē.",
+    "formSendDirect": "Nosūtīt e-pasta lietotnē",
+    "formTryAgain": "Mēģināt vēlreiz",
+    "copyEmail": "Kopēt e-pastu",
+    "emailCopied": "Nokopēts starpliktuvē!",
+    "infoTitle": "Citi saziņas veidi",
+    "emailLabel": "Projekta vadītāju e-pasts",
+    "socialLabel": "Sekojiet mums"
+  },
+  "footer": {
+    "tagline": "Drošākas ielas bērniem Eiropā un Āzijā.",
+    "navigation": "Navigācija",
+    "getInTouch": "Sazinieties ar mums",
+    "fundingText": "SafePathways finansē programma Driving Urban Transitions, ko līdzfinansē Eiropas Komisija saskaņā ar dotācijas līgumu F-DUT-2024-0052, un partnervalstu attiecīgās pētniecības finansēšanas aģentūras. Paustie viedokļi un uzskati ir tikai autora(-u) viedokļi un ne vienmēr atspoguļo Eiropas Savienības nostāju. Ne Eiropas Savienība, ne finansējuma piešķīrēja iestāde par tiem nav atbildīga.",
+    "privacy": "Privātuma politika",
+    "cookies": "Sīkdatņu politika",
+    "accessibility": "Piekļūstamība",
+    "copyright": "© {{year}} SafePathways konsorcijs. Visas tiesības aizsargātas."
+  },
+  "cookie": {
+    "message": "Mēs izmantojam tikai būtiskās sīkdatnes vietnes darbības nodrošināšanai. Izsekošanas vai reklāmas sīkdatnes netiek izmantotas.",
+    "accept": "Pieņemt",
+    "learnMore": "Uzzināt vairāk"
+  },
+  "common": {
+    "loading": "Ielādē…",
+    "error": "Radās kļūda. Lūdzu, mēģiniet vēlreiz.",
+    "backToTop": "Uz augšu"
+  },
+  "audiences": {
+    "title": "Kam projekts paredzēts",
+    "subtitle": "Resursi cilvēkiem, kuri veido bērnu ikdienas mobilitāti.",
+    "education": {
+      "title": "Skolas un kopienas",
+      "text": "Skolotāji, vecāku biedrības un mobilitātes aktīvisti varēs izmantot mācību materiālus un resursus vietējās valodās nodarbībās, darbnīcās un kampaņās drošākām ielām pie skolām."
+    },
+    "research": {
+      "title": "Pētnieki",
+      "text": "Sabiedrības veselības pētnieki, pilsētu pētnieki un ģeogrāfi varēs izmantot atziņas salīdzinošos pētījumos un augstskolu mācībās par bērniem draudzīgu vidi."
+    },
+    "practice": {
+      "title": "Plānotāji un projektētāji",
+      "text": "Pilsētplānotājiem, arhitektiem un satiksmes inženieriem būs pieejamas metodes bērnu un ģimeņu skatījuma iekļaušanai ielu pārveidē un pasākumos skolu zonās."
+    },
+    "municipalities": {
+      "title": "Pašvaldības",
+      "text": "Politikas speciālisti un transporta plānotāji varēs izmantot projekta ietvarus, lai mobilitātes plānošanā un ielu pārveidē iekļautu bērnu rīcībspēju un drošību."
+    }
+  },
+  "ui": {
+    "skip": "Pāriet uz galveno saturu",
+    "mainNav": "Galvenā navigācija",
+    "mobileNav": "Mobilā navigācija",
+    "home": "SafePathways sākumlapa",
+    "closeNav": "Aizvērt navigācijas izvēlni",
+    "openNav": "Atvērt navigācijas izvēlni",
+    "follow": "Sekojiet mums: {{platform}}",
+    "euEmblem": "Eiropas Savienības emblēma",
+    "consent": "Piekrišana sīkdatnēm",
+    "visit": "Apmeklēt vietni",
+    "visitLabel": "Apmeklēt {{name}} vietni (atveras jaunā cilnē)",
+    "explore": "Iepazīt gadījuma izpēti",
+    "exploreLabel": "Iepazīt gadījuma izpēti: {{city}}, {{country}}",
+    "cityImage": "{{city}}, {{country}} - SafePathways izpētes apkaime {{neighbourhood}}",
+    "cityNotFound": "Pilsēta nav atrasta",
+    "researcher": "Pētnieks {{number}}",
+    "coordinator": "Vietējais koordinators",
+    "typeFilter": "Filtrēt pēc veida",
+    "cityFilter": "Filtrēt pēc pilsētas",
+    "noItems": "Nav filtru nosacījumiem atbilstošu ierakstu. Mēģiniet mainīt izvēli.",
+    "selectCity": "Izvēlieties pilsētu",
+    "other": "Cita",
+    "nameRequired": "Lūdzu, ievadiet savu vārdu",
+    "emailRequired": "Lūdzu, ievadiet savu e-pastu",
+    "emailInvalid": "Lūdzu, ievadiet derīgu e-pasta adresi",
+    "messageRequired": "Lūdzu, ievadiet ziņojumu",
+    "connectionError": "Savienojums tika bloķēts. Lūdzu, nosūtiet ziņojumu tieši pa e-pastu zemāk.",
+    "sent": "Ziņojums nosūtīts!",
+    "form": "Saziņas veidlapa",
+    "honeypot": "Neaizpildiet šo lauku",
+    "sendEmail": "Nosūtīt e-pastu",
+    "privacyFirst": "Privātums pirmajā vietā",
+    "privacyNote": "Mēs nopietni izturamies pret privātumu, īpaši bērnu privātumu. Šajā vietnē netiek publicēti bērnu personas dati.",
+    "schoolYear": "2026.-2027. mācību gads",
+    "plannedFrom": "Plānots no 2026. gada decembra",
+    "projectPlan": "2026.-2028. gada projekta plāns",
+    "contentSections": "Satura sadaļas",
+    "hubs": "Izpētes centri",
+    "allLocations": "Eiropa un Austrumāzija (4 vietas)",
+    "europeLocations": "Eiropas centrs (Rīga, Roterdama, Barselona)",
+    "asiaLocations": "Austrumāzijas centrs (Taipeja, Taivāna)",
+    "allHubs": "Visi centri",
+    "europeCount": "Eiropa (3)",
+    "asiaCount": "Austrumāzija (1)",
+    "europeHub": "Eiropas centrs",
+    "asiaHub": "Austrumāzijas centrs",
+    "threeLocations": "3 vietas",
+    "oneLocation": "1 vieta",
+    "europeFull": "Eiropas centrs - visas 3 apkaimes",
+    "asiaFull": "Austrumāzijas centrs - Taipeja, Taivāna",
+    "locations": "Vietas:",
+    "backHome": "Atpakaļ uz sākumlapu",
+    "sections": "{{title}} sadaļas",
+    "details": "{{title}} informācija",
+    "related": "Saistītā informācija",
+    "readPrivacy": "Lasīt mūsu privātuma politiku",
+    "readCookies": "Lasīt mūsu sīkdatņu politiku",
+    "cookieDetails": "Meklējat informāciju par sīkdatnēm?",
+    "carousel": "karuselis",
+    "slide": "slaids",
+    "taipeiRegion": "Taipeja (Taivāna) un apkārtējais reģions",
+    "ruianRegion": "Ruian apkaime, Da’an rajons, Taipeja (Taivāna) un Austrumāzija",
+    "eastAsia": "Austrumāzija",
+    "inquiry": "Vietnes pieprasījums",
+    "unspecified": "Nav norādīts",
+    "mapAttribution": "Natural Earth · Ģeogrāfiski precīzi",
+    "logo": "{{name}} logotips"
+  },
+  "seo": {
+    "about": "SafePathways apvieno telpisko analīzi un līdzdalības pētījumus, lai atbalstītu bērnu aktīvu un patstāvīgu mobilitāti 15 minūšu apkaimēs Eiropā un Āzijā.",
+    "cities": "Iepazīstiet četras apkaimes Eiropā un Āzijā, kur SafePathways pēta bērnu aktīvo mobilitāti: Rīgā, Roterdamā, Barselonā un Taipejā.",
+    "partners": "Iepazīstiet SafePathways konsorciju: universitātes, pašvaldības un organizācijas, kas sadarbojas bērnu drošas aktīvās mobilitātes labā.",
+    "news": "SafePathways projekta jaunākās ziņas, pasākumi un publikācijas par bērnu drošu aktīvo mobilitāti.",
+    "contact": "Sazinieties ar SafePathways komandu par bērnu drošas aktīvās mobilitātes pētījumiem."
+  },
+  "policy": {
+    "privacyDescription": "SafePathways privātuma politika - kā mēs apstrādājam jūsu datus un aizsargājam bērnu privātumu.",
+    "privacyIntro": "SafePathways apņemas aizsargāt visu vietnes apmeklētāju un projekta dalībnieku privātumu, īpašu uzmanību pievēršot bērnu privātumam un drošībai.",
+    "dataTitle": "Mūsu vāktie dati",
+    "dataText": "Šī vietne izmanto tikai pamatfunkcijām nepieciešamās sīkdatnes. Mēs neizmantojam izsekošanas sīkdatnes, analītikas vai reklāmas tehnoloģijas. Iesniedzot saziņas veidlapu, mēs vācam tikai jūsu sniegto informāciju (vārdu, e-pastu, ziņojumu) un izmantojam to vienīgi atbildei uz jūsu pieprasījumu.",
+    "childrenTitle": "Bērnu privātums",
+    "childrenText": "Šajā vietnē netiek publicēti SafePathways pētniecībā iesaistīto bērnu personas dati, fotogrāfijas vai identificējoša informācija. Visi pētījumi ar bērnu līdzdalību ievēro stingras ētikas vadlīnijas, ko apstiprinājušas attiecīgās partnervalstu ētikas komitejas.",
+    "rightsTitle": "Jūsu tiesības",
+    "rightsText": "Saskaņā ar Vispārīgo datu aizsardzības regulu (VDAR) jums ir tiesības piekļūt mūsu rīcībā esošajiem jūsu personas datiem, tos labot vai dzēst. Lai izmantotu šīs tiesības, sazinieties ar mums:",
+    "privacyContact": "Ja jums ir jautājumi par šo privātuma politiku, sazinieties ar SafePathways datu aizsardzības speciālistu:",
+    "privacyEmail": "Rakstīt par privātumu",
+    "cookiesDescription": "SafePathways sīkdatņu politika - izmantojam tikai būtiskās sīkdatnes, bez izsekošanas vai reklāmas.",
+    "cookiesIntro": "Šī vietne izmanto tikai būtiskās sīkdatnes, kas ir obligāti nepieciešamas tās pareizai darbībai.",
+    "cookiesAbout": "Kas ir sīkdatnes?",
+    "cookiesText": "Sīkdatnes ir nelieli teksta faili, kas tiek saglabāti jūsu ierīcē, apmeklējot vietni. Tie palīdz vietnei atcerēties jūsu izvēles un nodrošina pamatfunkcijas.",
+    "cookiesUsed": "Mūsu izmantotās sīkdatnes",
+    "cookiesCaption": "Vietnes izmantotās sīkdatnes, to mērķis un ilgums",
+    "cookie": "Sīkdatne",
+    "purpose": "Mērķis",
+    "duration": "Ilgums",
+    "consentPurpose": "Atceras jūsu piekrišanu sīkdatnēm",
+    "languagePurpose": "Atceras jūsu valodas izvēli",
+    "persistent": "Pastāvīga",
+    "noTracking": "Bez izsekošanas",
+    "noTrackingText": "Mēs neizmantojam analītikas, izsekošanas vai reklāmas sīkdatnes. Jūsu pārlūkošanas paradumi netiek uzraudzīti vai kopīgoti ar trešajām pusēm.",
+    "accessibilityTitle": "Piekļūstamības paziņojums",
+    "accessibilityDescription": "SafePathways piekļūstamības paziņojums - mūsu apņemšanās nodrošināt vietnes lietojamību ikvienam.",
+    "accessibilityIntro": "SafePathways apņemas nodrošināt digitālo piekļūstamību visiem lietotājiem, tostarp cilvēkiem ar invaliditāti. Mēs pastāvīgi uzlabojam lietotāja pieredzi un piemērojam atbilstošos piekļūstamības standartus.",
+    "standards": "Standarti",
+    "standardsText": "Šīs vietnes mērķis ir atbilst Tīmekļa satura piekļūstamības vadlīniju (WCAG) 2.1 AA līmenim. Vadlīnijas skaidro, kā padarīt tīmekļa saturu pieejamāku cilvēkiem ar dažādiem invaliditātes veidiem.",
+    "practices": "Ko mēs darām",
+    "semantic": "Izmantojam semantisku HTML pareizai struktūrai un navigācijai",
+    "alternatives": "Nodrošinām teksta alternatīvas visam netekstuālajam saturam",
+    "contrast": "Nodrošinām pietiekamu krāsu kontrastu lasāmībai",
+    "keyboard": "Atbalstām tastatūras navigāciju visā vietnē",
+    "focus": "Nodrošinām redzamus fokusa indikatorus interaktīviem elementiem",
+    "motion": "Ievērojam prefers-reduced-motion iestatījumu",
+    "aria": "Izmantojam ARIA atribūtus, ja HTML semantika nav pietiekama",
+    "feedback": "Atsauksmes",
+    "feedbackText": "Ja šajā vietnē saskaraties ar piekļūstamības šķēršļiem, lūdzu, ziņojiet mums:",
+    "feedbackAfter": "Mēs darīsim visu iespējamo, lai problēmu nekavējoties novērstu.",
+    "report": "Ziņot par piekļūstamības problēmu"
+  },
+  "partnerContent": {
+    "rtu": {
+      "country": "Latvija",
+      "role": "Konsorcija koordinators; vada projekta pārvaldību, rezultātu izplatīšanu un Zināšanu centru"
+    },
+    "tud": {
+      "country": "Nīderlande",
+      "role": "Vada kopīgo kartēšanu un Roterdamas gadījuma izpēti; kopīgi vada kopradi"
+    },
+    "url": {
+      "country": "Spānija",
+      "role": "Vada koncepciju un politiku izstrādi un Barselonas gadījuma izpēti; kopīgi vada kopradi"
+    },
+    "ntu": {
+      "country": "Taivāna",
+      "role": "Vada starpkultūru analīzi un Taipejas gadījuma izpēti"
+    },
+    "rlg": {
+      "country": "Latvija",
+      "role": "Sadarbības partneris Rīgas gadījuma izpētē un pašvaldības plānošanā"
+    },
+    "rdm": {
+      "country": "Nīderlande",
+      "role": "Sadarbības partneris Lombardijen gadījuma izpētē un vietējās mobilitātes plānošanā"
+    },
+    "bcn": {
+      "country": "Spānija",
+      "role": "Sadarbības partneris, kas ar Foment de Ciutat atbalsta Barselonas gadījuma izpētes aktivitātes"
+    },
+    "daan": {
+      "country": "Taivāna",
+      "role": "Sadarbības partneris skolu pētījumos Ruian apkaimē Taipejā"
+    }
+  },
+  "newsContent": {
+    "project-kickoff": {
+      "title": "SafePathways tiešsaistes atklāšana: mērķi un partneru lomas",
+      "excerpt": "Tiešsaistes atklāšanas sanāksmē 2026. gada 21. janvārī iepazīstināja ar projekta mērķiem, četrām izpētes apkaimēm, partneru lomām un darba pakotnēm.",
+      "content": "2026. gada 21. janvārī tiešsaistē notika SafePathways konsorcija atklāšanas sanāksme. Sanāksmes materiāli iepazīstināja ar projekta uzmanības centrā esošajiem fiziskajiem un sociālajiem apstākļiem, kas veido bērnu ikdienas mobilitāti Rīgā, Roterdamā, Barselonā un Taipejā.\n\nDarba kārtība aptvēra partneru lomas, septiņas darba pakotnes, pētniecības pieeju un sanāksmju un aktivitāšu plānus 2026. gadam. Rīgas Tehniskā universitāte koordinē konsorciju; TU Delft vada kopīgo kartēšanu, Universitat Ramon Llull - koncepcijas un politikas, bet Taivānas Nacionālā universitāte - starpkultūru analīzi.\n\nProjekta pieeja apvieno literatūras un politiku pārskatu, kopīgo kartēšanu un kopradi ar bērniem, vecākiem un skolotājiem. Atklāšanas materiālos projektēšanas vadlīnijas un politikas ieteikumi aprakstīti kā iecerētie rezultāti."
+    },
+    "riga-comapping-begins": {
+      "title": "Rīgas darbnīcā bērni kartē ikdienas ceļus",
+      "excerpt": "Darbnīcā V. Zālīša sākumskolā ar mentālajām kartēm un grupu kartēšanu pētīja bērnu ceļus uz skolu un vietas, kas viņiem patīk vai nepatīk.",
+      "content": "2026. gada 2. oktobrī Rīgas komanda rīkoja kopīgās kartēšanas darbnīcu V. Zālīša sākumskolā. Bērni pilsētas kartē atzīmēja savas dzīvesvietas apkaimes un zīmēja individuālas mentālās kartes ar ceļu un pārvietošanās veidu uz skolu.\n\nStrādājot piecās grupās, viņi 800 metru zonas kartēs ap skolu atzīmēja patīkamās un nepatīkamās vietas, pēc tam īsi prezentēja kartes klasesbiedriem. Arī individuālās mentālās kartes tika izstādītas kopā.\n\nDarbnīcas izvērtējumā norādīts, ka lielākā daļa bērnu nedzīvoja Centra apkaimē un daži dzīvoja ārpus Rīgas. Dažas bērnu atzīmētās vietas atradās ārpus kartēs attēlotās 800 metru zonas.\n\nWP3 kopīgās kartēšanas pieeja izmanto bērnu maršrutus un pieredzi kā pamatu kopīgai interpretācijai un pārmaiņu prioritāšu noteikšanai."
+    },
+    "taipei-study-visit": {
+      "title": "Taipejas konsorcija sanāksmes un Ruian izpētes vizītes programma",
+      "excerpt": "2026. gada oktobra programmā bija paredzētas konsorcija darbnīcas NTU, pastaiga un velobrauciens Ruian, kā arī publisks seminārs Da’an pamatskolā.",
+      "content": "Taipejas konsorcija sanāksmes darba kārtībā bija paredzētas aktivitātes no 18. līdz 24. oktobrim, ieskaitot ierašanās un izbraukšanas dienas. Darba sesijas bija plānotas Taivānas Nacionālās universitātes Būvniecības un plānošanas augstskolas institūtā 19. un 20. oktobrī.\n\nProgramma ietvēra aktualitātes par koncepcijām un politikām, salīdzinošo analīzi, kopīgo kartēšanu četrās izpētes vietās, kopradi un starpkultūru analīzi. Tā arī paredzēja kopīgu metodoloģisku eksperimentu WP5 ietvaros.\n\n21. oktobrim darba kārtībā bija paredzēta pastaiga un velobrauciens Ruian apkaimē, tostarp novērojumi laikā, kad bērni dodas mājās no skolas, kam sekotu publisks seminārs Taipejas pašvaldības Da’an pamatskolā. Semināra programma ietvēra pilsētu perspektīvas un Taivānas ceļu satiksmes drošības organizāciju pienesumu.\n\nDarba kārtība uzskaita plānotās aktivitātes un neziņo par apmeklētību vai vizītes rezultātiem."
+    },
+    "rotterdam-play-streets": {
+      "title": "Roterdamas skolu ielu izmēģinājumi: atziņas skolu apkārtnei",
+      "excerpt": "Roterdamas pilsētas perspektīvu prezentācija apraksta pašvaldības skolu ielu izmēģinājumus no 2024. gada ar dažādiem rezultātiem un atziņām par vietējo kontekstu un satiksmes pārvietošanu.",
+      "content": "Roterdamas pilsētas perspektīvu prezentācija, kas sagatavota Taipejas konsorcija sanāksmei, apraksta skolu ielu izmēģinājumus pie trim sākumskolām 2024. gadā. Īslaicīgi motorizētās satiksmes ierobežojumi bērnu atvešanas un aizvešanas laikā bija paredzēti satiksmes drošības sajūtas uzlabošanai un patstāvīgas iešanas kājām un riteņbraukšanas atbalstam.\n\nPrezentācija ziņo par dažādiem rezultātiem: divas skolu ielas tika ieviestas, bet viena pārtraukta nepietiekama vietējā atbalsta dēļ. Kā svarīgus nosacījumus tā izceļ ielu konfigurāciju, apkaimes atbalstu un pastāvīgu skolas iesaisti.\n\nĪstenošanas grūtības ietvēra satiksmes pārvietošanos uz apkārtējām ielām, nevienmērīgu noteikumu ievērošanu un ierobežotas uzvedības pārmaiņas. Prezentācija raksturo skolu ielas kā pēdējo risinājumu, ja citi infrastruktūras un uzvedības pasākumi izrādījušies nepietiekami.\n\nTā ir pašvaldības izmēģinājumu pieredze, kas piedāvāta kā konteksts SafePathways pētījumam, nevis SafePathways izmēģinājums Lombardijen."
+    },
+    "barcelona-superblock-children": {
+      "title": "Bērnu balsis veido nākamo Barselonas superkvartālu",
+      "excerpt": "Jaunie Eixample iedzīvotāji piedāvāja bērniem draudzīgu pielāgojumu projektus Barselonas augošajai superkvartālu programmai.",
+      "content": "La Dreta de l’Eixample dzīvojošie bērni SafePathways koprades darbnīcās aktīvi piedalījušies nākamajā Barselonas superkvartālu programmas posmā. Projektēšanas darbnīcās vairāk nekā 40 bērni vecumā no 7 līdz 15 gadiem piedāvāja pielāgojumus tieši bērnu vajadzībām.\n\nGalvenie priekšlikumi ietver nelielus rotaļlaukumus Eixample kvartālu nošķeltajos stūros, sensorās takas ar fakturētu segumu, kas savieno skolas ar parkiem, un ar īpašu zīmi apzīmētu drošā patvēruma veikalu tīklu, kur bērni vajadzības gadījumā var meklēt palīdzību.\n\nBarselonas pašvaldība izrādījusi lielu interesi iekļaut šos uz bērniem vērstos priekšlikumus nākamajos superkvartālu projektos, atzīstot bērnu skatījuma unikālo pienesumu pilsētplānošanā."
+    },
+    "academic-conference-presentation": {
+      "title": "SafePathways uzstājas Eiropas mobilitātes konferencē",
+      "excerpt": "Pētnieku komanda prezentēja sākotnējās starppilsētu atziņas Eiropas Ilgtspējīgas pilsētu mobilitātes konferencē Briselē.",
+      "content": "SafePathways pētnieki Eiropas Ilgtspējīgas pilsētu mobilitātes konferencē (ECSUM) Briselē prezentēja projekta pirmā gada sākotnējās atziņas. Prezentācija “Uzticēšanās, dizains un bērnu aktīvā mobilitāte: starpkultūru perspektīva” izraisīja ievērojamu akadēmiķu, praktiķu un politikas veidotāju interesi.\n\nPrezentācija izcēla agrīnās kopīgās kartēšanas atziņas no visām četrām pilsētām, pievēršoties atšķirībām starp fiziskās infrastruktūras pieejām Eiropā un sociālās uzticēšanās modeļiem Taivānā. Galvenās atziņas ietvēra pazīstamu cilvēku nozīmi ceļā uz skolu, starptelpu (pagalmu, šķērsielu, rotaļu ielu) lomu bērnu mobilitātē un fizisku un sociālu pasākumu apvienošanas potenciālu.\n\nUz prezentācijas balstītu darba rakstu paredzēts publicēt 2027. gada sākumā."
+    }
+  }
+}

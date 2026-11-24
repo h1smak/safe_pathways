@@ -12,8 +12,8 @@ export default function Partners() {
   return (
     <>
       <SEO
-        title="Our Partners"
-        description="Meet the SafePathways consortium: universities, municipalities, and organisations working together for children's safe active mobility."
+        title={t('partners.title')}
+        description={t('seo.partners')}
       />
 
       {/* Hero */}
