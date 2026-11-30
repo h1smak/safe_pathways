@@ -6,7 +6,7 @@ import NewsHero from '../components/NewsHero';
 import ArrowIcon from '../components/ArrowIcon';
 import NewsCard from '../components/NewsCard';
 import { ArticleFile, ArticleImage } from '../components/ArticleMedia';
-import { newsItems } from '../content/news';
+import { newsItems, localizeNews } from '../content/news';
 import type { NewsContentBlock } from '../content/news';
 import { cities } from '../content/cities';
 
@@ -14,12 +14,7 @@ export default function NewsDetail() {
   const { id } = useParams<{ id: string }>();
   const { t, i18n } = useTranslation();
   const source = newsItems.find((item) => item.id === id);
-  const article = source ? {
-    ...source,
-    title: t(`newsContent.${source.id}.title`, { defaultValue: source.title }),
-    excerpt: t(`newsContent.${source.id}.excerpt`, { defaultValue: source.excerpt }),
-    content: typeof source.content === 'string' ? t(`newsContent.${source.id}.content`, { defaultValue: source.content }) : source.content,
-  } : undefined;
+  const article = source ? localizeNews(source, i18n.resolvedLanguage) : undefined;
 
   if (!article) {
     return (

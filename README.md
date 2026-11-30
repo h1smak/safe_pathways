@@ -14,6 +14,8 @@ SafePathways is an EU-funded research project studying how children aged 7–18 
 
 ## Getting Started
 
+Use Node.js 22.12 or later (the deployment workflow uses Node.js 22).
+
 1. Install dependencies:
    ```bash
    npm install
@@ -33,9 +35,9 @@ SafePathways is an EU-funded research project studying how children aged 7–18 
 
 The content is stored in static files to make it easy for researchers to edit without touching the React code.
 
-- **Translations / Main Text:** Edit the matching catalog in `src/i18n/locales/`: English (`en.json`), Latvian (`lv.json`), Dutch (`nl.json`), Spanish (`es.json`), and Traditional Chinese (`zh.json`). These files cover page content, navigation, forms, accessibility labels, policies, partner roles, and news. Keep translation keys, array lengths, and placeholders such as `{{city}}` consistent across languages. Official institution names remain in their original language.
+- **Translations / Main Text:** Edit the matching catalog in `src/i18n/locales/`: English (`en.json`), Latvian (`lv.json`), Dutch (`nl.json`), Spanish (`es.json`), and Traditional Chinese (`zh.json`). These files cover page content, navigation, forms, accessibility labels, policies, and partner roles. Keep translation keys, array lengths, and placeholders such as `{{city}}` consistent across languages. Official institution names remain in their original language.
 - **Cities & Case Studies:** Edit `src/content/cities.ts`.
-- **News & Events:** Edit metadata (dates, types, city slugs and media) in `src/content/news.ts`. Existing article copy lives under `newsContent.<article-id>` in each language catalog. When adding articles, add their title, excerpt and content to all catalogs and reference the English copy from the news object. Use `\n\n` for paragraphs. Future untranslated articles fall back to their English source.
+- **News, Events & Publications:** Use [Pages CMS](https://app.pagescms.org/) with the repository's `.pages.yml`. Articles live in `src/content/articles/*.json`, including optional translations. No code editing is needed. See [the publishing and handover guide](docs/NEWS-PUBLISHING.md) for initial connection, publishing, uploads, translations, and recovery. `src/content/news.ts` loads published articles automatically.
 - **Partners:** Edit `src/content/partners.ts`.
 
 Search for `TODO:` in the codebase to find placeholders that need to be updated with real content (e.g. actual EU funding emblem, partner logos, social media links).

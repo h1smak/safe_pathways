@@ -4,10 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "check:news": "node scripts/check-news.mjs",
     "check:locales": "node scripts/check-locales.mjs && node scripts/check-localization-routes.mjs",
     "predev": "node scripts/prepare-city-gallery.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/prepare-city-gallery.mjs",
+    "prebuild": "npm run check:news && node scripts/prepare-city-gallery.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },

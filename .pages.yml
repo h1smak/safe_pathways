@@ -1,0 +1,189 @@
+media:
+  - name: news-images
+    label: News images
+    input: public/news/images
+    output: /news/images
+    extensions: [jpg, jpeg, png, webp]
+  - name: news-files
+    label: News downloads
+    input: public/news/files
+    output: /news/files
+    extensions: [pdf, doc, docx, xls, xlsx, ppt, pptx, zip]
+
+content:
+  - name: news
+    label: News, events and publications
+    type: collection
+    path: src/content/articles
+    format: json
+    filename: '{id}.json'
+    subfolders: false
+    view:
+      primary: title
+      fields: [title, date, type, published]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: id
+        label: URL ID
+        type: string
+        required: true
+        pattern:
+          regex: '^[a-z0-9]+(?:-[a-z0-9]+)*$'
+          message: Use lowercase letters and numbers with single hyphens between words.
+        description: 'Unique lowercase words separated by hyphens, e.g. riga-workshop-2026. Keep this unchanged after publishing to preserve links.'
+      - name: published
+        label: Publish on the website
+        type: boolean
+        default: false
+        description: 'Leave off to save a draft. Turn on and save when ready. Changes go live after GitHub deployment finishes.'
+      - name: date
+        label: Article date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+        description: 'Used for display and sorting. A future date does not schedule publication.'
+      - name: type
+        label: Category
+        type: select
+        required: true
+        default: news
+        options:
+          values:
+            - { value: news, label: News }
+            - { value: event, label: Event }
+            - { value: publication, label: Publication }
+      - name: city
+        label: Related city (optional)
+        type: select
+        options:
+          values:
+            - { value: '', label: Project-wide }
+            - { value: riga, label: Riga }
+            - { value: rotterdam, label: Rotterdam }
+            - { value: barcelona, label: Barcelona }
+            - { value: taipei, label: Taipei }
+      - name: title
+        label: English title
+        type: string
+        required: true
+      - name: excerpt
+        label: English summary
+        type: text
+        required: true
+      - name: content
+        label: English article body
+        component: article-body
+        required: true
+      - name: image
+        label: Cover image (optional)
+        type: image
+        options:
+          media: news-images
+      - name: imageAlt
+        label: Cover image alternative text
+        type: string
+        description: Required when uploading a cover image. Describe what the image communicates.
+      - name: imageCaption
+        label: Cover image caption or credit
+        type: string
+      - name: attachments
+        label: Downloadable attachments
+        component: attachment
+        list: true
+      - name: translations
+        label: Optional translations
+        type: object
+        description: 'Leave untranslated fields empty to use English. Translate image captions and alternative text inside each translated body.'
+        fields:
+          - name: lv
+            label: Latvian
+            component: translated-copy
+          - name: nl
+            label: Dutch
+            component: translated-copy
+          - name: es
+            label: Spanish
+            component: translated-copy
+          - name: zh
+            label: Traditional Chinese
+            component: translated-copy
+
+components:
+  attachment:
+    type: object
+    fields:
+      - name: title
+        label: Download title
+        type: string
+        required: true
+      - name: src
+        label: File
+        type: file
+        required: true
+        options:
+          media: news-files
+      - name: format
+        label: File format (e.g. PDF)
+        type: string
+      - name: size
+        label: File size (e.g. 2.4 MB)
+        type: string
+      - name: description
+        label: Description
+        type: text
+  article-body:
+    type: block
+    list: true
+    blockKey: type
+    blocks:
+      - name: paragraph
+        label: Paragraph
+        fields:
+          - name: text
+            label: Text
+            type: text
+            required: true
+      - name: heading
+        label: Section heading
+        fields:
+          - name: text
+            label: Heading
+            type: string
+            required: true
+      - name: image
+        label: Image
+        fields:
+          - name: src
+            label: Image
+            type: image
+            required: true
+            options:
+              media: news-images
+          - name: alt
+            label: Alternative text
+            type: string
+            required: true
+          - name: caption
+            label: Caption or credit
+            type: string
+      - name: file
+        label: Download
+        fields:
+          - name: file
+            component: attachment
+            required: true
+  translated-copy:
+    type: object
+    fields:
+      - name: title
+        label: Translated title
+        type: string
+      - name: excerpt
+        label: Translated summary
+        type: text
+      - name: content
+        label: Translated article body
+        component: article-body

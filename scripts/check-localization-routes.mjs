@@ -11,8 +11,9 @@ const server = await createServer({ server: { middlewareMode: true }, appType: '
 try {
   const { default: App } = await server.ssrLoadModule('/src/App.tsx');
   const { default: i18n } = await server.ssrLoadModule('/src/i18n/index.ts');
+  const { newsItems, localizeNews } = await server.ssrLoadModule('/src/content/news.ts');
   const catalogs = Object.fromEntries(['en','lv','nl','es','zh'].map(lang=>[lang,JSON.parse(fs.readFileSync('src/i18n/locales/'+lang+'.json','utf8'))]));
-  const routes = ['/', '/cities', '/partners', '/news', '/contact', '/privacy', '/cookies', '/accessibility', ...['riga','rotterdam','barcelona','taipei','unknown'].map(id=>'/cities/'+id), ...Object.keys(catalogs.en.newsContent).map(id=>'/news/'+id), '/news/unknown'];
+  const routes = ['/', '/cities', '/partners', '/news', '/contact', '/privacy', '/cookies', '/accessibility', ...['riga','rotterdam','barcelona','taipei','unknown'].map(id=>'/cities/'+id), ...newsItems.map(item=>'/news/'+item.id), '/news/unknown'];
   let count = 0;
   for (const lang of Object.keys(catalogs)) {
     await i18n.changeLanguage(lang);
@@ -25,7 +26,7 @@ try {
       if (route === '/privacy') assert.ok(html.includes(catalogs[lang].policy.dataTitle), lang+': privacy localization');
       if (route.startsWith('/news/') && !route.endsWith('unknown')) {
         const id = route.split('/').at(-1);
-        const title = catalogs[lang].newsContent[id].title.replaceAll('&','&amp;').replaceAll("'","&#x27;").replaceAll('"','&quot;');
+        const title = localizeNews(newsItems.find(item => item.id === id), lang).title.replaceAll('&','&amp;').replaceAll("'","&#x27;").replaceAll('"','&quot;');
         assert.ok(html.includes(title), lang+' '+route+': article localization');
       }
       count++;
