@@ -6,15 +6,14 @@ import NewsHero from '../components/NewsHero';
 import ArrowIcon from '../components/ArrowIcon';
 import NewsCard from '../components/NewsCard';
 import { ArticleFile, ArticleImage } from '../components/ArticleMedia';
-import { newsItems, localizeNews } from '../content/news';
+import { newsItems } from '../content/news';
 import type { NewsContentBlock } from '../content/news';
 import { cities } from '../content/cities';
 
 export default function NewsDetail() {
   const { id } = useParams<{ id: string }>();
   const { t, i18n } = useTranslation();
-  const source = newsItems.find((item) => item.id === id);
-  const article = source ? localizeNews(source, i18n.resolvedLanguage) : undefined;
+  const article = newsItems.find((item) => item.id === id);
 
   if (!article) {
     return (
@@ -56,16 +55,16 @@ export default function NewsDetail() {
               <span>{t('news.readTime', { count: minutes })}</span>
               {city && <Link to={`/cities/${city.slug}`}>{t(`cities.${city.slug}.name`)}</Link>}
             </div>
-            <h1 id="article-title">{article.title}</h1>
-            <p className="news-article-lead">{article.excerpt}</p>
+            <h1 id="article-title" lang="en">{article.title}</h1>
+            <p lang="en" className="news-article-lead">{article.excerpt}</p>
           </header>
           <div className={`news-article-layout${hasAttachments ? ' news-with-files' : ''}`}>
             <div className="news-article-body">
               {article.image && <ArticleImage key={`${article.id}-cover`} src={article.image} alt={article.imageAlt || article.title} caption={article.imageCaption} eager />}
               {blocks.map((block, index) => {
                 switch (block.type) {
-                  case 'heading': return <h2 key={index}>{block.text}</h2>;
-                  case 'paragraph': return <p key={index}>{block.text}</p>;
+                  case 'heading': return <h2 key={index} lang="en">{block.text}</h2>;
+                  case 'paragraph': return <p key={index} lang="en">{block.text}</p>;
                   case 'image': return <ArticleImage key={`${article.id}-${index}`} src={block.src} alt={block.alt} caption={block.caption} />;
                   case 'file': return <ArticleFile key={index} file={block.file} />;
                 }

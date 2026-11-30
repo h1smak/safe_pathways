@@ -11,7 +11,7 @@ const server = await createServer({ server: { middlewareMode: true }, appType: '
 try {
   const { default: App } = await server.ssrLoadModule('/src/App.tsx');
   const { default: i18n } = await server.ssrLoadModule('/src/i18n/index.ts');
-  const { newsItems, localizeNews } = await server.ssrLoadModule('/src/content/news.ts');
+  const { newsItems } = await server.ssrLoadModule('/src/content/news.ts');
   const catalogs = Object.fromEntries(['en','lv','nl','es','zh'].map(lang=>[lang,JSON.parse(fs.readFileSync('src/i18n/locales/'+lang+'.json','utf8'))]));
   const routes = ['/', '/cities', '/partners', '/news', '/contact', '/privacy', '/cookies', '/accessibility', ...['riga','rotterdam','barcelona','taipei','unknown'].map(id=>'/cities/'+id), ...newsItems.map(item=>'/news/'+item.id), '/news/unknown'];
   let count = 0;
@@ -26,8 +26,12 @@ try {
       if (route === '/privacy') assert.ok(html.includes(catalogs[lang].policy.dataTitle), lang+': privacy localization');
       if (route.startsWith('/news/') && !route.endsWith('unknown')) {
         const id = route.split('/').at(-1);
-        const title = localizeNews(newsItems.find(item => item.id === id), lang).title.replaceAll('&','&amp;').replaceAll("'","&#x27;").replaceAll('"','&quot;');
-        assert.ok(html.includes(title), lang+' '+route+': article localization');
+        const article = newsItems.find(item => item.id === id);
+        const escape = text => text.replaceAll('&','&amp;').replaceAll("'","&#x27;").replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+        assert.ok(html.includes(escape(article.title)), lang+' '+route+': English article title');
+        assert.ok(html.includes(escape(article.excerpt)), lang+' '+route+': English article summary');
+        const paragraphs = typeof article.content === 'string' ? article.content.split(/\n\s*\n/) : article.content.filter(block => block.type === 'paragraph').map(block => block.text);
+        for (const paragraph of paragraphs) assert.ok(html.includes(escape(paragraph)), lang+' '+route+': English article body');
       }
       count++;
     }

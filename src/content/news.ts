@@ -28,11 +28,8 @@ export interface NewsItem {
   imageCaption?: string;
   attachments?: NewsAttachment[];
   published: boolean;
-  translations?: Partial<Record<'lv' | 'nl' | 'es' | 'zh', Partial<Pick<NewsItem, 'title' | 'excerpt' | 'content'>>>>;
 }
 
 // Eager imports are bundled at build time. Drafts never enter the exported list.
 const articles = import.meta.glob('./articles/*.json', { eager: true, import: 'default' });
 export const newsItems: NewsItem[] = collectNews(articles);
-
-export { localizeNews } from './news-model';

@@ -34,11 +34,11 @@ Supported image uploads: JPG/JPEG, PNG, and WebP. Aim for 1600px width and compr
 
 Use a unique filename for new media. Do not remove or replace a file that another published article uses. A missing referenced local file stops the build and leaves the previous successful version online.
 
-## Translations
+## News language
 
-Expand **Optional translations** and choose Latvian, Dutch, Spanish, or Traditional Chinese. Translate the title, summary, and body as available. An empty field uses the corresponding English field. An empty translated body uses the entire English body; a nonempty translated body replaces it in full, so include all the desired blocks in that translation. Cover-image captions and sidebar attachments are shared across languages; captions and downloads inside translated body blocks can be translated separately.
+News is managed in English only. Enter titles, summaries, article text, image alternative text, captions, and attachment descriptions in English. There are no translation fields in the editor.
 
-All six existing articles and their five language versions are migrated. Article text is no longer edited in the interface translation catalogs.
+All six existing articles retain their English content. News content stays in English when visitors switch website languages; navigation, category labels, dates, and other interface text still follow the selected language. Article text is edited only through the news collection, not the interface translation catalogs.
 
 ## Correct or withdraw an article
 

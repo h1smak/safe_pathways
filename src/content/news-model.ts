@@ -1,6 +1,5 @@
-import type { NewsContentBlock, NewsItem } from './news';
+import type { NewsItem } from './news';
 
-const languages = ['lv', 'nl', 'es', 'zh'] as const;
 const isObject = (value: unknown): value is Record<string, unknown> =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
 const hasText = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
@@ -51,31 +50,7 @@ export function collectNews(files: Record<string, unknown>): NewsItem[] {
       require(Array.isArray(value.attachments), 'attachments must be a list');
       if (Array.isArray(value.attachments)) value.attachments.forEach(validateFile);
     }
-    if (value.translations != null) {
-      require(isObject(value.translations), 'translations must be an object');
-      if (isObject(value.translations)) for (const [language, copy] of Object.entries(value.translations)) {
-        require(languages.includes(language as typeof languages[number]), `unknown language: ${language}`);
-        if (copy == null) continue;
-        require(isObject(copy), `${language}: expected translated fields`);
-        if (!isObject(copy)) continue;
-        for (const key of ['title', 'excerpt']) require(copy[key] == null || typeof copy[key] === 'string', `${language}: ${key} must be text`);
-        if (copy.content != null && copy.content !== '' && !(Array.isArray(copy.content) && copy.content.length === 0)) validateContent(copy.content);
-      }
-    }
     published.push(value as unknown as NewsItem);
   }
   return published.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
-}
-
-/** Empty or missing translated fields fall back individually to the English source. */
-export function localizeNews(item: NewsItem, language = 'en'): NewsItem {
-  const code = language.toLowerCase().split(/[-_]/)[0] as typeof languages[number];
-  const copy = item.translations?.[code];
-  const content = copy?.content;
-  return {
-    ...item,
-    title: hasText(copy?.title) ? copy.title : item.title,
-    excerpt: hasText(copy?.excerpt) ? copy.excerpt : item.excerpt,
-    content: hasText(content) || (Array.isArray(content) && content.length > 0) ? content as string | NewsContentBlock[] : item.content,
-  };
 }

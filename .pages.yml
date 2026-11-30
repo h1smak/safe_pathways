@@ -93,23 +93,6 @@ content:
         label: Downloadable attachments
         component: attachment
         list: true
-      - name: translations
-        label: Optional translations
-        type: object
-        description: 'Leave untranslated fields empty to use English. Translate image captions and alternative text inside each translated body.'
-        fields:
-          - name: lv
-            label: Latvian
-            component: translated-copy
-          - name: nl
-            label: Dutch
-            component: translated-copy
-          - name: es
-            label: Spanish
-            component: translated-copy
-          - name: zh
-            label: Traditional Chinese
-            component: translated-copy
 
 components:
   attachment:
@@ -175,15 +158,3 @@ components:
           - name: file
             component: attachment
             required: true
-  translated-copy:
-    type: object
-    fields:
-      - name: title
-        label: Translated title
-        type: string
-      - name: excerpt
-        label: Translated summary
-        type: text
-      - name: content
-        label: Translated article body
-        component: article-body

@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import type { NewsItem } from '../content/news';
-import { localizeNews } from '../content/news';
 
 interface NewsCardProps {
   item: NewsItem;
@@ -18,7 +17,6 @@ const typeColors: Record<string, string> = {
 
 export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
   const { t, i18n } = useTranslation();
-  const article = localizeNews(item, i18n.resolvedLanguage);
   const formattedDate = new Date(`${item.date}T12:00:00`).toLocaleDateString(localeTags[i18n.resolvedLanguage || 'en'] || 'en-GB', {
     day: 'numeric',
     month: 'long',
@@ -56,10 +54,10 @@ export default function NewsCard({ item, delay = 0 }: NewsCardProps) {
           <time dateTime={item.date} className="text-sm text-navy-light">
             {formattedDate}
           </time>
-          <h3 className="text-lg font-bold text-navy mt-2 group-hover:text-primary transition-colors">
-            {article.title}
+          <h3 lang="en" className="text-lg font-bold text-navy mt-2 group-hover:text-primary transition-colors">
+            {item.title}
           </h3>
-          <p className="text-navy-light mt-3 text-sm line-clamp-3">{article.excerpt}</p>
+          <p lang="en" className="text-navy-light mt-3 text-sm line-clamp-3">{item.excerpt}</p>
         </div>
       </Link>
     </motion.article>

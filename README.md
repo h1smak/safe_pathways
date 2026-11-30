@@ -37,7 +37,7 @@ The content is stored in static files to make it easy for researchers to edit wi
 
 - **Translations / Main Text:** Edit the matching catalog in `src/i18n/locales/`: English (`en.json`), Latvian (`lv.json`), Dutch (`nl.json`), Spanish (`es.json`), and Traditional Chinese (`zh.json`). These files cover page content, navigation, forms, accessibility labels, policies, and partner roles. Keep translation keys, array lengths, and placeholders such as `{{city}}` consistent across languages. Official institution names remain in their original language.
 - **Cities & Case Studies:** Edit `src/content/cities.ts`.
-- **News, Events & Publications:** Use [Pages CMS](https://app.pagescms.org/) with the repository's `.pages.yml`. Articles live in `src/content/articles/*.json`, including optional translations. No code editing is needed. See [the publishing and handover guide](docs/NEWS-PUBLISHING.md) for initial connection, publishing, uploads, translations, and recovery. `src/content/news.ts` loads published articles automatically.
+- **News, Events & Publications:** Use [Pages CMS](https://app.pagescms.org/) with the repository's `.pages.yml`. Articles live in `src/content/articles/*.json` and contain English fields only. News titles, summaries, and bodies remain in English for every website language. No code editing is needed. See [the publishing and handover guide](docs/NEWS-PUBLISHING.md) for initial connection, publishing, uploads, and recovery. `src/content/news.ts` loads published articles automatically.
 - **Partners:** Edit `src/content/partners.ts`.
 
 Search for `TODO:` in the codebase to find placeholders that need to be updated with real content (e.g. actual EU funding emblem, partner logos, social media links).
