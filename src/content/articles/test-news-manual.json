@@ -1,0 +1,27 @@
+{
+  "id": "test-news-manual",
+  "published": true,
+  "date": "2026-11-30",
+  "type": "news",
+  "city": "riga",
+  "title": "TEST: Exploring Safer Routes to School",
+  "excerpt": "A demonstration article for testing the SafePathways news editor, including text, images, and downloadable files. This is sample content, not a real project update.",
+  "content": [
+    {
+      "text": "What makes a journey to school feel safe and enjoyable? For children and families, everyday details can make a difference: comfortable pavements, clear crossings, places to rest, and opportunities to walk or cycle together.",
+      "type": "paragraph"
+    },
+    {
+      "text": "Looking at the journey through children’s eyes",
+      "type": "heading"
+    },
+    {
+      "text": "Understanding children’s experiences can help identify which parts of a neighbourhood support independent travel and which create difficulties. A crossing, a busy junction, or a missing pavement may look different from a child’s perspective.",
+      "type": "paragraph"
+    },
+    {
+      "text": "This demonstration article shows how a project update could combine a short introduction, several paragraphs, photographs, and supporting documents. It does not report an actual SafePathways activity or research finding.",
+      "type": "paragraph"
+    }
+  ]
+}
