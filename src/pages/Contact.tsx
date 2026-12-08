@@ -107,23 +107,6 @@ export default function Contact() {
                   </div>
                 </div>
 
-                <div>
-                  <h4 className="text-sm font-semibold text-navy mb-2">{t('contact.socialLabel')}</h4>
-                  <div className="flex gap-3">
-                    {CONTACT_CONFIG.socialLinks.map((social) => (
-                      <a
-                        key={social.name}
-                        href={social.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-10 h-10 rounded-xl bg-secondary hover:bg-primary hover:text-white flex items-center justify-center text-primary font-bold text-sm transition-all duration-200 hover:-translate-y-0.5"
-                        aria-label={t('ui.follow', { platform: social.name })}
-                      >
-                        {social.icon}
-                      </a>
-                    ))}
-                  </div>
-                </div>
               </div>
             </Card>
 

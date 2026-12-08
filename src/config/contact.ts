@@ -69,7 +69,7 @@ export const CONTACT_CONFIG: ContactConfig = {
   // ─── ✏️ PUT YOUR ACTUAL EMAIL ADDRESS HERE ──────────────────────────────────
   projectLeaderEmail:
     (import.meta.env.VITE_CONTACT_EMAIL as string | undefined)?.trim() ||
-    'maksym.ihnatiev_1@rtu.lv',
+    'emils.rode@rtu.lv',
 
   // ─── ✏️ DATA PROTECTION OFFICER EMAIL ───────────────────────────────────────
   dpoEmail:
