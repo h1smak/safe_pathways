@@ -93,7 +93,6 @@ export const CONTACT_CONFIG: ContactConfig = {
   // ─── SOCIAL MEDIA LINKS ───────────────────────────────────────────────────
   socialLinks: [
     { name: 'Twitter/X', icon: '𝕏', url: 'https://x.com' },
-    { name: 'LinkedIn', icon: 'in', url: 'https://linkedin.com' },
     { name: 'YouTube', icon: '▶', url: 'https://youtube.com' },
   ],
 };

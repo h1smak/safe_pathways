@@ -42,7 +42,9 @@ The content is stored in static files to make it easy for researchers to edit wi
 
 Search for `TODO:` in the codebase to find placeholders that need to be updated with real content (e.g. actual EU funding emblem, partner logos, social media links).
 
-Run `npm run check:locales` to check translation coverage, placeholders, plural forms and regional language detection. The language selector saves the chosen language locally. A `?lng=lv` query before the hash route (for example, `?lng=lv#/cities`) can select a language for a direct link. Chinese uses Traditional Chinese, with `zh-TW` dates and `zh-Hant` document language.
+The public site currently uses English only. The language selector, Europe vs. Taiwan comparison, and Project Timeline (WP3 to WP6) are disabled in `src/config/siteFeatures.ts`. Their components, content, and translations remain in source. Set the corresponding flag to `true` and rebuild to restore a feature.
+
+Run `npm run check:locales` to check retained translation coverage, placeholders, plural forms and localized routes. When `multilingual` is enabled, the language selector saves the chosen language locally, and a `?lng=lv` query before the hash route (for example, `?lng=lv#/cities`) can select a language for a direct link. Chinese uses Traditional Chinese, with `zh-TW` dates and `zh-Hant` document language. While disabled, language queries and saved preferences are ignored.
 
 ## Deployment
 

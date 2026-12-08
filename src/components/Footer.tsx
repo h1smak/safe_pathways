@@ -8,19 +8,11 @@ export default function Footer() {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
 
-  const navLinks = [
-    { path: '/', label: t('nav.about') },
-    { path: '/cities', label: t('nav.caseStudies') },
-    { path: '/news', label: t('nav.news') },
-    { path: '/partners', label: t('nav.partners') },
-    { path: '/contact', label: t('nav.contact') },
-  ];
-
   return (
     <footer className="bg-secondary-light text-navy border-t border-secondary" role="contentinfo" id="brx-footer">
       {/* ── Main footer ── */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 md:py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_auto] gap-12 lg:gap-24">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] gap-12 lg:gap-24">
           {/* Left: Brand + tagline + CTA */}
           <div className="max-w-xl">
             <Link
@@ -54,81 +46,25 @@ export default function Footer() {
             </Link>
           </div>
 
-          {/* Right: Nav links + Contact info */}
-          <div className="flex flex-col sm:flex-row gap-12 sm:gap-20">
-            {/* Navigation */}
+          {/* Right: Get in Touch */}
+          <div className="min-w-0">
             <div>
-              <h3 className="font-heading font-bold text-lg text-navy mb-5 tracking-tight">
-                {t('footer.navigation', 'Navigation')}
-              </h3>
-              <ul className="space-y-3.5">
-                {navLinks.map((item) => (
-                  <li key={item.path}>
-                    <Link
-                      to={item.path}
-                      className="text-navy/80 hover:text-primary transition-all duration-300 ease-out text-base font-medium no-underline inline-block hover:translate-x-1.5"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Get in Touch */}
-            <div>
-              <h3 className="font-heading font-bold text-lg text-navy mb-5 tracking-tight">
-                {t('footer.getInTouch', 'Get in Touch')}
-              </h3>
-              <ul className="space-y-3.5 mb-7">
-                <li>
-                  <a
-                    href={`mailto:${CONTACT_CONFIG.projectLeaderEmail}`}
-                    className="text-navy/80 hover:text-primary transition-all duration-300 ease-out text-base font-medium no-underline flex items-center gap-2.5 hover:translate-x-1"
-                  >
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      className="shrink-0 text-primary"
-                    >
-                      <rect x="2" y="4" width="20" height="16" rx="2" />
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                    </svg>
-                    {CONTACT_CONFIG.projectLeaderEmail}
-                  </a>
-                </li>
-              </ul>
-
-              {/* Social icons */}
-              <div className="flex gap-3">
-                <a
-                  href="#"
-                  className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
-                  aria-label={t('ui.follow', { platform: 'Facebook' })}
-                >
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-                  </svg>
-                </a>
-                <a
-                  href="#"
-                  className="w-10 h-10 rounded-xl bg-white border border-secondary text-primary hover:bg-primary hover:text-white hover:border-primary flex items-center justify-center transition-all duration-300 ease-out shadow-xs hover:-translate-y-0.5 hover:shadow-sm"
-                  aria-label={t('ui.follow', { platform: 'LinkedIn' })}
-                >
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                    <rect x="2" y="9" width="4" height="12" />
-                    <circle cx="4" cy="4" r="2" />
-                  </svg>
-                </a>
-              </div>
+              <h2 className="font-heading font-bold text-lg text-navy mb-2 tracking-tight">
+                {t('footer.getInTouch')}
+              </h2>
+              <p className="mb-4 max-w-sm text-base leading-relaxed text-navy-light">
+                {t('footer.contactText')}
+              </p>
+              <a
+                href={'mailto:' + CONTACT_CONFIG.projectLeaderEmail}
+                className="inline-flex min-h-11 max-w-full items-center gap-3 text-base font-medium text-navy-light underline decoration-secondary underline-offset-4 transition-colors hover:text-primary hover:decoration-primary"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="shrink-0">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span className="min-w-0 break-all">{CONTACT_CONFIG.projectLeaderEmail}</span>
+              </a>
             </div>
           </div>
         </div>

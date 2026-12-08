@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import PolicyPage from '../components/PolicyPage';
+import { siteFeatures } from '../config/siteFeatures';
 
 export default function Cookies() {
   const { t } = useTranslation();
@@ -29,11 +30,11 @@ export default function Cookies() {
                     <td>{t('policy.consentPurpose')}</td>
                     <td>{t('policy.persistent')}</td>
                   </tr>
-                  <tr>
+                  {siteFeatures.multilingual && <tr>
                     <th scope="row"><code>i18nextLng</code></th>
                     <td>{t('policy.languagePurpose')}</td>
                     <td>{t('policy.persistent')}</td>
-                  </tr>
+                  </tr>}
                 </tbody>
               </table>
             </div>

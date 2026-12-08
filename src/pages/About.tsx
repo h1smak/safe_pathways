@@ -14,6 +14,7 @@ import { newsItems } from '../content/news';
 import PartnerCarousel from '../components/PartnerCarousel';
 import HeroBanner from '../components/HeroBanner';
 import { resolveAssetUrl } from '../utils/assets';
+import { siteFeatures } from '../config/siteFeatures';
 
 export default function About() {
   const { t } = useTranslation();
@@ -117,7 +118,7 @@ export default function About() {
       </Section>
 
       {/* ── Europe vs Taiwan ── */}
-      <Section bg="white">
+      {siteFeatures.europeTaiwanComparison && <Section bg="white">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <SectionHeader title={t('about.contextTitle')} centered={false} />
@@ -145,7 +146,7 @@ export default function About() {
             </p>
           </Card>
         </div>
-      </Section>
+      </Section>}
 
       {/* ── Project Aims ── */}
       <Section bg="peach">
@@ -188,12 +189,12 @@ export default function About() {
       </Section>
 
       {/* ── Timeline ── */}
-      <Section bg="cream">
+      {siteFeatures.projectTimeline && <Section bg="cream">
         <SectionHeader title={t('about.timelineTitle')} />
         <div className="max-w-4xl mx-auto">
           <Timeline items={timelineItems} />
         </div>
-      </Section>
+      </Section>}
 
       {/* ── Our Cities ── */}
       <Section bg="white">

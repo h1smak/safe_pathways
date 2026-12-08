@@ -7,6 +7,7 @@ import nl from './locales/nl.json';
 import es from './locales/es.json';
 import zh from './locales/zh.json';
 import { resolveAssetUrl } from '../utils/assets';
+import { siteFeatures } from '../config/siteFeatures';
 
 const resources = {
   en: { translation: en },
@@ -31,11 +32,14 @@ function updateDocumentLanguage(language: string) {
 
 i18n.on('languageChanged', updateDocumentLanguage);
 
+if (siteFeatures.multilingual) i18n.use(LanguageDetector);
+
 i18n
-  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources,
+    // Explicit English bypasses saved preferences, query strings and browser detection.
+    lng: siteFeatures.multilingual ? undefined : 'en',
     fallbackLng: 'en',
     supportedLngs: ['en', 'lv', 'nl', 'es', 'zh'],
     load: 'languageOnly',
@@ -44,7 +48,7 @@ i18n
     },
     detection: {
       order: ['querystring', 'localStorage', 'navigator'],
-      caches: ['localStorage'],
+      caches: siteFeatures.multilingual ? ['localStorage'] : [],
     },
   });
 

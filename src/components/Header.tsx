@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { AnimatePresence, motion } from 'framer-motion';
 import { languages } from '../i18n';
 import BrandLogo from './BrandLogo';
+import { siteFeatures } from '../config/siteFeatures';
 
 const navItems = [
   { path: '/', labelKey: 'nav.about' },
@@ -87,9 +88,9 @@ export default function Header() {
           </ul>
 
           {/* Right side: language switcher + mobile hamburger */}
-          <div className="flex items-center gap-2">
+          <div className={`items-center gap-2 ${siteFeatures.multilingual ? 'flex' : 'flex lg:hidden'}`}>
             {/* Language switcher */}
-            <div className="relative">
+            {siteFeatures.multilingual && <div className="relative">
               <button
                 onClick={() => setLangOpen(!langOpen)}
                 className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-secondary/40 transition-colors cursor-pointer"
@@ -150,7 +151,7 @@ export default function Header() {
                   </motion.ul>
                 )}
               </AnimatePresence>
-            </div>
+            </div>}
 
             {/* Mobile menu button */}
             <button
