@@ -65,7 +65,11 @@ export default function CityDetail() {
       <div className="city-container city-content">
         <section id="context" tabIndex={-1} className="city-context city-content-section">
           <h2>{t('cities.localContext')}</h2>
-          <p>{t(`${prefix}.context`)}</p>
+          <div className="space-y-4">
+            {t(`${prefix}.context`).split('\n\n').map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
         </section>
 
         <section id="research" tabIndex={-1} className="city-research city-content-section" aria-label={t('cities.research')}>
