@@ -53,7 +53,7 @@ export const cities: CityData[] = [
     lng: 121.5433,
     color: '#ffdca6',
     icon: '🏮',
-    image: '/images/cities/taipei.png',
+    image: '/images/cities/taipei/card.webp',
   },
 ];
 
