@@ -24,7 +24,6 @@ export default function CityDetail() {
   }
 
   const prefix = `cities.${city.slug}`;
-  const showGallery = city.slug !== 'barcelona';
   const team: NonNullable<typeof city.team> = city.team ?? [
     t('ui.researcher', { number: 1 }),
     t('ui.researcher', { number: 2 }),
@@ -34,7 +33,7 @@ export default function CityDetail() {
     { id: 'context', label: t('cities.localContext') },
     { id: 'research', label: t('cities.research') },
     { id: 'team', label: t('cities.localTeam') },
-    ...(showGallery ? [{ id: 'gallery', label: t('cities.gallery') }] : []),
+    { id: 'gallery', label: t('cities.gallery') },
   ];
 
   return (
@@ -112,7 +111,7 @@ export default function CityDetail() {
           </div>
         </section>
 
-        {showGallery && <CityGallery key={city.slug} city={city} />}
+        <CityGallery key={city.slug} city={city} />
       </div>
     </article>
   );

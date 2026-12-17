@@ -97,7 +97,7 @@ export default function CityGallery({ city }: { city: CityData }) {
               srcSet={`${resolveAssetUrl(photo.src)} 640w, ${resolveAssetUrl(photo.large)} 1280w`}
               sizes="(max-width: 767px) 86vw, (max-width: 1208px) calc((100vw - 80px) / 3), 376px"
               width="640" height="480"
-              alt={`${t(`cities.${city.slug}.name`)} - ${t(`cities.${city.slug}.neighbourhood`)}, ${t('cities.photo')} ${photo.slot}`}
+              alt={city.galleryAlt?.[photo.slot] ?? `${t(`cities.${city.slug}.name`)} - ${t(`cities.${city.slug}.neighbourhood`)}, ${t('cities.photo')} ${photo.slot}`}
               className="city-photo-image" loading="lazy" decoding="async"
             />
           </div>

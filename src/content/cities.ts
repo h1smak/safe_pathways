@@ -6,6 +6,7 @@ interface TeamMember {
 
 export interface CityData {
   team?: TeamMember[];
+  galleryAlt?: Record<number, string>;
   slug: string;
   name: string;
   neighbourhood: string;
@@ -46,6 +47,18 @@ export const cities: CityData[] = [
   },
   {
     slug: 'barcelona',
+    galleryAlt: {
+      1: 'A wide pavement beside a Barcelona school and a tree-lined play area',
+      2: 'Young cyclists with backpacks riding in a group along a Barcelona street',
+      3: 'Benches and bicycle stands along a shaded pavement',
+      4: 'Project partners gathered on a terrace overlooking trees',
+      5: 'Two workshop participants reviewing street photographs',
+      6: 'Researchers discussing photographs laid out on a table',
+      7: 'Small groups working on sketches during a workshop',
+      8: 'Study tour participants listening to a presentation outdoors',
+      9: 'Researchers discussing ideas around a meeting table',
+      10: 'Workshop participants sitting in groups during a presentation',
+    },
     team: [
       { name: 'Maria Giné-Garriga', role: 'Researcher', portrait: 'images/cities/barcelona/team/maria.webp' },
       { name: 'Sacra Morejón', role: 'Researcher', portrait: 'images/cities/barcelona/team/sacra.webp' },
