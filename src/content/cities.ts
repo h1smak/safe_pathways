@@ -94,8 +94,9 @@ export const cities: CityData[] = [
     name: 'Taipei',
     neighbourhood: 'Ruian Subdistrict',
     country: 'Taiwan',
-    lat: 25.0268,
-    lng: 121.5433,
+    // Approximate area-weighted centre of Ruian’s eight villages (TGOS 2012 village boundaries)
+    lat: 25.03128,
+    lng: 121.54354,
     color: '#ffdca6',
     icon: '🏮',
     image: '/images/cities/taipei/card.webp',
