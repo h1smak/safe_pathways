@@ -161,7 +161,10 @@ export default function About() {
 
       {/* ── Methodology ── */}
       <Section bg="white" id="methodology">
-        <SectionHeader title={t('about.methodologyTitle')} />
+        <SectionHeader
+          title={t('about.methodologyTitle')}
+          subtitle="Researchers study local streets and policies alongside schoolchildren’s accounts of everyday travel. These observations guide workshops where families and planners develop proposals together. The four teams then share what they learn to inform design guidance and policy."
+        />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {methodologySteps.map((step, i) => (
             <Card key={step.key} delay={i * 0.1} className="text-center relative">
