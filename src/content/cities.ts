@@ -46,6 +46,12 @@ export const cities: CityData[] = [
   },
   {
     slug: 'barcelona',
+    team: [
+      { name: 'Maria Giné-Garriga', role: 'Researcher', portrait: 'images/cities/barcelona/team/maria.webp' },
+      { name: 'Sacra Morejón', role: 'Researcher', portrait: 'images/cities/barcelona/team/sacra.webp' },
+      { name: 'Wilbert den Hoed', role: 'Researcher', portrait: 'images/cities/barcelona/team/wilbert.webp' },
+      { name: 'Gemma Simón-i-Mas', role: 'Researcher', portrait: 'images/cities/barcelona/team/gemma.webp' },
+    ],
     name: 'Barcelona',
     neighbourhood: "La Dreta de l'Eixample",
     country: 'Spain',
