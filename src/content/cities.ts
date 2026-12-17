@@ -53,7 +53,7 @@ export const cities: CityData[] = [
     lng: 2.1702,
     color: '#fadcc4',
     icon: '🌇',
-    image: '/images/cities/barcelona.png',
+    image: '/images/cities/barcelona/card.webp',
   },
   {
     slug: 'taipei',
