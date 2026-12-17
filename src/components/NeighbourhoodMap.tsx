@@ -1,0 +1,36 @@
+import { useState } from 'react';
+import type { CityData } from '../content/cities';
+
+export default function NeighbourhoodMap({ city }: { city: CityData }) {
+  const [visible, setVisible] = useState(false);
+  const { lat, lng, neighbourhood, name } = city;
+  const bounds = [lng - 0.11, lat - 0.075, lng + 0.11, lat + 0.075].join(',');
+  const marker = `${lat},${lng}`;
+
+  return (
+    <div className="mt-5">
+      <button
+        type="button"
+        aria-expanded={visible}
+        className="font-semibold underline underline-offset-4"
+        onClick={() => setVisible(!visible)}
+      >
+        {visible ? 'Hide map' : `Show ${neighbourhood} in ${name} on OpenStreetMap`}
+      </button>
+      {visible && (
+        <>
+          <iframe
+            className="mt-3 w-full rounded-xl"
+            height="340"
+            title={`${neighbourhood}, ${name}`}
+            referrerPolicy="no-referrer"
+            src={`https://www.openstreetmap.org/export/embed.html?bbox=${bounds}&layer=mapnik&marker=${marker}`}
+          />
+          <a className="text-sm underline" href={`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=13/${lat}/${lng}`}>
+            Open a larger map on OpenStreetMap
+          </a>
+        </>
+      )}
+    </div>
+  );
+}

@@ -4,6 +4,7 @@ import type { CSSProperties } from 'react';
 import { resolveAssetUrl } from '../utils/assets';
 import SEO from '../components/SEO';
 import CityHeroCollage from '../components/CityHeroCollage';
+import NeighbourhoodMap from '../components/NeighbourhoodMap';
 import CityGallery from '../components/CityGallery';
 import ArrowIcon from '../components/ArrowIcon';
 import { cities } from '../content/cities';
@@ -77,6 +78,7 @@ export default function CityDetail() {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
+          <NeighbourhoodMap key={city.slug} city={city} />
         </section>
 
         <section id="research" tabIndex={-1} className="city-research city-content-section" aria-label={t('cities.research')}>
