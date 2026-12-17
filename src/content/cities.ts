@@ -24,8 +24,9 @@ export const cities: CityData[] = [
     name: 'Riga',
     neighbourhood: 'Centra apkaime',
     country: 'Latvia',
-    lat: 56.9496,
-    lng: 24.1052,
+    // OpenStreetMap node 1411640177 (Centrs)
+    lat: 56.9581275,
+    lng: 24.123267,
     color: '#4680ad',
     icon: '🏛️',
     image: '/images/cities/riga.png',
