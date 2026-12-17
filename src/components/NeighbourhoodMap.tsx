@@ -4,7 +4,12 @@ import type { CityData } from '../content/cities';
 export default function NeighbourhoodMap({ city }: { city: CityData }) {
   const [visible, setVisible] = useState(false);
   const { lat, lng, neighbourhood, name } = city;
-  const bounds = [lng - 0.11, lat - 0.075, lng + 0.11, lat + 0.075].join(',');
+  // Show roughly 3 km around the marker, accounting for longitude at each latitude.
+  const halfHeight = 1.5 / 111.32;
+  const halfWidth = halfHeight / Math.cos(lat * Math.PI / 180);
+  const bounds = [lng - halfWidth, lat - halfHeight, lng + halfWidth, lat + halfHeight]
+    .map((value) => value.toFixed(6))
+    .join(',');
   const marker = `${lat},${lng}`;
 
   return (
@@ -26,7 +31,7 @@ export default function NeighbourhoodMap({ city }: { city: CityData }) {
             referrerPolicy="no-referrer"
             src={`https://www.openstreetmap.org/export/embed.html?bbox=${bounds}&layer=mapnik&marker=${marker}`}
           />
-          <a className="text-sm underline" href={`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=13/${lat}/${lng}`}>
+          <a className="text-sm underline" href={`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=15/${lat}/${lng}`}>
             Open a larger map on OpenStreetMap
           </a>
         </>
