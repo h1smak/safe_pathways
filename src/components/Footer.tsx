@@ -82,27 +82,12 @@ export default function Footer() {
                   className="h-11 w-auto shrink-0 rounded-md shadow-xs object-contain bg-white px-2 py-1"
                 />
               </a>
-              <div
-                className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
-                aria-label={t('ui.euEmblem')}
-              >
-                <svg width="34" height="24" viewBox="0 0 32 22" aria-hidden="true">
-                  <rect width="32" height="22" rx="2" fill="#003399" />
-                  {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((angle) => (
-                    <text
-                      key={angle}
-                      x={16 + 7 * Math.cos(((angle - 90) * Math.PI) / 180)}
-                      y={11 + 7 * Math.sin(((angle - 90) * Math.PI) / 180)}
-                      fill="#FFCC00"
-                      fontSize="4"
-                      textAnchor="middle"
-                      dominantBaseline="central"
-                    >
-                      ★
-                    </text>
-                  ))}
-                </svg>
-              </div>
+              {/* The supplied square SVG centres the horizontal logo in a wide blank margin. */}
+              <img
+                src={resolveAssetUrl('images/partners/eu.svg')}
+                alt={t('ui.euEmblem')}
+                className="h-12 w-60 max-w-full object-cover"
+              />
               <img
                 src={resolveAssetUrl('images/partners/miciu.png')}
                 alt="Ministerio de Ciencia, Innovación y Universidades"
