@@ -99,24 +99,6 @@ export default function About() {
         </Button>
       </HeroBanner>
 
-      {/* ── Latest News ── */}
-      <Section bg="white">
-        <SectionHeader
-          title={t('home.newsTitle')}
-          subtitle={t('home.newsSubtitle')}
-        />
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {latestNews.map((item, i) => (
-            <NewsCard key={item.id} item={item} delay={i * 0.1} />
-          ))}
-        </div>
-        <div className="text-center mt-10">
-          <Button as="link" to="/news" variant="outline">
-            {t('news.allNews')} →
-          </Button>
-        </div>
-      </Section>
-
       {/* ── The Challenge ── */}
       <Section bg="cream" id="challenge" className="scroll-mt-24">
         <div className="max-w-4xl mx-auto">
@@ -246,6 +228,24 @@ export default function About() {
           subtitle={t('results.subtitle')}
         />
         <Tabs tabs={tabs} />
+      </Section>
+
+      {/* ── Latest News ── */}
+      <Section bg="white">
+        <SectionHeader
+          title={t('home.newsTitle')}
+          subtitle={t('home.newsSubtitle')}
+        />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {latestNews.map((item, i) => (
+            <NewsCard key={item.id} item={item} delay={i * 0.1} />
+          ))}
+        </div>
+        <div className="text-center mt-10">
+          <Button as="link" to="/news" variant="outline">
+            {t('news.allNews')} →
+          </Button>
+        </div>
       </Section>
 
       {/* ── Partners Carousel Strip ── */}
