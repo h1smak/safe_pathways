@@ -173,7 +173,7 @@ export default function About() {
       </Section>
 
       {/* ── Methodology ── */}
-      <Section bg="white" id="methodology" className="pb-8 md:pb-12">
+      <Section bg="white" id="methodology">
         <SectionHeader
           title={t('about.methodologyTitle')}
           subtitle="Researchers study local streets and policies alongside schoolchildren’s accounts of everyday travel. These observations guide workshops where families and planners develop proposals together. The four teams then share what they learn to inform design guidance and policy."
@@ -209,7 +209,7 @@ export default function About() {
       </Section>}
 
       {/* ── Our Cities ── */}
-      <Section bg="cream" className="pt-8 md:pt-12">
+      <Section bg="cream">
         <SectionHeader
           title={t('home.citiesTitle')}
           subtitle={t('home.citiesSubtitle')}
