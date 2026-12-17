@@ -63,8 +63,8 @@
     "research": "Research",
     "onThisPage": "On this page",
     "teamDetailsSoon": "Team details coming soon",
-    "findings": "Co-Mapping Findings",
-    "outputs": "Co-Creation Outputs",
+    "findings": "Co-Mapping",
+    "outputs": "Co-Creation",
     "gallery": "Gallery",
     "backToAll": "All cities",
     "previousPhoto": "Previous photo",
@@ -85,8 +85,8 @@
       "country": "Netherlands",
       "description": "Lombardijen is a post-war garden-city neighbourhood in Rotterdam South, built in the 1960s. It combines low-rise terraced housing and flats with green space, wide streets, schools, shops, and amenities around Spinozapark. Distances are relatively short, while the street infrastructure is focused on the car.",
       "context": "The Rotterdam case study builds on collaboration between TU Delft, the Municipality of Rotterdam, and primary school De Catamaran. The school is in Homerusbuurt, next to Molièrebuurt, two areas prioritised in the neighbourhood’s 2040 vision. The October 2026 city assessment identifies road-safety concerns along major traffic corridors, particularly Pascalweg and Spinozaweg.",
-      "findingsText": "In preparation for co-mapping, the June 2026 consortium SWOT assessment identified short distances, green space, and cycling infrastructure as strengths. It also noted the continued importance of the car, limited resources, and concerns about safety and perceived safety. These are consortium assessments of local conditions, rather than findings reported by children.",
-      "outputsText": "The planned co-creation process will build on co-mapping to develop mobility proposals with children, parents, and teachers. Professionals will assess feasibility before proposals are jointly prioritised. TU Delft and Blanquerna-Universitat Ramon Llull co-lead this work."
+      "findingsText": "In Lombardijen, the team is working with De Catamaran primary school. Schoolchildren will draw their routes, photograph places along the way and keep mobility diaries. They will discuss which places feel safe or difficult to reach and choose the issues they want to explore together.",
+      "outputsText": "Schoolchildren, parents and teachers will use the maps to develop ideas for safer journeys around De Catamaran. Local professionals will assess which changes are feasible before participants decide together which ideas to prioritise."
     },
     "barcelona": {
       "name": "Barcelona",
