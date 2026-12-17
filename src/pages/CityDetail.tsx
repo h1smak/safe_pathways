@@ -22,11 +22,12 @@ export default function CityDetail() {
   }
 
   const prefix = `cities.${city.slug}`;
+  const showGallery = city.slug !== 'barcelona';
   const sections = [
     { id: 'context', label: t('cities.localContext') },
     { id: 'research', label: t('cities.research') },
     { id: 'team', label: t('cities.localTeam') },
-    { id: 'gallery', label: t('cities.gallery') },
+    ...(showGallery ? [{ id: 'gallery', label: t('cities.gallery') }] : []),
   ];
 
   return (
@@ -99,7 +100,7 @@ export default function CityDetail() {
           </div>
         </section>
 
-        <CityGallery key={city.slug} city={city} />
+        {showGallery && <CityGallery key={city.slug} city={city} />}
       </div>
     </article>
   );
