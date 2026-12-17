@@ -57,6 +57,18 @@ export const cities: CityData[] = [
   },
   {
     slug: 'taipei',
+    team: [
+      { name: 'Francis Chia Hui Lin', role: 'Researcher / Principal Investigator', portrait: 'images/cities/taipei/team/1.webp' },
+      { name: 'Cay Chi-Hui Chen', role: 'Researcher', portrait: 'images/cities/taipei/team/2.webp' },
+      { name: 'Ethan Yu Tao Huang', role: 'Research Assistant', portrait: 'images/cities/taipei/team/3.webp' },
+      { name: 'Hazel Wei Ying Chang', role: 'Research Assistant', portrait: 'images/cities/taipei/team/4.webp' },
+      { name: 'Yi Xian Chang', role: 'Research Assistant', portrait: 'images/cities/taipei/team/5.webp' },
+      { name: 'Meng-Yu Guo', role: 'Research Assistant', portrait: 'images/cities/taipei/team/6.webp' },
+      { name: 'Olivia Sin Ying Lui', role: 'Research Assistant', portrait: 'images/cities/taipei/team/7.webp' },
+      { name: 'YunTse Huang', role: 'Research Assistant', portrait: 'images/cities/taipei/team/8.webp' },
+      { name: 'Cynthia Ming-Yueh Mao', role: 'Former Research Assistant', portrait: 'images/cities/taipei/team/9.webp' },
+      { name: 'Jeff Yu-Hsuan Shih', role: 'Former Research Assistant', portrait: 'images/cities/taipei/team/10.webp' },
+    ],
     name: 'Taipei',
     neighbourhood: 'Ruian Subdistrict',
     country: 'Taiwan',
