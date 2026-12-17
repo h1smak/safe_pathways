@@ -75,11 +75,13 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
             <div className="flex items-center gap-3 sm:gap-4 shrink-0">
-              <img
-                src={resolveAssetUrl('dut_logo.svg')}
-                alt="Driving Urban Transitions"
-                className="h-11 w-auto shrink-0 rounded-md shadow-xs object-contain bg-white px-2 py-1"
-              />
+              <a href="https://dutpartnership.eu/projects/safepathways">
+                <img
+                  src={resolveAssetUrl('dut_logo.svg')}
+                  alt="Driving Urban Transitions"
+                  className="h-11 w-auto shrink-0 rounded-md shadow-xs object-contain bg-white px-2 py-1"
+                />
+              </a>
               <div
                 className="w-16 h-11 bg-[#003399] rounded-md shadow-xs flex items-center justify-center shrink-0"
                 aria-label={t('ui.euEmblem')}

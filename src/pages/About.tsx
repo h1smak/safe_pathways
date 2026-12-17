@@ -90,10 +90,8 @@ export default function About() {
           {t('home.heroCta')}
         </Button>
         <Button
-          as="a"
-          href="https://dutpartnership.eu/projects/safepathways"
-          target="_blank"
-          rel="noopener noreferrer"
+          type="button"
+          onClick={() => document.getElementById('challenge')?.scrollIntoView({ block: 'start' })}
           variant="outline"
           size="lg"
         >
@@ -102,7 +100,7 @@ export default function About() {
       </HeroBanner>
 
       {/* ── The Challenge ── */}
-      <Section bg="cream" id="challenge">
+      <Section bg="cream" id="challenge" className="scroll-mt-24">
         <div className="max-w-4xl mx-auto">
           <SectionHeader title={t('about.challengeTitle')} />
           <motion.p
