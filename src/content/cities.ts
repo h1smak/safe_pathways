@@ -40,8 +40,9 @@ export const cities: CityData[] = [
     name: 'Rotterdam',
     neighbourhood: 'Lombardijen',
     country: 'Netherlands',
-    lat: 51.8651,
-    lng: 4.4987,
+    // OpenStreetMap node 918952984 (Lombardijen)
+    lat: 51.8776807,
+    lng: 4.5210899,
     color: '#e2de80',
     icon: '🚲',
     image: '/images/cities/rotterdam.png',
