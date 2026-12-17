@@ -73,8 +73,8 @@ export default function Footer() {
       {/* ── EU Funding bar ── */}
       <div className="border-t border-secondary bg-secondary/20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
-          <div className="flex flex-col items-start gap-4">
-            <div className="flex flex-wrap items-center gap-3 sm:gap-6">
+          <div className="flex flex-col gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6">
               <a href="https://dutpartnership.eu/projects/safepathways">
                 <img
                   src={resolveAssetUrl('dut_logo.svg')}
@@ -99,7 +99,7 @@ export default function Footer() {
                 className="h-16 w-auto max-w-full object-contain"
               />
             </div>
-            <p className="text-navy-light text-sm leading-relaxed max-w-4xl">
+            <p className="text-navy-light text-sm leading-relaxed">
               {t('footer.fundingText')}
             </p>
           </div>
