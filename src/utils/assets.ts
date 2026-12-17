@@ -1,6 +1,5 @@
-/**
- * Ensures any asset path is properly prefixed with Vite's BASE_URL (e.g. '/safe_pathways/')
- */
+declare const __LOGO_VERSIONS__: Record<string, string>;
+
 export const CITY_PHOTO_EXTENSIONS = ['png', 'jpg', 'svg', 'webp'] as const;
 
 export function resolveAssetUrl(path: string): string {
@@ -11,5 +10,6 @@ export function resolveAssetUrl(path: string): string {
   const cleanPath = path.startsWith('/') ? path.slice(1) : path;
   const baseUrl = import.meta.env.BASE_URL || '/';
   const prefix = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
-  return `${prefix}${cleanPath}`;
+  const version = __LOGO_VERSIONS__[cleanPath];
+  return `${prefix}${cleanPath}${version ? `?v=${version}` : ''}`;
 }
