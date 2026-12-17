@@ -159,6 +159,19 @@ export default function About() {
         </div>
       </Section>
 
+      {/* ── Intended Users ── */}
+      <Section bg="cream" id="who-its-for">
+        <SectionHeader title={t('audiences.title')} subtitle={t('audiences.subtitle')} />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          {['education', 'research', 'practice', 'municipalities'].map((id) => (
+            <div key={id} className="surface-card rounded-2xl p-6 sm:p-8 shadow-sm">
+              <h3 className="text-xl font-bold text-navy">{t(`audiences.${id}.title`)}</h3>
+              <p className="mt-3 text-navy-light leading-relaxed">{t(`audiences.${id}.text`)}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
       {/* ── Methodology ── */}
       <Section bg="white" id="methodology">
         <SectionHeader
@@ -215,19 +228,6 @@ export default function About() {
           subtitle={t('results.subtitle')}
         />
         <Tabs tabs={tabs} />
-      </Section>
-
-      {/* ── Intended Users ── */}
-      <Section bg="cream" id="who-its-for">
-        <SectionHeader title={t('audiences.title')} subtitle={t('audiences.subtitle')} />
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-          {['education', 'research', 'practice', 'municipalities'].map((id) => (
-            <div key={id} className="surface-card rounded-2xl p-6 sm:p-8 shadow-sm">
-              <h3 className="text-xl font-bold text-navy">{t(`audiences.${id}.title`)}</h3>
-              <p className="mt-3 text-navy-light leading-relaxed">{t(`audiences.${id}.text`)}</p>
-            </div>
-          ))}
-        </div>
       </Section>
 
       {/* ── Latest News ── */}
