@@ -70,8 +70,9 @@ export const cities: CityData[] = [
     name: 'Barcelona',
     neighbourhood: "La Dreta de l'Eixample",
     country: 'Spain',
-    lat: 41.3925,
-    lng: 2.1702,
+    // OpenStreetMap node 3170159038 (la Dreta de l’Eixample)
+    lat: 41.3968401,
+    lng: 2.1687519,
     color: '#fadcc4',
     icon: '🌇',
     image: '/images/cities/barcelona/card.webp',
