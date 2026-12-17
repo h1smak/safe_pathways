@@ -24,10 +24,10 @@ export default function CityDetail() {
 
   const prefix = `cities.${city.slug}`;
   const showGallery = city.slug !== 'barcelona';
+  const researcherCount = city.slug === 'barcelona' ? 4 : 2;
   const team: NonNullable<typeof city.team> = city.team ?? [
-    t('ui.researcher', { number: 1 }),
-    t('ui.researcher', { number: 2 }),
-    t('ui.coordinator'),
+    ...Array.from({ length: researcherCount }, (_, index) => t('ui.researcher', { number: index + 1 })),
+    ...(city.slug === 'riga' ? [t('ui.coordinator')] : []),
   ].map((name) => ({ name, role: t('cities.teamDetailsSoon') }));
   const sections = [
     { id: 'context', label: t('cities.localContext') },
