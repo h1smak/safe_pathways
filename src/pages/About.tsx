@@ -126,7 +126,7 @@ export default function About() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-lg text-navy-light leading-relaxed text-center"
+            className="text-lg text-navy-light leading-relaxed whitespace-pre-line"
           >
             {t('about.challengeText')}
           </motion.p>
