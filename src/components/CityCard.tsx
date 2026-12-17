@@ -37,15 +37,6 @@ export default function CityCard({ city, delay = 0 }: CityCardProps) {
             showFallbackIcon={false}
           />
 
-          {/* Floating flag badge in top left corner */}
-          <div className="absolute top-3 left-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-md shadow-md border border-white/80 p-1 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 z-10">
-            <img
-              src={city.flag}
-              alt=""
-              className="w-full h-full rounded-full object-cover shadow-2xs shrink-0"
-              aria-hidden="true"
-            />
-          </div>
 
           {/* Decorative wave path transition into white card body */}
           <svg

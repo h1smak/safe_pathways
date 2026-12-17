@@ -6,7 +6,6 @@ import lv from './locales/lv.json';
 import nl from './locales/nl.json';
 import es from './locales/es.json';
 import zh from './locales/zh.json';
-import { resolveAssetUrl } from '../utils/assets';
 import { siteFeatures } from '../config/siteFeatures';
 
 const resources = {
@@ -55,9 +54,9 @@ i18n
 export default i18n;
 
 export const languages = [
-  { code: 'en', label: 'English', flag: resolveAssetUrl('flags/en.png') },
-  { code: 'lv', label: 'Latviešu', flag: resolveAssetUrl('flags/lv.png') },
-  { code: 'nl', label: 'Nederlands', flag: resolveAssetUrl('flags/nl.png') },
-  { code: 'es', label: 'Español', flag: resolveAssetUrl('flags/es.png') },
-  { code: 'zh', label: '繁體中文', flag: resolveAssetUrl('flags/tw.png') },
+  { code: 'en', label: 'English' },
+  { code: 'lv', label: 'Latviešu' },
+  { code: 'nl', label: 'Nederlands' },
+  { code: 'es', label: 'Español' },
+  { code: 'zh', label: '繁體中文' },
 ];

@@ -98,13 +98,7 @@ export default function Header() {
                 aria-haspopup="listbox"
                 aria-label={`${t('nav.languageSwitcher')}: ${currentLang.label}`}
               >
-                <img
-                  src={currentLang.flag}
-                  alt=""
-                  className="w-4 h-4 rounded-full object-cover shrink-0 shadow-2xs"
-                  aria-hidden="true"
-                />
-                <span className="hidden sm:inline">{currentLang.code.toUpperCase()}</span>
+                <span>{currentLang.code.toUpperCase()}</span>
                 <svg
                   className={`w-4 h-4 transition-transform ${langOpen ? 'rotate-180' : ''}`}
                   fill="none"
@@ -138,12 +132,6 @@ export default function Header() {
                           className={`w-full px-4 py-2.5 text-left text-sm flex items-center gap-2.5 hover:bg-secondary-light transition-colors cursor-pointer ${i18n.resolvedLanguage === lang.code ? 'bg-secondary font-semibold text-primary' : 'text-navy'
                             }`}
                         >
-                          <img
-                            src={lang.flag}
-                            alt=""
-                            className="w-4 h-4 rounded-full object-cover shrink-0 shadow-2xs"
-                            aria-hidden="true"
-                          />
                           <span>{lang.label}</span>
                         </button>
                       </li>

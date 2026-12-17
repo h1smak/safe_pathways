@@ -8,10 +8,6 @@ import type { GeometryCollection } from 'topojson-specification';
 import worldTopo from 'world-atlas/countries-110m.json';
 import { cities, type CityData } from '../content/cities';
 import CityImage from './CityImage';
-import { resolveAssetUrl } from '../utils/assets';
-
-const FLAG_EU = resolveAssetUrl('flags/eu.svg');
-const FLAG_TW = resolveAssetUrl('flags/tw.png');
 
 /* ════════════════════════════════════════════════════════════
    SafePathways Design System Tokens
@@ -319,7 +315,6 @@ export default function CaseStudiesMap() {
               />
             )}
             <span className="relative z-10 flex items-center gap-1.5">
-              <img src={FLAG_EU} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
               <span>{t('ui.europeCount')}</span>
             </span>
           </button>
@@ -344,7 +339,6 @@ export default function CaseStudiesMap() {
               />
             )}
             <span className="relative z-10 flex items-center gap-1.5">
-              <img src={FLAG_TW} alt="" className="w-3.5 h-3.5 rounded-full object-cover shrink-0" aria-hidden="true" />
               <span>{t('ui.asiaCount')}</span>
             </span>
           </button>
@@ -362,7 +356,6 @@ export default function CaseStudiesMap() {
                 {/* Europe Card Header */}
                 <div className="flex items-center justify-between px-3.5 sm:px-4 py-3 bg-gradient-to-r from-primary/10 via-primary/5 to-white border-b border-primary/20">
                   <div className="flex items-center gap-2.5">
-                    <img src={FLAG_EU} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
                         <span>{t('ui.europeHub')}</span>
@@ -416,7 +409,6 @@ export default function CaseStudiesMap() {
                 {/* East Asia Card Header */}
                 <div className="flex items-center justify-between px-3.5 sm:px-4 py-3 bg-gradient-to-r from-[#d6453d]/10 via-[#d6453d]/5 to-white border-b border-[#d6453d]/20">
                   <div className="flex items-center gap-2.5">
-                    <img src={FLAG_TW} alt="" className="w-5 h-5 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                     <div>
                       <h4 className="text-xs sm:text-sm font-extrabold text-navy font-heading flex items-center gap-1.5">
                         <span>{t('ui.asiaHub')}</span>
@@ -474,7 +466,6 @@ export default function CaseStudiesMap() {
             <div className="bg-white rounded-2xl border-2 border-primary/30 shadow-sm flex flex-col overflow-hidden">
               <div className="flex items-center justify-between px-4 sm:px-5 py-3 bg-gradient-to-r from-primary/10 via-primary/5 to-white border-b border-primary/20">
                 <div className="flex items-center gap-2.5">
-                  <img src={FLAG_EU} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
                       {t('ui.europeFull')}
@@ -529,7 +520,6 @@ export default function CaseStudiesMap() {
             <div className="bg-white rounded-2xl border-2 border-[#d6453d]/30 shadow-sm flex flex-col overflow-hidden">
               <div className="flex items-center justify-between px-4 sm:px-5 py-3 bg-gradient-to-r from-[#d6453d]/10 via-[#d6453d]/5 to-white border-b border-[#d6453d]/20">
                 <div className="flex items-center gap-2.5">
-                  <img src={FLAG_TW} alt="" className="w-6 h-6 rounded-full object-cover shrink-0 shadow-xs" aria-hidden="true" />
                   <div>
                     <h4 className="text-sm sm:text-base font-extrabold text-navy font-heading">
                       {t('ui.asiaFull')}
@@ -604,12 +594,6 @@ export default function CaseStudiesMap() {
                 <span
                   className="w-2.5 h-2.5 rounded-full border border-white shadow-2xs shrink-0"
                   style={{ backgroundColor: pinColor }}
-                />
-                <img
-                  src={city.flag}
-                  alt=""
-                  className="w-3.5 h-3.5 rounded-full object-cover shrink-0 shadow-2xs"
-                  aria-hidden="true"
                 />
                 <span>{t(`cities.${city.slug}.name`)}</span>
               </button>
@@ -770,15 +754,6 @@ function CityTooltip({
               background: `linear-gradient(to top, ${tip.pinColor}99, transparent)`,
             }}
           />
-          {/* Floating flag badge in top left corner */}
-          <div className="absolute top-1.5 left-1.5 w-6 h-6 rounded-full bg-white/90 backdrop-blur-md shadow-xs border border-white/80 p-0.5 flex items-center justify-center z-10">
-            <img
-              src={tip.city.flag}
-              alt=""
-              className="w-full h-full rounded-full object-cover shadow-2xs shrink-0"
-              aria-hidden="true"
-            />
-          </div>
         </div>
 
         {/* Card info */}

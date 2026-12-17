@@ -128,14 +128,12 @@ export default function About() {
             <div className="grid grid-cols-2 gap-6 text-center">
               <div>
                 <div className="flex justify-center mb-3" aria-hidden="true">
-                  <img src={resolveAssetUrl('flags/eu.svg')} alt="" className="w-12 h-12 rounded-full object-cover shadow-xs" />
                 </div>
                 <h3 className="font-bold text-navy">{t('about.europeTitle')}</h3>
                 <p className="text-sm text-navy-light mt-1">{t('about.europeText')}</p>
               </div>
               <div>
                 <div className="flex justify-center mb-3" aria-hidden="true">
-                  <img src={resolveAssetUrl('flags/tw.png')} alt="" className="w-12 h-12 rounded-full object-cover shadow-xs" />
                 </div>
                 <h3 className="font-bold text-navy">{t('about.taiwanTitle')}</h3>
                 <p className="text-sm text-navy-light mt-1">{t('about.taiwanText')}</p>

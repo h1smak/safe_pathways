@@ -39,7 +39,6 @@ export default function CityDetail() {
           <div className="city-hero-layout">
             <div className="city-hero-copy">
               <div className="city-location">
-                <img src={city.flag} alt="" width="24" height="24" />
                 <span>{t(`${prefix}.country`)}</span>
               </div>
               <h1>{t(`${prefix}.name`)}</h1>
