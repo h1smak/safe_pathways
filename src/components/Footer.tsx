@@ -99,8 +99,10 @@ export default function Footer() {
                 className="h-16 w-auto max-w-full object-contain"
               />
             </div>
-            <p className="text-navy-light text-sm leading-relaxed">
-              {t('footer.fundingText')}
+            <p className="text-navy-light text-sm leading-relaxed text-justify">
+              {t('footer.fundingText').split(/(?<=\/)/).map((part, index) => (
+                <span key={index}>{index > 0 && <wbr />}{part}</span>
+              ))}
             </p>
           </div>
         </div>
