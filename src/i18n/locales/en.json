@@ -17,7 +17,7 @@
     "newsTitle": "Latest News",
     "newsSubtitle": "Updates from the SafePathways project",
     "partnersTitle": "Our Partners",
-    "partnersSubtitle": "A European–Asian consortium driving change"
+    "partnersSubtitle": "A European and East Asian consortium driving change"
   },
   "about": {
     "title": "About SafePathways",
@@ -56,7 +56,7 @@
   },
   "cities": {
     "title": "Case Studies",
-    "subtitle": "Exploring four neighbourhoods across Europe and Asia",
+    "subtitle": "Exploring four neighbourhoods across Europe and East Asia",
     "mapPrompt": "Click a marker to explore a city",
     "localTeam": "Local Team",
     "localContext": "Local Context",
@@ -205,7 +205,7 @@
     "socialLabel": "Follow us"
   },
   "footer": {
-    "tagline": "Making streets safer for children across Europe and Asia.",
+    "tagline": "Making streets safer for children across Europe and East Asia.",
     "navigation": "Navigation",
     "getInTouch": "Get in Touch",
     "contactText": "Have a question about SafePathways or an idea for collaboration? Get in touch with our project team.",
@@ -315,8 +315,8 @@
     "logo": "{{name}} logo"
   },
   "seo": {
-    "about": "SafePathways combines spatial analysis and participatory research to support children’s active and independent mobility in 15-minute neighbourhoods across Europe and Asia.",
-    "cities": "Explore four neighbourhoods across Europe and Asia where SafePathways studies children's active mobility: Riga, Rotterdam, Barcelona, and Taipei.",
+    "about": "SafePathways combines spatial analysis and participatory research to support children’s active and independent mobility in 15-minute neighbourhoods across Europe and East Asia.",
+    "cities": "Explore four neighbourhoods across Europe and East Asia where SafePathways studies children's active mobility: Riga, Rotterdam, Barcelona, and Taipei.",
     "partners": "Meet the SafePathways consortium: universities, municipalities, and organisations working together for children's safe active mobility.",
     "news": "Latest news, events, and publications from the SafePathways project on children's safe active mobility.",
     "contact": "Get in touch with the SafePathways team. We'd love to hear from you about children's safe active mobility research."
