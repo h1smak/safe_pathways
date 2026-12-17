@@ -1,6 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import type { CSSProperties } from 'react';
+import { resolveAssetUrl } from '../utils/assets';
 import SEO from '../components/SEO';
 import CityHeroCollage from '../components/CityHeroCollage';
 import CityGallery from '../components/CityGallery';
@@ -23,6 +24,11 @@ export default function CityDetail() {
 
   const prefix = `cities.${city.slug}`;
   const showGallery = city.slug !== 'barcelona';
+  const team: NonNullable<typeof city.team> = city.team ?? [
+    t('ui.researcher', { number: 1 }),
+    t('ui.researcher', { number: 2 }),
+    t('ui.coordinator'),
+  ].map((name) => ({ name, role: t('cities.teamDetailsSoon') }));
   const sections = [
     { id: 'context', label: t('cities.localContext') },
     { id: 'research', label: t('cities.research') },
@@ -88,13 +94,17 @@ export default function CityDetail() {
         <section id="team" tabIndex={-1} className="city-team city-content-section">
           <h2>{t('cities.localTeam')}</h2>
           <div className="city-team-list">
-            {[t('ui.researcher', { number: 1 }), t('ui.researcher', { number: 2 }), t('ui.coordinator')].map((name) => (
+            {team.map(({ name, role, portrait }) => (
               <div key={name} className="city-team-member">
-                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-                  <circle cx="16" cy="11" r="5" />
-                  <path d="M6 28v-3a10 10 0 0 1 20 0v3" />
-                </svg>
-                <div><h3>{name}</h3><p>{t('cities.teamDetailsSoon')}</p></div>
+                {portrait ? (
+                  <img className="size-20 rounded-full object-cover shrink-0" src={resolveAssetUrl(portrait)} alt="" loading="lazy" width="80" height="80" />
+                ) : (
+                  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+                    <circle cx="16" cy="11" r="5" />
+                    <path d="M6 28v-3a10 10 0 0 1 20 0v3" />
+                  </svg>
+                )}
+                <div><h3>{name}</h3><p>{role}</p></div>
               </div>
             ))}
           </div>

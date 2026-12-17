@@ -1,4 +1,11 @@
+interface TeamMember {
+  name: string;
+  role: string;
+  portrait?: string;
+}
+
 export interface CityData {
+  team?: TeamMember[];
   slug: string;
   name: string;
   neighbourhood: string;
@@ -24,6 +31,10 @@ export const cities: CityData[] = [
   },
   {
     slug: 'rotterdam',
+    team: [
+      { name: 'Thomas Verbeek', role: 'Researcher' },
+      { name: 'Marthe van Gils', role: 'Researcher' },
+    ],
     name: 'Rotterdam',
     neighbourhood: 'Lombardijen',
     country: 'Netherlands',
