@@ -43,7 +43,7 @@
     "wp1": "Co-Mapping Everyday Mobility of Children",
     "wp1Desc": "TU Delft leads co-mapping with children and parents. The workshop guide plans activities for the 2026-2027 school year.",
     "wp2": "Co-Creating Mobility Concepts",
-    "wp2Desc": "TU Delft and Universitat Ramon Llull co-lead planned workshops to propose solutions, assess feasibility, and prioritise proposals.",
+    "wp2Desc": "TU Delft and Blanquerna-Universitat Ramon Llull co-lead planned workshops to propose solutions, assess feasibility, and prioritise proposals.",
     "wp3": "Cross-Cultural Analysis and Insights",
     "wp3Desc": "National Taiwan University leads the development of a comparative methodology across four sites; the September 2026 framework is work in progress.",
     "wp4": "Formulating and Disseminating Concepts and Recommendations",
@@ -86,7 +86,7 @@
       "description": "Lombardijen is a post-war garden-city neighbourhood in Rotterdam South, built in the 1960s. It combines low-rise terraced housing and flats with green space, wide streets, schools, shops, and amenities around Spinozapark. Distances are relatively short, while the street infrastructure is focused on the car.",
       "context": "The Rotterdam case study builds on collaboration between TU Delft, the Municipality of Rotterdam, and primary school De Catamaran. The school is in Homerusbuurt, next to Molièrebuurt, two areas prioritised in the neighbourhood’s 2040 vision. The October 2026 city assessment identifies road-safety concerns along major traffic corridors, particularly Pascalweg and Spinozaweg.",
       "findingsText": "In preparation for co-mapping, the June 2026 consortium SWOT assessment identified short distances, green space, and cycling infrastructure as strengths. It also noted the continued importance of the car, limited resources, and concerns about safety and perceived safety. These are consortium assessments of local conditions, rather than findings reported by children.",
-      "outputsText": "The planned co-creation process will build on co-mapping to develop mobility proposals with children, parents, and teachers. Professionals will assess feasibility before proposals are jointly prioritised. TU Delft and Universitat Ramon Llull co-lead this work."
+      "outputsText": "The planned co-creation process will build on co-mapping to develop mobility proposals with children, parents, and teachers. Professionals will assess feasibility before proposals are jointly prioritised. TU Delft and Blanquerna-Universitat Ramon Llull co-lead this work."
     },
     "barcelona": {
       "name": "Barcelona",
@@ -375,7 +375,7 @@
     },
     "url": {
       "country": "Spain",
-      "role": "Leads concepts and policies and the Barcelona case study; co-leads co-creation"
+      "role": "Leads the conceptual and policy research and the Barcelona case study, and co-leads co-creation"
     },
     "ntu": {
       "country": "Taiwan",

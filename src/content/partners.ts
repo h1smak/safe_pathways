@@ -29,10 +29,10 @@ export const partners: Partner[] = [
   },
   {
     id: 'url',
-    name: 'Universitat Ramon Llull',
+    name: 'Blanquerna-Universitat Ramon Llull',
     country: 'Spain',
-    role: 'Leads concepts and policies and the Barcelona case study; co-leads co-creation',
-    url: 'https://www.url.edu',
+    role: 'Leads the conceptual and policy research and the Barcelona case study, and co-leads co-creation',
+    url: 'https://www.blanquerna.edu/en/research',
     logoPlaceholder: 'URL',
     logo: '/images/partners/url.png',
   },
